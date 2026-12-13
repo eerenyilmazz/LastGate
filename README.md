@@ -250,7 +250,7 @@ Save data is stored under five AsyncStorage keys: `lastgate_game`, `lastgate_sta
 
 ## Getting Started
 
-**Prerequisites:** Node.js 20+, npm, and the Expo Go app or an Android/iOS simulator.
+**Prerequisites:** Node.js 22+ (see `.nvmrc`), npm, and the Expo Go app or an Android/iOS simulator.
 
 ```bash
 git clone https://github.com/eerenyilmazz/LastGate.git
