@@ -34,14 +34,56 @@ jobs:
       - name: TypeScript type check
         run: npx tsc --noEmit
 
-  # ── Preview build on every push to main (or manual dispatch) ────────────
+  # ── Did a push to main touch anything that ends up in the app? ──────────
+  # Docs, README, .github, privacy-policy etc. must not spend EAS build quota.
+  app-changes:
+    name: Detect app changes
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    outputs:
+      app: ${{ steps.diff.outputs.app }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Diff against previous main
+        id: diff
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER:  ${{ github.sha }}
+        run: |
+          # Files and folders that are bundled into, or configure, the app build.
+          APP_PATHS='^(src/|assets/|App\.tsx$|index\.ts$|app\.json$|app\.config\.[^/]+$|eas\.json$|package\.json$|package-lock\.json$|babel\.config\.[^/]+$|metro\.config\.[^/]+$|sentry\.properties$)'
+
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] \
+             || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "No usable previous commit; treating as app change."
+            echo "app=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          CHANGED=$(git diff --name-only "$BEFORE" "$AFTER")
+          echo "Changed files:"; echo "$CHANGED" | sed 's/^/  /'
+
+          if echo "$CHANGED" | grep -Eq "$APP_PATHS"; then
+            echo "app=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No app files changed; skipping preview build."
+            echo "app=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  # ── Preview build: manual dispatch always, push to main only on app changes ─
   build-preview:
     name: EAS Preview Build
     runs-on: ubuntu-latest
-    needs: typecheck
+    needs: [typecheck, app-changes]
     if: >-
-      (github.ref == 'refs/heads/main' && github.event_name == 'push') ||
-      github.event_name == 'workflow_dispatch'
+      always() && needs.typecheck.result == 'success' && (
+        github.event_name == 'workflow_dispatch' ||
+        (github.ref == 'refs/heads/main' && github.event_name == 'push' &&
+         needs.app-changes.outputs.app == 'true')
+      )
     steps:
       - uses: actions/checkout@v7
 
