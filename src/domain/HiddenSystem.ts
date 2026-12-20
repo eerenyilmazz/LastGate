@@ -1,8 +1,7 @@
 import { HiddenTrait } from '../types/npc.types'
 import { StatDelta, StatState, StatType } from '../types/stat.types'
 import { TraitHandler } from './TraitHandler'
-import config from '../data/config.json'
-import ui from '../data/ui.json'
+import { config, ui } from '../i18n/data'
 
 export interface PendingTrait {
   npc_id: string
@@ -19,6 +18,21 @@ interface TickModifiers {
 
 const EXPIRY = config.trait_expiry_days
 const NOTIF  = ui.hidden_notifications
+const REVEAL = ui.trait_reveal as typeof ui.trait_reveal & { role_names: Record<string, string> }
+
+type RevealKey = Exclude<keyof typeof ui.trait_reveal, 'role_names'>
+
+function getRevealKey(trait: HiddenTrait, days: number): RevealKey | null {
+  if (trait === 'infected' && days === 1) return 'infected_day1'
+  if (trait === 'infected' && days === 2) return 'infected_day2'
+  if (trait === 'infected' && days === 3) return 'infected_day3'
+  if (trait === 'infected' && days === 5) return 'infected_day5'
+  if (trait === 'infected' && days > 5)   return 'infected_late'
+  if (trait === 'spy')                    return 'spy'
+  if (trait === 'thief' && days === 2)    return 'thief_day2'
+  if (trait === 'thief')                  return 'thief'
+  return null
+}
 const DIFF_SCALE = (config as any).trait_difficulty_scale as Record<string, number>
 
 export const HiddenSystem = {
@@ -76,23 +90,11 @@ export const HiddenSystem = {
   },
 
   getRoleTR(role: string): string {
-    const map: Record<string, string> = {
-      Doctor: 'Doktor', Farmer: 'Çiftçi', Soldier: 'Asker',
-      Trader: 'Tüccar', Engineer: 'Mühendis', Scavenger: 'Kaşif',
-    }
-    return map[role] ?? role
+    return REVEAL.role_names[role] ?? role
   },
 
   getNotificationText(trait: HiddenTrait, days: number, npcRole: string): string {
-    const r = HiddenSystem.getRoleTR(npcRole)
-    if (trait === 'infected' && days === 1) return `warning|Kabul ettiğin ${r} hasta. Bağışıklık düşüyor.`
-    if (trait === 'infected' && days === 2) return `warning|${r}dan gelen hastalık yayılmaya başladı.`
-    if (trait === 'infected' && days === 3) return `danger|${r}dan gelen hastalık şehre yayıldı.`
-    if (trait === 'infected' && days === 5) return `danger|SALGIN! Kabul ettiğin ${r} karantinaya alınamadı.`
-    if (trait === 'infected' && days > 5)   return `danger|Salgın kontrol altına alınamıyor. Kaynak: ${r}.`
-    if (trait === 'spy')                    return `danger|Kabul ettiğin ${r} ajan çıktı. Savunma sistemleri hasar gördü.`
-    if (trait === 'thief' && days === 2)    return `warning|${r} geceleri depolardan çalıyor.`
-    if (trait === 'thief')                  return `danger|${r} büyük miktarda kaynak çalıp kayboldu.`
-    return ''
+    const key = getRevealKey(trait, days)
+    return key ? REVEAL[key].replace('{role}', HiddenSystem.getRoleTR(npcRole)) : ''
   },
 }

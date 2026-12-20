@@ -3,8 +3,7 @@ import { View, Text, StyleSheet } from 'react-native'
 import Animated, { useSharedValue, useAnimatedStyle, withTiming, withSequence, withSpring } from 'react-native-reanimated'
 import { useTheme } from '../../hooks/useTheme'
 import { StatType } from '../../types/stat.types'
-import themeData from '../../data/theme.json'
-import config from '../../data/config.json'
+import { theme as themeData, config } from '../../i18n/data'
 
 const TY = themeData.typography as any
 const SP = themeData.spacing

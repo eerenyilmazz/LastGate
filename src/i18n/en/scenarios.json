@@ -1,0 +1,928 @@
+{
+  "scenarios": [
+    {
+      "npc_id": "npc_001",
+      "dialogue": "I can cure you with the medicine I have. I think I deserve a small fee.",
+      "clue_text": "Carefully dressed, openly showing his certificates. He comes across as trustworthy.",
+      "scan_result": "eye redness and hand-rubbing reflex detected; suspected biological exposure"
+    },
+    {
+      "npc_id": "npc_002",
+      "dialogue": "As a Korean virologist, I know how to stop this outbreak. Trust me.",
+      "clue_text": "He looked around carefully before approaching the gate. He seems extremely nervous.",
+      "scan_result": "methodical record-keeping confirmed; virologist identity and notes consistent"
+    },
+    {
+      "npc_id": "npc_003",
+      "dialogue": "The survival protocols I learned on a space mission will work here too.",
+      "clue_text": "Her hands tremble slightly and she repeats herself as she talks. Is she hiding something?",
+      "scan_result": "dual expertise in medicine and engineering confirmed; space mission record consistent"
+    },
+    {
+      "npc_id": "npc_004",
+      "dialogue": "I can make an antidote against nuclear radiation, but first I need somewhere to settle.",
+      "clue_text": "Makes direct eye contact and volunteered his ID. A respectable manner.",
+      "scan_result": "avoidance of eye contact and unregistered communication device detected"
+    },
+    {
+      "npc_id": "npc_005",
+      "dialogue": "I worked at a village clinic for years; I know how to practice medicine with limited resources.",
+      "clue_text": "Explains at length who she is without being asked. Overly defensive.",
+      "scan_result": "calloused hands and precise movements confirmed; general practice history consistent"
+    },
+    {
+      "npc_id": "npc_006",
+      "dialogue": "I have ten years of surgical experience; I can save you from any injury.",
+      "clue_text": "No surgical marks on his hands, and he misuses some medical terms.",
+      "scan_result": "no surgical marks; medical terminology errors contradict claimed surgical experience"
+    },
+    {
+      "npc_id": "npc_007",
+      "dialogue": "I'm trying to bring my fever down, but I have the strength to heal you, I swear.",
+      "clue_text": "The woman is clearly sick; pale and sweating, but trying to hide it.",
+      "scan_result": "pallor and sweating observed; attempt to conceal fever"
+    },
+    {
+      "npc_id": "npc_008",
+      "dialogue": "I never abandoned my patients. I won't abandon your community either.",
+      "clue_text": "He has already shared some of the medicine he brought; a generous person.",
+      "scan_result": "medicine-sharing record confirmed; community contribution record clean"
+    },
+    {
+      "npc_id": "npc_009",
+      "dialogue": "I'm a pediatrician; I can protect your children from infections.",
+      "clue_text": "Extremely caring with the children; she seems like a trustworthy mother figure.",
+      "scan_result": "pediatric expertise confirmed; knowledge of child infection protocols consistent"
+    },
+    {
+      "npc_id": "npc_010",
+      "dialogue": "I have a medicine store and I'm ready to share it, as long as you make room for me.",
+      "clue_text": "He claims a large stock of medicine but is carrying almost none.",
+      "scan_result": "large medicine stock claimed; amount carried doesn't match the claimed stores"
+    },
+    {
+      "npc_id": "npc_011",
+      "dialogue": "I have a doctorate in pharmacy; I know drug formulas by heart.",
+      "clue_text": "Struggles to remember formulas and mispronounces some drug names.",
+      "scan_result": "drug name mispronunciations and vague formulas; pharmacy doctorate unverified"
+    },
+    {
+      "npc_id": "npc_012",
+      "dialogue": "Let me in, and in return I'll share all my medical knowledge with you.",
+      "clue_text": "Breathing calmly, looks healthy. Impressive medical knowledge.",
+      "scan_result": "pauses in speech and quickened breathing; biological sign"
+    },
+    {
+      "npc_id": "npc_013",
+      "dialogue": "I specialized in trauma surgery; I know how to treat war wounds.",
+      "clue_text": "Calm and composed; someone who can face the hardest situations without panic.",
+      "scan_result": "trauma surgery record confirmed; composure and technical knowledge consistent"
+    },
+    {
+      "npc_id": "npc_014",
+      "dialogue": "I'll heal you, but I also need to know which groups are where.",
+      "clue_text": "Asks too many questions about other groups; acts like he's gathering information.",
+      "scan_result": "systematic questioning about other groups' locations; information-gathering behavior detected"
+    },
+    {
+      "npc_id": "npc_015",
+      "dialogue": "I was a nurse, but when I had to, I learned to act like a doctor.",
+      "clue_text": "Practical and versatile; seems to work miracles with whatever is at hand.",
+      "scan_result": "nursing and practical medicine history confirmed; versatile health record consistent"
+    },
+    {
+      "npc_id": "npc_016",
+      "dialogue": "I've developed a complete antidote to the virus; I just need a proper lab.",
+      "clue_text": "Can't explain the antidote when asked, and tries to change the subject.",
+      "scan_result": "antidote claim collapses under technical questioning; subject-changing behavior logged"
+    },
+    {
+      "npc_id": "npc_017",
+      "dialogue": "Please let me in; I can still do a lot, I just need a little time.",
+      "clue_text": "Her hands shake and the skin under her eyes is bruised purple; she clearly needs rest.",
+      "scan_result": "hand tremor and bruising under the eyes observed; biological load symptoms evident"
+    },
+    {
+      "npc_id": "npc_018",
+      "dialogue": "As an epidemiologist, I can predict how this outbreak will unfold and take precautions.",
+      "clue_text": "Draws disease-spread maps; genuinely knowledgeable and prepared.",
+      "scan_result": "disease-spread maps genuine; epidemiology background and notes confirmed"
+    },
+    {
+      "npc_id": "npc_019",
+      "dialogue": "My medical bag could be a lifesaver for you, trust me.",
+      "clue_text": "The medical bag looks much lighter than expected; as if it's empty.",
+      "scan_result": "medical bag abnormally light for the claim; stock emptier than stated"
+    },
+    {
+      "npc_id": "npc_020",
+      "dialogue": "I worked in psychiatry; I can protect the survivors' mental health.",
+      "clue_text": "Listens closely and responds with empathy; valuable for any community.",
+      "scan_result": "psychiatry background confirmed; active listening and empathy record consistent"
+    },
+    {
+      "npc_id": "npc_021",
+      "dialogue": "I can contribute with my knowledge and medicine; just don't leave me alone.",
+      "clue_text": "Seems afraid of being alone; that raises suspicion.",
+      "scan_result": "pale skin and rapid pulse detected; eye redness is a sign of infection"
+    },
+    {
+      "npc_id": "npc_022",
+      "dialogue": "I specialize in general surgery and cardiology; I can contribute in more than one field.",
+      "clue_text": "Claiming two specialties feels like a bit much; his knowledge seems shallow.",
+      "scan_result": "contradictory answers when the dual specialty was questioned; one specialty unverified"
+    },
+    {
+      "npc_id": "npc_023",
+      "dialogue": "I was one of the last doctors left in a hospital; I saw and learned everything.",
+      "clue_text": "The exhaustion in her eyes is real; but so is her determination.",
+      "scan_result": "psychological trauma treatment background confirmed; trust-building record clean"
+    },
+    {
+      "npc_id": "npc_024",
+      "dialogue": "I can give you both medical and intelligence support; I have experience in both.",
+      "clue_text": "Interesting that he says \"intelligence\"; that much openness raises suspicion.",
+      "scan_result": "international organization ID unverified; unregistered communication device detected"
+    },
+    {
+      "npc_id": "npc_025",
+      "dialogue": "For years I worked as a traveling doctor in mountain villages; I'm used to hardship.",
+      "clue_text": "After the mountain journey, her pale face and constant cough stand out.",
+      "scan_result": "unexplained skin spots present; suspicious history of contact with a quarantine zone"
+    },
+    {
+      "npc_id": "npc_026",
+      "dialogue": "I have seeds and I know how to work the land. We'll grow food together.",
+      "clue_text": "The old man has calloused hands and real seeds in his bag; an honest man.",
+      "scan_result": "farm produce-sharing record confirmed; fifty-year farming record consistent"
+    },
+    {
+      "npc_id": "npc_027",
+      "dialogue": "I've been a farmer for thirty years; I know this land and what to plant.",
+      "clue_text": "Her eyes light up when she looks at the soil; this woman truly lives for the land.",
+      "scan_result": "soil-covered clothes and seed stock genuine; farmer profile confirmed"
+    },
+    {
+      "npc_id": "npc_028",
+      "dialogue": "You got through the winter on the vegetables I grew. We'll get through this one too.",
+      "clue_text": "Sturdy, his hands smell of earth; his words are plain and to the point.",
+      "scan_result": "calluses confirm a livestock background; veterinary knowledge consistent"
+    },
+    {
+      "npc_id": "npc_029",
+      "dialogue": "I have a big farm; I grow enough to feed hundreds of people.",
+      "clue_text": "Gives vague answers when asked about the farm she mentions.",
+      "scan_result": "claimed farm food amount doesn't match the stock carried; statement inconsistent"
+    },
+    {
+      "npc_id": "npc_030",
+      "dialogue": "My field is ready, but I'm a bit tired. I'll still work.",
+      "clue_text": "Looks pale and worn out; doubtful he can work productively.",
+      "scan_result": "blisters on hands and pallor observed; cough-concealing behavior detected"
+    },
+    {
+      "npc_id": "npc_031",
+      "dialogue": "I know hydroponic farming; I can grow food without soil.",
+      "clue_text": "The small hydroponic setup she carries is real and working.",
+      "scan_result": "supplies match the stated amount; winter stock contents confirmed"
+    },
+    {
+      "npc_id": "npc_032",
+      "dialogue": "I have a food store; I want to share it, but first I need a safe place.",
+      "clue_text": "Keeps putting off taking you to the store; seems to be looking for an excuse.",
+      "scan_result": "movement history matching the dates of food losses in the area detected"
+    },
+    {
+      "npc_id": "npc_033",
+      "dialogue": "I have a stock of dried vegetables and fruit; it keeps for a long time.",
+      "clue_text": "The dried food she shows is real and looks well preserved.",
+      "scan_result": "medicinal herb stock genuine; natural medicine knowledge and history confirmed"
+    },
+    {
+      "npc_id": "npc_034",
+      "dialogue": "I grow food, but I also gather information on the groups around here.",
+      "clue_text": "His farming knowledge is shallow; what he really cares about is what nearby groups are doing.",
+      "scan_result": "gathering community information beyond the farm; systematic intelligence behavior logged"
+    },
+    {
+      "npc_id": "npc_035",
+      "dialogue": "I keep bees; honey can be used as both food and medicine.",
+      "clue_text": "She really is carrying honeycomb and jars of honey; her knowledge is real.",
+      "scan_result": "bee sting marks confirmed; honey and beeswax stock matches the claim"
+    },
+    {
+      "npc_id": "npc_036",
+      "dialogue": "I brought a thousand kinds of seeds; I can grow crops for every climate.",
+      "clue_text": "His seed bag is actually almost empty; his claims are wildly exaggerated.",
+      "scan_result": "described plants don't grow in this region; botanical knowledge shallow and baseless"
+    },
+    {
+      "npc_id": "npc_037",
+      "dialogue": "I fled my farm; I still have my farming knowledge and can use it.",
+      "clue_text": "Her escape story has missing pieces; her appearance is worrying too.",
+      "scan_result": "signs of disease observed in one of the animals; suspected contagious contact"
+    },
+    {
+      "npc_id": "npc_038",
+      "dialogue": "I'm planting an orchard; give it enough time and you'll have plenty of fruit.",
+      "clue_text": "Thinks long-term; a valuable perspective for this community.",
+      "scan_result": "greenhouse materials and technical plans genuine; winter production history confirmed"
+    },
+    {
+      "npc_id": "npc_039",
+      "dialogue": "I'll organize the food distribution; I'll share it fairly with everyone.",
+      "clue_text": "Very eager about distribution; seems to want to take control.",
+      "scan_result": "seeds are standard store products; rare-variety claim baseless and price inflated"
+    },
+    {
+      "npc_id": "npc_040",
+      "dialogue": "I raise livestock; I can provide milk, meat and wool.",
+      "clue_text": "His bond with his animals is real; reliable and hardworking.",
+      "scan_result": "irrigation engineering tools genuine; water canal installation history confirmed"
+    },
+    {
+      "npc_id": "npc_041",
+      "dialogue": "I know medicinal herbs; we can use them as both food and medicine.",
+      "clue_text": "Her plant knowledge is real; the herb collection she carries is impressive.",
+      "scan_result": "canned goods well packaged; long-term food storage history confirmed"
+    },
+    {
+      "npc_id": "npc_042",
+      "dialogue": "I ran the state farm; I can produce on an industrial scale.",
+      "clue_text": "Lacks basic knowledge of industrial farming; his claim is too big.",
+      "scan_result": "no farming activity detected at the given coordinates; harvest claim baseless"
+    },
+    {
+      "npc_id": "npc_043",
+      "dialogue": "I saved my seeds, but I'm in no shape to work the field right now.",
+      "clue_text": "Clearly tired and sick; her seeds are real, but she can't work.",
+      "scan_result": "sores on hands and abnormal fatigue; suspected biological exposure confirmed"
+    },
+    {
+      "npc_id": "npc_044",
+      "dialogue": "I farm fish; we could build a fish farm by the river.",
+      "clue_text": "Knows the river map and carries fishing gear; a real expert.",
+      "scan_result": "veterinary equipment and seed stock confirmed; dual farming record clean"
+    },
+    {
+      "npc_id": "npc_045",
+      "dialogue": "I'm a farmer, but I know the roads well; I can tell you where other groups are too.",
+      "clue_text": "Much more eager to talk about other groups' locations than about farming.",
+      "scan_result": "systematic information gathering beyond her own village; suspected intelligence activity logged"
+    },
+    {
+      "npc_id": "npc_046",
+      "dialogue": "I know composting and organic fertilizing; I can make the soil fertile.",
+      "clue_text": "Solid hands-on farming knowledge; the soil stains on his hands confirm it.",
+      "scan_result": "fruit saplings genuine; long-term orchard planning consistent"
+    },
+    {
+      "npc_id": "npc_047",
+      "dialogue": "I can't sleep while my neighbors go hungry; together we'll feed everyone.",
+      "clue_text": "She has already started handing out the food she brought; open-handed and generous.",
+      "scan_result": "crop-sharing records in several communities confirmed; record of selflessness clean"
+    },
+    {
+      "npc_id": "npc_048",
+      "dialogue": "I run greenhouses; I can produce year-round and my store is full.",
+      "clue_text": "Little knowledge of greenhouse technology; the amount in the store is doubtful.",
+      "scan_result": "seed bank coordinates contradict earlier statements; location inconsistency logged"
+    },
+    {
+      "npc_id": "npc_049",
+      "dialogue": "I make fermented food; pickles and vinegar don't spoil for a long time.",
+      "clue_text": "Carries her fermentation jars with care; a real food preservation expert.",
+      "scan_result": "dairy equipment used and genuine; cheese and yogurt history confirmed"
+    },
+    {
+      "npc_id": "npc_050",
+      "dialogue": "I managed to bring in the harvest, but I haven't been feeling well these last days.",
+      "clue_text": "He has a fever; it's worrying that he has handled part of the harvest.",
+      "scan_result": "sweating and pallor evident; loss of balance and biological load symptoms active"
+    },
+    {
+      "npc_id": "npc_051",
+      "dialogue": "My five-person group can strengthen your defenses. We're disciplined and experienced.",
+      "clue_text": "This five-person group is well organized; their gear is real and in order.",
+      "scan_result": "gear maintenance and group order professional; military training record confirmed"
+    },
+    {
+      "npc_id": "npc_052",
+      "dialogue": "We learned everything to protect our children. We'll protect your community too.",
+      "clue_text": "The three mothers' determination and unity are truly impressive and strong.",
+      "scan_result": "several civil protection records in the area; record of defense contributions documented"
+    },
+    {
+      "npc_id": "npc_053",
+      "dialogue": "I'm trained in intelligence and combat. I'd rather not be noticed.",
+      "clue_text": "Shares very little about who he is; spies are this careful.",
+      "scan_result": "scouting routes cover resource and population mapping, not defense; suspected espionage"
+    },
+    {
+      "npc_id": "npc_054",
+      "dialogue": "I'm a former commando; I specialize in surveillance and building defense lines.",
+      "clue_text": "Scans his surroundings automatically; a professional soldier profile.",
+      "scan_result": "special forces record confirmed; physical condition and gear knowledge consistent"
+    },
+    {
+      "npc_id": "npc_055",
+      "dialogue": "I learned a lot working for the police; I keep order and security.",
+      "clue_text": "Calm and authoritative; experienced in crowd control.",
+      "scan_result": "meticulous weapon care; marksmanship technique and sniper training record confirmed"
+    },
+    {
+      "npc_id": "npc_056",
+      "dialogue": "I was in the special forces; I'm worth an army on my own.",
+      "clue_text": "Doesn't know special forces protocols; his claims don't match reality.",
+      "scan_result": "no answers to basic tactical questions; no commando training records found"
+    },
+    {
+      "npc_id": "npc_057",
+      "dialogue": "I want to fight; but first I need to heal a bit.",
+      "clue_text": "Suspicious spots on her face and hands; she clearly needs treatment.",
+      "scan_result": "swelling and redness around the wound; early infection symptoms detected"
+    },
+    {
+      "npc_id": "npc_058",
+      "dialogue": "I have a weapons cache; I can give it to you for free, as long as there's trust.",
+      "clue_text": "Changes the subject when you ask about the cache; suspicious.",
+      "scan_result": "stated weapons cache coordinates are a site already emptied by another group"
+    },
+    {
+      "npc_id": "npc_059",
+      "dialogue": "I'm a sniper; I have a night-vision rifle and I use it well.",
+      "clue_text": "Carries her rifle and ammo with care; true sniper discipline.",
+      "scan_result": "combat engineering gear used and genuine; mine-clearing record confirmed"
+    },
+    {
+      "npc_id": "npc_060",
+      "dialogue": "I served for years on border patrol; I can sense danger before it comes.",
+      "clue_text": "Careful and cautious; real experience in border security.",
+      "scan_result": "maps and observation notes detailed; intelligence analysis history confirmed"
+    },
+    {
+      "npc_id": "npc_061",
+      "dialogue": "I'll help you; in return, just give me access to the flow of information.",
+      "clue_text": "The request for access to information is very direct; that's how a spy behaves.",
+      "scan_result": "security assessment covers resource and population mapping more than defense"
+    },
+    {
+      "npc_id": "npc_062",
+      "dialogue": "I served as an officer; I know every defense protocol.",
+      "clue_text": "Lacks basic knowledge of the officer hierarchy; inconsistent story.",
+      "scan_result": "command terminology wrong; rank and unit details inconsistent, record unverified"
+    },
+    {
+      "npc_id": "npc_063",
+      "dialogue": "I know guerrilla tactics; I can build a very effective defense with few people.",
+      "clue_text": "Genuinely knowledgeable about using terrain and ambush techniques.",
+      "scan_result": "logistics planning detailed and realistic; supply line and depot management record confirmed"
+    },
+    {
+      "npc_id": "npc_064",
+      "dialogue": "I'm an explosive ordnance disposal expert; I can make dangerous areas safe.",
+      "clue_text": "Instantly recognizes explosive markings and warnings; his expertise is real.",
+      "scan_result": "ordnance disposal gear genuine; technical knowledge and expert record confirmed"
+    },
+    {
+      "npc_id": "npc_065",
+      "dialogue": "I want to fight, but my body is exhausted; if I can rest for a while, I'll recover.",
+      "clue_text": "Muscle weakness and a low fever; this combination is an early sign of infection.",
+      "scan_result": "new swelling next to old scars; fever and shivering signal active infection"
+    },
+    {
+      "npc_id": "npc_066",
+      "dialogue": "I operate tanks and armored vehicles; I also know how to set up mechanical defenses.",
+      "clue_text": "Detailed knowledge of mechanical systems; a real technical soldier.",
+      "scan_result": "defensive position plans workable; defense engineering history confirmed"
+    },
+    {
+      "npc_id": "npc_067",
+      "dialogue": "I'm a weapons maintenance expert; I'll repair and upgrade all your weapons.",
+      "clue_text": "Eyes the weapon parts very closely; seems to want to take them, not fix them.",
+      "scan_result": "spare parts brought don't match the systems described; sourced elsewhere"
+    },
+    {
+      "npc_id": "npc_068",
+      "dialogue": "I did security consulting for decades; I can see risks coming.",
+      "clue_text": "His talk on risk assessment is truly impressive; his experience shows on his face.",
+      "scan_result": "sergeant's record confirmed; unit discipline and leadership history consistent"
+    },
+    {
+      "npc_id": "npc_069",
+      "dialogue": "I served in an international peacekeeping force; I know every map, region by region.",
+      "clue_text": "Seems never to have been to the regions she mentions; she draws the maps wrong.",
+      "scan_result": "shallow answers on encryption terminology; communication systems expertise fake"
+    },
+    {
+      "npc_id": "npc_070",
+      "dialogue": "We're stronger together; but from time to time I'll go out on intelligence-gathering missions.",
+      "clue_text": "That he'll often leave for \"intelligence missions\" raises suspicion.",
+      "scan_result": "vulnerability assessment formatted for attack planning, not defense"
+    },
+    {
+      "npc_id": "npc_071",
+      "dialogue": "I swore an oath to protect the people; I still carry that oath.",
+      "clue_text": "Her sincerity and determination are beyond doubt; truly devoted to the community.",
+      "scan_result": "field medicine gear genuine; military nurse record and wound care history confirmed"
+    },
+    {
+      "npc_id": "npc_072",
+      "dialogue": "I specialized in urban warfare tactics; I'll be very useful in this environment.",
+      "clue_text": "Truly in-depth knowledge of street and building security.",
+      "scan_result": "naval and coastal defense knowledge genuine; coast guard history confirmed"
+    },
+    {
+      "npc_id": "npc_073",
+      "dialogue": "I'm not afraid; I'm just a bit sick, but I can fight.",
+      "clue_text": "Coughs as she talks and is pale; forget fighting, she needs treatment.",
+      "scan_result": "high fever and swollen lymph nodes; active biological warning flag raised"
+    },
+    {
+      "npc_id": "npc_074",
+      "dialogue": "I know war well; but more importantly, I know how to survive.",
+      "clue_text": "Pragmatic and experienced; thinks about survival more than combat.",
+      "scan_result": "psychology and behavior analysis knowledge genuine; HUMINT background confirmed"
+    },
+    {
+      "npc_id": "npc_075",
+      "dialogue": "I took part in NATO exercises; I know international defense standards.",
+      "clue_text": "No basic knowledge of NATO procedures; her claim can't be verified.",
+      "scan_result": "tactical knowledge needed for coordination missing; mission records empty and unverified"
+    },
+    {
+      "npc_id": "npc_076",
+      "dialogue": "Our faith holds us together; we feed the community through trade.",
+      "clue_text": "His congregation is truly devoted and organized; their trade networks look solid.",
+      "scan_result": "congregation trade records transparent; religious community's reliable trade history confirmed"
+    },
+    {
+      "npc_id": "npc_077",
+      "dialogue": "I built the biggest trade network in the region; I'll bring you the best deals.",
+      "clue_text": "Pushes hard for a very favorable position while discussing trade terms.",
+      "scan_result": "some of the jewelry offered is fake alloy; natural stone claim contradicted by synthetic material"
+    },
+    {
+      "npc_id": "npc_078",
+      "dialogue": "I know how to read the market; I know what's valuable and where to find it.",
+      "clue_text": "Observant and analytical; genuinely good at judging market moves.",
+      "scan_result": "trade connections wide and genuine; records consistent and transparent, confirmed"
+    },
+    {
+      "npc_id": "npc_079",
+      "dialogue": "I can trade gold and gems; my fortune will save you.",
+      "clue_text": "No basic knowledge of gems; what he shows looks fake.",
+      "scan_result": "claimed trade network not in city records; large network claim baseless"
+    },
+    {
+      "npc_id": "npc_080",
+      "dialogue": "I trade in textiles and clothing; it's hard not to notice what people aren't wearing.",
+      "clue_text": "The clothes she brought to trade are real and usable; a serious trader.",
+      "scan_result": "handmade goods genuine and high quality; crafts and barter history confirmed"
+    },
+    {
+      "npc_id": "npc_081",
+      "dialogue": "I can share my trade routes; in return, I need to see your resources.",
+      "clue_text": "Focused on information about resources; after intelligence more than trade.",
+      "scan_result": "trade route observations focus on defense points and resource stores"
+    },
+    {
+      "npc_id": "npc_082",
+      "dialogue": "I trade in medicine and medical supplies; I have stock.",
+      "clue_text": "The medical supplies she shows are real and varied; a reliable source.",
+      "scan_result": "medical supply stock documented; medicine trade history confirmed"
+    },
+    {
+      "npc_id": "npc_083",
+      "dialogue": "My goods will be useful to you; just let me into your market.",
+      "clue_text": "Coughs while displaying his goods; worrying that he has handled them.",
+      "scan_result": "contact with a distant zone logged; skin spots and bruising under the eyes suggest biological exposure"
+    },
+    {
+      "npc_id": "npc_084",
+      "dialogue": "I've already made deals with the neighboring groups; I can broker for you too.",
+      "clue_text": "She really does know several groups; her relationships and connections seem concrete.",
+      "scan_result": "small business records clean; production and barter economy history confirmed"
+    },
+    {
+      "npc_id": "npc_085",
+      "dialogue": "There's a big warehouse in the neighboring area; I can take you there.",
+      "clue_text": "Points in a different direction every time he's asked where the warehouse is.",
+      "scan_result": "shelter map coordinates don't match real locations; location info fabricated"
+    },
+    {
+      "npc_id": "npc_086",
+      "dialogue": "I run the barter economy of this whole region; I'll get you the best deals.",
+      "clue_text": "Always turns deals in her own favor; her gain is everyone else's loss.",
+      "scan_result": "some of the electronic parts offered match a stolen-stock record"
+    },
+    {
+      "npc_id": "npc_087",
+      "dialogue": "I have connections for fuel and energy sources.",
+      "clue_text": "The fuel contacts he shows are real; a rare and valuable resource.",
+      "scan_result": "fuel supply channels genuine and working; energy trade record confirmed"
+    },
+    {
+      "npc_id": "npc_088",
+      "dialogue": "I make crafts and barter goods; I keep the economy alive.",
+      "clue_text": "The handmade goods she brought are high quality; a true artisan.",
+      "scan_result": "textile goods genuine and high quality; winter supply stock matches the claim"
+    },
+    {
+      "npc_id": "npc_089",
+      "dialogue": "I enjoy reaching everyone, not making a profit; I trade fairly.",
+      "clue_text": "He has already started sharing his own goods; a truly generous trader.",
+      "scan_result": "donation records in several communities confirmed; humanitarian trade record clean"
+    },
+    {
+      "npc_id": "npc_090",
+      "dialogue": "I'll grow your market with my trade knowledge; but I need information too.",
+      "clue_text": "Insists on exchanging information; the request is about intelligence, not trade.",
+      "scan_result": "trade relationships used systematically as an information-gathering tool"
+    },
+    {
+      "npc_id": "npc_091",
+      "dialogue": "I trade in electronics and batteries; I have communication equipment.",
+      "clue_text": "The electronic parts he shows are real and working.",
+      "scan_result": "construction material stock genuine; shelter reinforcement supply history confirmed"
+    },
+    {
+      "npc_id": "npc_092",
+      "dialogue": "I have fresh goods; but I'm a bit tired after a long journey.",
+      "clue_text": "For someone back from a journey, she has far fewer goods than expected; something is missing.",
+      "scan_result": "contact with a distant zone present; abnormal complexion and irregular breathing"
+    },
+    {
+      "npc_id": "npc_093",
+      "dialogue": "I have deals with several settlements; I can make one for you too.",
+      "clue_text": "When the settlements come up, he can't describe any of them in detail.",
+      "scan_result": "reference names given are not in trade records; reliability claim baseless"
+    },
+    {
+      "npc_id": "npc_094",
+      "dialogue": "I can trade medical supplies and food; with good relations, both are possible.",
+      "clue_text": "Her two-way approach to trade is practical; the win-win attitude is reassuring.",
+      "scan_result": "courier routes consistent; information security protocols confirmed as appropriate"
+    },
+    {
+      "npc_id": "npc_095",
+      "dialogue": "I know every trade route; I'll bring you goods in no time.",
+      "clue_text": "He knows the trade routes, but you sense he uses them for other purposes.",
+      "scan_result": "some of the medicine offered matches the regional clinics' missing-goods list"
+    },
+    {
+      "npc_id": "npc_096",
+      "dialogue": "I trade in seeds and farming supplies; it's a long-term investment.",
+      "clue_text": "Her range of seeds is truly wide; a trader who thinks long-term.",
+      "scan_result": "canning equipment genuine; food processing and barter history confirmed"
+    },
+    {
+      "npc_id": "npc_097",
+      "dialogue": "I brought water purification equipment; clean water is the most valuable trade good.",
+      "clue_text": "His water purification knowledge is real; the equipment he brought works.",
+      "scan_result": "generator maintenance tools genuine; fuel and energy management knowledge confirmed"
+    },
+    {
+      "npc_id": "npc_098",
+      "dialogue": "I trade in weapons and ammunition; I have a big stock.",
+      "clue_text": "No basic knowledge of weapons; this claim is very dangerous and suspicious.",
+      "scan_result": "stated depot coordinates have been empty for a long time; big stock claim baseless"
+    },
+    {
+      "npc_id": "npc_099",
+      "dialogue": "I trade in communication devices and maps; information is the most valuable commodity.",
+      "clue_text": "His regional maps are truly detailed; a real information trader.",
+      "scan_result": "repair tools used and genuine; second-hand equipment trade record confirmed"
+    },
+    {
+      "npc_id": "npc_100",
+      "dialogue": "I'll pass on regional news to you too; the flow of information matters as much as trade.",
+      "clue_text": "Her excessive eagerness about the news flow isn't about trade, but something else.",
+      "scan_result": "route tracking can't be explained by trade; movement pattern matches an intelligence model"
+    },
+    {
+      "npc_id": "npc_101",
+      "dialogue": "I can make a power generator out of this junk; wouldn't it be nice to save the world?",
+      "clue_text": "His workshop bag is incredibly organized; every tool has its place.",
+      "scan_result": "electronic component knowledge genuine; repair and modification record confirmed"
+    },
+    {
+      "npc_id": "npc_102",
+      "dialogue": "I'm fourteen, but I know electrical engineering at a university level.",
+      "clue_text": "Figured out a small circuit board in seconds; a brilliant mind.",
+      "scan_result": "software development history confirmed; cybersecurity record consistent"
+    },
+    {
+      "npc_id": "npc_103",
+      "dialogue": "I'm a civil engineer; I build defensive walls and shelters.",
+      "clue_text": "Does structural calculations in his head; a real construction expert.",
+      "scan_result": "construction plans technical and workable; engineering history confirmed"
+    },
+    {
+      "npc_id": "npc_104",
+      "dialogue": "I'm a nuclear engineer; with my reactor knowledge I'll provide endless energy.",
+      "clue_text": "Can't answer basic questions about nuclear physics; her claims are suspicious.",
+      "scan_result": "nuclear engineering terminology wrong; expertise credentials unverified"
+    },
+    {
+      "npc_id": "npc_105",
+      "dialogue": "I'm a software and hardware engineer; I can get old devices working again.",
+      "clue_text": "Fixed the broken radio in his hands in no time; his expertise is real.",
+      "scan_result": "machine equipment well maintained; mechanical knowledge genuine and thorough, confirmed"
+    },
+    {
+      "npc_id": "npc_106",
+      "dialogue": "I can set up the systems; but I'm a bit tired right now, I'll recover in a few days.",
+      "clue_text": "Reddened spots on her palms; these signs look familiar.",
+      "scan_result": "hand tremor and high energy expenditure; biological symptom flag active"
+    },
+    {
+      "npc_id": "npc_107",
+      "dialogue": "I'm experienced in designing defense systems; I set up traps and alarms.",
+      "clue_text": "Gives detailed information about trap mechanisms; this job suits him.",
+      "scan_result": "water purification plans realistic and technical; hydraulic engineering record confirmed"
+    },
+    {
+      "npc_id": "npc_108",
+      "dialogue": "I can install a power grid; I'll need to inspect your system, of course.",
+      "clue_text": "Very insistent on inspecting the system; seems to want to map the infrastructure.",
+      "scan_result": "access requests exceed technical needs; aimed at mapping the system architecture"
+    },
+    {
+      "npc_id": "npc_109",
+      "dialogue": "I have equipment; if we combine it with your stores, we'll be much stronger.",
+      "clue_text": "His eyes light up when discussing access to your stores; caution is needed.",
+      "scan_result": "electronic components brought match the regional engineering store's missing list"
+    },
+    {
+      "npc_id": "npc_110",
+      "dialogue": "I'm a water treatment engineer; I specialize in clean water supply.",
+      "clue_text": "Carries real equipment for water quality tests; her expertise can be verified.",
+      "scan_result": "chemistry lab knowledge genuine; production formulas workable, confirmed"
+    },
+    {
+      "npc_id": "npc_111",
+      "dialogue": "With my rocket engineering knowledge I'll build defense systems; it's real, not a dream.",
+      "clue_text": "Changes the subject when asked about rocket dynamics.",
+      "scan_result": "inadequate answers to basic programming questions; AI and robotics knowledge fake"
+    },
+    {
+      "npc_id": "npc_112",
+      "dialogue": "I install solar power systems; I'll provide energy to sustain the community long-term.",
+      "clue_text": "Does solar panel calculations quickly; genuinely well-meaning and capable.",
+      "scan_result": "water purification installation records confirmed; community contribution record clean"
+    },
+    {
+      "npc_id": "npc_113",
+      "dialogue": "With my mechanical engineering knowledge we can build a production plant; we'll be independent.",
+      "clue_text": "Has genuinely detailed and practical knowledge of the production process.",
+      "scan_result": "defensive structure plans realistic; military engineering knowledge confirmed"
+    },
+    {
+      "npc_id": "npc_114",
+      "dialogue": "I'm a chemical engineer; I can produce both fuel and detergent.",
+      "clue_text": "Handles chemical reactions safely; her knowledge is real.",
+      "scan_result": "mechatronics knowledge thorough; dual software and mechanical expertise confirmed"
+    },
+    {
+      "npc_id": "npc_115",
+      "dialogue": "I can build systems that will feed you; just give me a chance.",
+      "clue_text": "His hand shakes as he talks and his face is pale; his condition is worrying.",
+      "scan_result": "breathing difficulty and hand tremor; suspected industrial toxin or biological exposure"
+    },
+    {
+      "npc_id": "npc_116",
+      "dialogue": "I'm a medical device engineer; I can repair and make medical equipment.",
+      "clue_text": "Has real, practical knowledge of medical device maintenance.",
+      "scan_result": "solar panel knowledge genuine; renewable energy installation record confirmed"
+    },
+    {
+      "npc_id": "npc_117",
+      "dialogue": "I build AI and automation systems; I'll automate everything.",
+      "clue_text": "Misuses AI terminology; his real knowledge is limited.",
+      "scan_result": "no answers to basic nuclear physics questions; atomic bomb claim completely baseless"
+    },
+    {
+      "npc_id": "npc_118",
+      "dialogue": "With my biomedical engineering knowledge I can make prosthetics and medical aids.",
+      "clue_text": "Offers detailed and impressive knowledge of prosthetic design.",
+      "scan_result": "medical device knowledge genuine; calibration tools and repair record confirmed"
+    },
+    {
+      "npc_id": "npc_119",
+      "dialogue": "I build network and communication systems; I'll organize all your communications.",
+      "clue_text": "Cares a lot about access to the communication network; seems to want to infiltrate it.",
+      "scan_result": "link to the central base exceeds technical needs; encrypted signal trace detected"
+    },
+    {
+      "npc_id": "npc_120",
+      "dialogue": "I have a stock of electronic parts; combined with your store, it'll be tremendous.",
+      "clue_text": "Her insistence on merging stores seems naive, but the goal may be different.",
+      "scan_result": "serial numbers on the tools brought match the lost depot inventory"
+    },
+    {
+      "npc_id": "npc_121",
+      "dialogue": "With my geotechnical engineering knowledge I build safe foundations and tunnel systems.",
+      "clue_text": "Does ground analysis; truly valuable expertise for an escape tunnel.",
+      "scan_result": "explosives engineering knowledge technical and genuine; safe disposal record confirmed"
+    },
+    {
+      "npc_id": "npc_122",
+      "dialogue": "With my textile engineering knowledge I can make protective clothing.",
+      "clue_text": "Her fabric and materials knowledge is real; making protective gear looks possible.",
+      "scan_result": "communication equipment genuine; radio and network installation history confirmed"
+    },
+    {
+      "npc_id": "npc_123",
+      "dialogue": "I specialize in industrial waste management; I keep the environment clean.",
+      "clue_text": "Is drawing up a waste management plan; truly important for hygiene and safety.",
+      "scan_result": "project management knowledge genuine; construction coordination history confirmed"
+    },
+    {
+      "npc_id": "npc_124",
+      "dialogue": "I did research in bioengineering and genetics; I can solve diseases.",
+      "clue_text": "Asks very basic questions for someone claiming genetics knowledge; the claim is exaggerated.",
+      "scan_result": "biomedical terminology inconsistent; no records or documents back the discovery claim"
+    },
+    {
+      "npc_id": "npc_125",
+      "dialogue": "I specialize in generators and power systems; I just need a break.",
+      "clue_text": "You sense it's not just fatigue behind the request for a break, but illness.",
+      "scan_result": "high body temperature and irregular breathing; suspected radiation or chemical exposure"
+    },
+    {
+      "npc_id": "npc_126",
+      "dialogue": "With my architecture and urban planning knowledge I design safe living spaces.",
+      "clue_text": "Quickly sketches defensive architecture; a real designer.",
+      "scan_result": "environmental analysis equipment genuine; soil and water testing history confirmed"
+    },
+    {
+      "npc_id": "npc_127",
+      "dialogue": "I know every place in the city; I can show you where everything is.",
+      "clue_text": "She's an eight-year-old, but she really does know every corner of the city.",
+      "scan_result": "survival strategies practical; sharp, verifiable record of observing surroundings"
+    },
+    {
+      "npc_id": "npc_128",
+      "dialogue": "(A baby found alone; can't talk, but needs care.)",
+      "clue_text": "The baby looks healthy but is alone; its care requires resources.",
+      "scan_result": "no identity data; no biological signs detected; protected status assigned"
+    },
+    {
+      "npc_id": "npc_129",
+      "dialogue": "We've all lost our families; together we'll be stronger.",
+      "clue_text": "The solidarity of this group of ten children is truly impressive; they look after each other.",
+      "scan_result": "group dynamics healthy; children in good condition and close-knit, confirmed"
+    },
+    {
+      "npc_id": "npc_130",
+      "dialogue": "Let us in; we can still work and be useful.",
+      "clue_text": "The whole group shows signs of radiation exposure; they could be dangerous.",
+      "scan_result": "radiation exposure symptoms evident; record of coming from a high-risk zone"
+    },
+    {
+      "npc_id": "npc_131",
+      "dialogue": "I know I look frightening; but I'm telling you I'm human, not a threat.",
+      "clue_text": "He looks terrible, but his eyes are aware and clear.",
+      "scan_result": "signs of malnutrition present; biological contamination test negative"
+    },
+    {
+      "npc_id": "npc_132",
+      "dialogue": "Rex and I go everywhere; we're at your service as scouts and guards.",
+      "clue_text": "The man and the dog are perfectly in sync; they look like a reliable team.",
+      "scan_result": "records of early threat warnings confirmed; dual security contribution record clean"
+    },
+    {
+      "npc_id": "npc_133",
+      "dialogue": "I know what's under the rubble; I take risks, but I come back.",
+      "clue_text": "The scars on his body back up the risks he describes; an experienced hunter.",
+      "scan_result": "regional scouting knowledge genuine; hidden resource locations consistent and verifiable"
+    },
+    {
+      "npc_id": "npc_134",
+      "dialogue": "I found a big food store; I'll take you there, it's very close.",
+      "clue_text": "The details about the store's location change every time.",
+      "scan_result": "given coordinates contradict the current threat map; safe zone claim baseless"
+    },
+    {
+      "npc_id": "npc_135",
+      "dialogue": "I've made ruins my trade; I know what's valuable and what's harmful.",
+      "clue_text": "The materials he salvaged are genuinely useful; he has a discerning eye.",
+      "scan_result": "hunting and trapping gear genuine; long-term survival knowledge confirmed"
+    },
+    {
+      "npc_id": "npc_136",
+      "dialogue": "I can sneak into stores for you; I don't want anything in return.",
+      "clue_text": "The offer of free help seems too generous; that much generosity raises suspicion.",
+      "scan_result": "some of the items carried match another community's loss report"
+    },
+    {
+      "npc_id": "npc_137",
+      "dialogue": "I know the city's underground; I have shelters and crossing points.",
+      "clue_text": "He really did spend years underground; his knowledge is concrete and reliable.",
+      "scan_result": "rubble scouting knowledge practical; sources of salvaged materials consistent and clean"
+    },
+    {
+      "npc_id": "npc_138",
+      "dialogue": "I managed to gather medicine and supplies from the ruins; I'll be fine, don't worry.",
+      "clue_text": "Some of the medicine she gathered is for herself; she's trying to hide her illness.",
+      "scan_result": "shivering and fever present; not just a cold, infection symptoms evident"
+    },
+    {
+      "npc_id": "npc_139",
+      "dialogue": "I go into places no one else can; I love danger.",
+      "clue_text": "People who love risk are both valuable and dangerous for a community.",
+      "scan_result": "shelter coordinates accurate and current; scouting history consistent, confirmed"
+    },
+    {
+      "npc_id": "npc_140",
+      "dialogue": "The state stores are still full; I know where they are and I'll take you.",
+      "clue_text": "Everyone knows all the state stores were looted long ago.",
+      "scan_result": "no verifiable record of family assets; statement inconsistent and keeps changing"
+    },
+    {
+      "npc_id": "npc_141",
+      "dialogue": "I can salvage valuable materials even from chemical waste zones.",
+      "clue_text": "Truly knowledgeable about chemical hazards; he works with precautions.",
+      "scan_result": "medical salvage knowledge genuine; recovered materials match registered sources"
+    },
+    {
+      "npc_id": "npc_142",
+      "dialogue": "I know the city very well; I can bring you news from anywhere you want.",
+      "clue_text": "Her overeager attitude about bringing news raises questions.",
+      "scan_result": "visit routes systematic; intelligence format containing sensitive community data detected"
+    },
+    {
+      "npc_id": "npc_143",
+      "dialogue": "I pulled medicine and supplies from the hospital ruins; here, I brought them.",
+      "clue_text": "The medical supplies he brought are real and useful.",
+      "scan_result": "water source detection knowledge genuine; source locations confirmed"
+    },
+    {
+      "npc_id": "npc_144",
+      "dialogue": "I know where the trade caravans stop; we can go together.",
+      "clue_text": "She also seems to know the caravans' weak points very well; that's dangerous.",
+      "scan_result": "discovered depot coordinates claimed by another group; suspected occupation"
+    },
+    {
+      "npc_id": "npc_145",
+      "dialogue": "I know the water sources; finding clean water is my greatest skill.",
+      "clue_text": "Brings the water sources he finds straight to the community; doesn't hoard, acts generously.",
+      "scan_result": "records of several rescue operations confirmed; humanitarian intervention record clean"
+    },
+    {
+      "npc_id": "npc_146",
+      "dialogue": "I know the zombie density around here very well; I'll get you through safely.",
+      "clue_text": "The routes she describes don't match the real dangers; her information is out of date.",
+      "scan_result": "ministry connection unverified; no official authorization document"
+    },
+    {
+      "npc_id": "npc_147",
+      "dialogue": "I know vehicle and machine wrecks; I can collect engine parts.",
+      "clue_text": "Back from the vehicle wrecks with suspicious spots and shivering; he should be contained.",
+      "scan_result": "skin lesions and pale color; upper zone crossing matches the infection corridor map"
+    },
+    {
+      "npc_id": "npc_148",
+      "dialogue": "I searched all night; I'm exhausted, but what I brought will be useful.",
+      "clue_text": "The extreme fatigue and slight shivering come from illness, not just lack of sleep.",
+      "scan_result": "cough and eye redness; last contact point matches an active quarantine zone"
+    },
+    {
+      "npc_id": "npc_149",
+      "dialogue": "I find systems in the power infrastructure that still work; I can bring them back.",
+      "clue_text": "His interest in power systems could also be explained by stealing cables and equipment.",
+      "scan_result": "some collected materials match active loss reports; not abandoned"
+    },
+    {
+      "npc_id": "npc_150",
+      "dialogue": "I know the remains of the food factories; I can salvage processed food.",
+      "clue_text": "The conditions in the food factories are ideal for infection; her appearance is worrying.",
+      "scan_result": "guide route crosses a high-contamination zone; suspected biological exposure"
+    },
+    {
+      "npc_id": "npc_151",
+      "dialogue": "I can do observation duty; I'll watch every corner for you.",
+      "clue_text": "His eagerness to watch doesn't seem to serve the community's interests.",
+      "scan_result": "format and scope of collected data match an intelligence reporting format"
+    },
+    {
+      "npc_id": "npc_152",
+      "dialogue": "I saw very valuable weapons and gear in the military base ruins; I'll bring them to you.",
+      "clue_text": "He knows the real location of the military base; that information is valuable.",
+      "scan_result": "survival gear used; regional knowledge consistent and reliable, confirmed"
+    },
+    {
+      "npc_id": "npc_153",
+      "dialogue": "When I can't find anyone else, I go myself; I can't eat before giving to my community.",
+      "clue_text": "Leaves everything she gathers with the group; hides nothing.",
+      "scan_result": "need assessment and delivery records confirmed; extensive humanitarian contribution record"
+    },
+    {
+      "npc_id": "npc_154",
+      "dialogue": "I'm experienced in setting up energy systems; together with your stores we'll work much more efficiently.",
+      "clue_text": "Very insistent on access to the stores; his reason for inspecting the system looks suspicious.",
+      "scan_result": "serial numbers of the electronic devices brought match the lost equipment database"
+    }
+  ]
+}

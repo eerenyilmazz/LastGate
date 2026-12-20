@@ -2,8 +2,7 @@ import React from 'react'
 import { View, Text, TouchableOpacity, StyleSheet, Platform, Modal } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useGameStore } from '../../store/useGameStore'
-import themeData from '../../data/theme.json'
-import uiData from '../../data/ui.json'
+import { theme as themeData, ui as uiData } from '../../i18n/data'
 import { ms } from '../../utils/scale'
 
 const C  = themeData.colors

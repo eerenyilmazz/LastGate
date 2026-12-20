@@ -1,12 +1,13 @@
 import React, { useEffect, useRef } from 'react'
 import { View, Text, TouchableOpacity, StyleSheet, Animated } from 'react-native'
 import { Disaster } from '../../types/game.types'
-import themeData from '../../data/theme.json'
+import { theme as themeData, ui } from '../../i18n/data'
 
 const C  = themeData.colors
 const TY = themeData.typography as any
 const SP = themeData.spacing
 const UI = themeData.ui as any
+const STRINGS = (ui as any).strings as Record<string, string>
 
 interface Props {
   disaster: Disaster
@@ -35,7 +36,7 @@ export const DisasterOverlay: React.FC<Props> = ({ disaster, onContinue }) => {
   return (
     <Animated.View style={[styles.backdrop, { opacity: fade }]}>
       <Animated.View style={[styles.card, { transform: [{ translateX: shake }] }]}>
-        <Text style={styles.label}>FELAKET</Text>
+        <Text style={styles.label}>{STRINGS.disaster_label}</Text>
         <Text style={styles.icon}>{disaster.icon}</Text>
         <Text style={styles.title}>{disaster.title}</Text>
         <Text style={styles.description}>{disaster.description}</Text>
@@ -50,7 +51,7 @@ export const DisasterOverlay: React.FC<Props> = ({ disaster, onContinue }) => {
         </View>
 
         <TouchableOpacity style={styles.btn} onPress={onContinue} activeOpacity={0.8}>
-          <Text style={styles.btnText}>ANLADIM</Text>
+          <Text style={styles.btnText}>{STRINGS.overlay_ok}</Text>
         </TouchableOpacity>
       </Animated.View>
     </Animated.View>

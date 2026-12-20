@@ -1,11 +1,12 @@
 import React from 'react'
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
-import themeData from '../data/theme.json'
+import { theme as themeData, ui } from '../i18n/data'
 
 const C  = themeData.colors
 const TY = themeData.typography as any
 const SP = themeData.spacing
 const R  = themeData.radius
+const STRINGS = (ui as any).strings as Record<string, string>
 
 interface Props {
   children: React.ReactNode
@@ -39,10 +40,10 @@ export class ErrorBoundary extends React.Component<Props, State> {
 
     return (
       <View style={styles.container}>
-        <Text style={styles.title}>Bir hata oluştu</Text>
+        <Text style={styles.title}>{STRINGS.error_title}</Text>
         <Text style={styles.message}>{this.state.error}</Text>
         <TouchableOpacity style={styles.btn} onPress={this.handleReset} activeOpacity={0.8}>
-          <Text style={styles.btnText}>Yeniden Dene</Text>
+          <Text style={styles.btnText}>{STRINGS.error_retry}</Text>
         </TouchableOpacity>
       </View>
     )

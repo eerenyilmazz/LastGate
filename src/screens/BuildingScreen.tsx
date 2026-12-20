@@ -10,9 +10,7 @@ import { useGameStore } from '../store/useGameStore'
 import { BuildingConfig } from '../types/config.types'
 import { StatDelta } from '../types/stat.types'
 import { AppBar } from '../components/AppBar'
-import config from '../data/config.json'
-import themeData from '../data/theme.json'
-import uiData from '../data/ui.json'
+import { config, theme as themeData, ui as uiData } from '../i18n/data'
 import { ms } from '../utils/scale'
 
 const L = uiData.labels

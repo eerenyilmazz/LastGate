@@ -20,7 +20,7 @@
 
 You are the commander of the last gate of the Sector 7 quarantine zone. Every day, strangers arrive asking to be let in. Interrogate them, read between the lines, and decide who enters — one wrong call can bring down the whole city.
 
-The game ships in **Turkish**.
+The game ships in **Turkish** and **English**. Turkish devices get Turkish; every other device language gets English.
 
 ## Screenshots
 
@@ -241,10 +241,15 @@ src/
 ├── store/        useGameStore, useStatStore, useProgressStore, useSettingsStore
 ├── domain/       StatEngine, HiddenSystem, ReturnSystem, EventManager, NPCGenerator, SaveSystem
 ├── hooks/        useGameLoop, useAudio, useRewardedAd
+├── i18n/         data.ts (single import point for game data), en/ (English text overlays)
 └── data/         config, ui, theme, events, scenarios, followups, modifiers, disasters (JSON)
 ```
 
 Game balance lives in `src/data/*.json`, so tuning does not require code changes.
+
+### Localization
+
+`src/data/*.json` holds the Turkish text and all game numbers. `src/i18n/en/*.json` holds only the English text, at the same paths; numbers, ids and keys always come from `src/data`. Import game data from `src/i18n/data`, never straight from `src/data`. When you add or change Turkish text, add the English text too and run `npm run i18n:check`.
 
 Save data is stored under five AsyncStorage keys: `lastgate_game`, `lastgate_stats`, `lastgate_progress`, `lastgate_npc_queue`, `lastgate_settings`.
 

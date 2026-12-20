@@ -1,0 +1,272 @@
+[
+  {
+    "npc_id": "npc_002",
+    "dialogue": "Dr. Ji-hun Park is back. 'The hospital is out of medicine. I need help from the city's stock — or we'll lose the patients.'",
+    "outcome_accept": "Dr. Park used the medicine to boost immunity.",
+    "outcome_reject": "Without medicine, the hospital couldn't stop the outbreak."
+  },
+  {
+    "npc_id": "npc_003",
+    "dialogue": "Dr. Keiko Tanaka returned. 'The research is done — but the lab needs equipment. Will you invest?'",
+    "outcome_accept": "Tanaka's vaccine research paid off. Immunity surges.",
+    "outcome_reject": "The research was left unfinished. The chance is gone."
+  },
+  {
+    "npc_id": "npc_005",
+    "dialogue": "Ayşe Kaya came to the gate. 'The village has been hit by the outbreak. I need permission to bring the people there here.'",
+    "outcome_accept": "The villagers were saved and the population grew — but so did the risk of disease.",
+    "outcome_reject": "The villagers were left without help. The people's morale dropped."
+  },
+  {
+    "npc_id": "npc_008",
+    "dialogue": "Emre Şahin came back empty-handed. 'We found a group of children outside, but we have no vehicle to move them. Can you assign one?'",
+    "outcome_accept": "The children were rescued. Hope came to the city.",
+    "outcome_reject": "No vehicle was found. Contact with the children was lost."
+  },
+  {
+    "npc_id": "npc_027",
+    "dialogue": "Hatice Yıldırım returned. 'The fields have dried up. Either set aside resources for an irrigation canal, or forget this year's harvest.'",
+    "outcome_accept": "The irrigation canal opened. The harvest was saved.",
+    "outcome_reject": "The fields turned barren. Food shortages began."
+  },
+  {
+    "npc_id": "npc_028",
+    "dialogue": "Mehmet Çiftçi arrived, excited. 'I found an old seed store — it's full. But we need soldiers to reach it.'",
+    "outcome_accept": "The store was opened. Enough seed for months was brought back.",
+    "outcome_reject": "The store fell into other hands."
+  },
+  {
+    "npc_id": "npc_030",
+    "dialogue": "Ahmet Toprak came back out of breath. 'The neighboring settlement is about to start a war over food. Give them food or prepare for war.'",
+    "outcome_accept": "Peace was made. The neighbors became allies.",
+    "outcome_reject": "The raid came. Lives were lost."
+  },
+  {
+    "npc_id": "npc_053",
+    "dialogue": "Phoenix is back. 'There's a new threat in the east. Stopping it takes extra soldiers and weapons — but it's expensive.'",
+    "outcome_accept": "The threat was pushed back. The defense line grew stronger.",
+    "outcome_reject": "The eastern line collapsed. Heavy losses."
+  },
+  {
+    "npc_id": "npc_054",
+    "dialogue": "Kenan Arslan returned. 'Groups of deserters are approaching the city. Let them in — or send reinforcements to the border.'",
+    "outcome_accept": "The deserters became reliable fighters.",
+    "outcome_reject": "Without reinforcements, the border came under heavy pressure."
+  },
+  {
+    "npc_id": "npc_055",
+    "dialogue": "Ceyda Yılmaz came back wounded. 'I walked into a trap while scouting. I need resources for medical help.'",
+    "outcome_accept": "Ceyda recovered and rejoined the group; morale rose.",
+    "outcome_reject": "Left untreated, Ceyda had to step down from duty."
+  },
+  {
+    "npc_id": "npc_077",
+    "dialogue": "Fuat Sarraf is back. 'I made a deal with the traders in the west — but they want payment up front for the goods. It's risky, but the payoff is big.'",
+    "outcome_accept": "The trade deal paid off. The economy came back to life.",
+    "outcome_reject": "The chance slipped away. The traders made a deal with someone else."
+  },
+  {
+    "npc_id": "npc_078",
+    "dialogue": "Dilara Özcan returned in secret. 'The northern group is playing both sides. If I get resources to expose them, I can bring in a big gain.'",
+    "outcome_accept": "The double-agent network was taken down. Gains for the economy and security.",
+    "outcome_reject": "The spy network kept growing. Losses mounted."
+  },
+  {
+    "npc_id": "npc_079",
+    "dialogue": "Cemil Akyüz is back. 'We found an abandoned warehouse in the south — full of goods. But others are after it too; we need a fast decision.'",
+    "outcome_accept": "The warehouse was secured. A big gain.",
+    "outcome_reject": "Rivals took the warehouse."
+  },
+  {
+    "npc_id": "npc_080",
+    "dialogue": "Hacer Uysal returned. 'Counterfeit money is circulating in the city. Rooting it out takes a short-term economic sacrifice.'",
+    "outcome_accept": "The counterfeit ring was cleaned out. The economy was saved in the long run.",
+    "outcome_reject": "The counterfeiters grew stronger. The economy took more damage."
+  },
+  {
+    "npc_id": "npc_102",
+    "dialogue": "Kim Ji-young came running. 'I can fix the water purification system — but I need parts. Set aside some of the economy.'",
+    "outcome_accept": "The water system was repaired. Outbreak risk dropped.",
+    "outcome_reject": "Dirty water kept spreading. The health crisis grew."
+  },
+  {
+    "npc_id": "npc_103",
+    "dialogue": "Tarkan Bilgin returned. 'I can reinforce the defensive walls, but I need building materials — and time.'",
+    "outcome_accept": "The walls were reinforced. The city is much safer.",
+    "outcome_reject": "The walls stayed weak. The gap in the defenses grew."
+  },
+  {
+    "npc_id": "npc_104",
+    "dialogue": "Ayla Kesen returned. 'I built a radio receiver — but it needs fuel for power. Can we spend some of our food stock?'",
+    "outcome_accept": "The radio network was set up. Scouting capacity increased.",
+    "outcome_reject": "The radio project was left unfinished."
+  },
+  {
+    "npc_id": "npc_105",
+    "dialogue": "Serkan Boztaş is back. 'I can expand the power generator — but I need economic support for materials.'",
+    "outcome_accept": "The generator was expanded. Every system got stronger.",
+    "outcome_reject": "The generator kept falling short."
+  },
+  {
+    "npc_id": "npc_128",
+    "dialogue": "A messenger came from the family looking after the baby. 'The child is sick. We urgently need resources for medical help.'",
+    "outcome_accept": "The baby recovered. A spark of hope lit up the city.",
+    "outcome_reject": "No help came. The loss shook everyone's morale."
+  },
+  {
+    "npc_id": "npc_129",
+    "dialogue": "One of the children's group came back. 'The older ones can't cope anymore. They need someone to train them.'",
+    "outcome_accept": "The young generation became the city's defenders.",
+    "outcome_reject": "The children scattered. There were losses."
+  },
+  {
+    "npc_id": "npc_131",
+    "dialogue": "The man who looked like a zombie came back, healthier this time. 'There's a small group of survivors outside. Will you help me bring them in?'",
+    "outcome_accept": "The survivors were rescued. The city's population grew stronger.",
+    "outcome_reject": "The group was left stranded outside."
+  },
+  {
+    "npc_id": "npc_101",
+    "dialogue": "Gizmo is back. 'I found parts for an alarm system — but I need help from the defense unit to install it.'",
+    "outcome_accept": "The early warning system went live. Defense grew stronger.",
+    "outcome_reject": "The alarm was never installed. The first raid caught us unprepared."
+  },
+  {
+    "npc_id": "npc_052",
+    "dialogue": "The Fighting Mothers' representative returned. 'We took losses, but we held the border. We're asking for medical support for our wounded.'",
+    "outcome_accept": "The wounded recovered. The Fighting Mothers came back stronger.",
+    "outcome_reject": "Left without support, the group broke up. The border defense weakened."
+  },
+  {
+    "npc_id": "npc_076",
+    "dialogue": "Pastor John is back. 'The congregation gathered aid. But we need a safe route to hand it out — do you want to send soldiers?'",
+    "outcome_accept": "The aid was handed out. The people's morale rose.",
+    "outcome_reject": "The route stayed dangerous. The aid never arrived."
+  },
+  {
+    "npc_id": "npc_051",
+    "dialogue": "Marcus and his group returned. 'Our supplies ran out after a long scouting trip. If you support us, we can secure the northern route.'",
+    "outcome_accept": "The northern route is secure. A long-term defense advantage was gained.",
+    "outcome_reject": "Marcus's group broke up. The north stayed dangerous."
+  },
+  {
+    "npc_id": "npc_006",
+    "dialogue": "Leyla Öztürk was waiting at the gate. 'The village harvest was destroyed. Will you give us seed grain — in return, half of the next harvest is yours.'",
+    "outcome_accept": "The seed was given. The harvest came back twice as large.",
+    "outcome_reject": "The village went hungry. The food coming from there stopped."
+  },
+  {
+    "npc_id": "npc_009",
+    "dialogue": "Nalan Koç came back, excited. 'I came across an abandoned granary by the river — it's full, but it's in a dangerous area. I want protection.'",
+    "outcome_accept": "The granary was cleared. A big food gain.",
+    "outcome_reject": "The granary fell into someone else's hands."
+  },
+  {
+    "npc_id": "npc_011",
+    "dialogue": "Zehra Polat came back. 'I expanded the farmers' network. But irrigation needs engineering support — can you organize it within a week?'",
+    "outcome_accept": "The irrigation project was completed successfully. Food production rose.",
+    "outcome_reject": "The project was put on hold. The farmers were disappointed."
+  },
+  {
+    "npc_id": "npc_016",
+    "dialogue": "Oğuzhan Turan is back. 'There's an old military depot outside the city. It's full of weapons and gear, but getting in takes a strong team.'",
+    "outcome_accept": "The depot was taken. Weapon capacity rose sharply.",
+    "outcome_reject": "The depot was left alone. Others went there later."
+  },
+  {
+    "npc_id": "npc_018",
+    "dialogue": "Caner Işık returned. 'I can reinforce the northern defense line — but the materials are very expensive. Can you set aside some of the economy?'",
+    "outcome_accept": "The northern line grew stronger. The first attack was easily repelled.",
+    "outcome_reject": "The northern line stayed weak."
+  },
+  {
+    "npc_id": "npc_019",
+    "dialogue": "Pınar Kılıç came back with secret information. 'I learned that a rival group plans to cut our trade route. Do you want to act first?'",
+    "outcome_accept": "The route was secured. Trade gains were made.",
+    "outcome_reject": "The route was cut. The economy took a heavy blow."
+  },
+  {
+    "npc_id": "npc_020",
+    "dialogue": "Alper Şen arrived out of breath. 'There's a large trade caravan in the west. They want to deal with you — but we need to decide fast; others are after them too.'",
+    "outcome_accept": "The caravan accepted the deal. A big economic gain.",
+    "outcome_reject": "The caravan made a deal with another city."
+  },
+  {
+    "npc_id": "npc_022",
+    "dialogue": "Grandpa Bekir is back. 'There's a small community of elders — people full of wisdom. If you give them shelter, they'll bring morale and knowledge of immunity to the city.'",
+    "outcome_accept": "The elders became the city's source of experience.",
+    "outcome_reject": "The community scattered. Their wisdom was lost."
+  },
+  {
+    "npc_id": "npc_031",
+    "dialogue": "Emine Sarı returned. 'I expanded the northern fields, but there's a pest crisis. I need economic support for spraying.'",
+    "outcome_accept": "The pests were wiped out. The harvest was saved.",
+    "outcome_reject": "The pests spread. A big food loss."
+  },
+  {
+    "npc_id": "npc_035",
+    "dialogue": "Rukiye Bozkurt is back. 'There are families fleeing the nearby villages. I want to bring them in, but I don't know if the city has the capacity.'",
+    "outcome_accept": "The families were rescued. The population grew and resources were stretched.",
+    "outcome_reject": "The families were left helpless. The people's morale dropped."
+  },
+  {
+    "npc_id": "npc_040",
+    "dialogue": "Songül Çelik returned. 'I built a system that can make energy from the city's waste. I need economic support to start it.'",
+    "outcome_accept": "The energy system went live. Every resource got a little stronger.",
+    "outcome_reject": "The project was shelved. The chance is gone."
+  },
+  {
+    "npc_id": "npc_044",
+    "dialogue": "Gönül Kaya is back. 'I noticed a strange change in zombie behavior. I need lab equipment to study it — can you find some?'",
+    "outcome_accept": "The research was completed. A new defense strategy was developed.",
+    "outcome_reject": "The research couldn't be done. The zombie threat remains a mystery."
+  },
+  {
+    "npc_id": "npc_057",
+    "dialogue": "Şule Demirci returned. 'I found new farmland in the northern area. But we need soldiers to clear it — there are zombies around it.'",
+    "outcome_accept": "The land was cleared and opened for planting. Food capacity grew.",
+    "outcome_reject": "The land couldn't be taken."
+  },
+  {
+    "npc_id": "npc_060",
+    "dialogue": "Melek Avcı is back. 'Serious inflation is about to hit the market. Do you want me to take emergency economic measures to stop it?'",
+    "outcome_accept": "Inflation was prevented. The economy stabilized.",
+    "outcome_reject": "Inflation exploded. The economy took serious damage."
+  },
+  {
+    "npc_id": "npc_065",
+    "dialogue": "Derya Keskin returned. 'I managed to steer a zombie horde on the eastern border. Can you set up a defense line to funnel them?'",
+    "outcome_accept": "The zombie horde was lured into a trap and destroyed.",
+    "outcome_reject": "The horde got close to the city. The defense lines were strained."
+  },
+  {
+    "npc_id": "npc_082",
+    "dialogue": "Sevgi Akar is back. 'I found a group of injured children. Saving them takes a medical team and transport.'",
+    "outcome_accept": "The children were rescued. Hope and people came to the city.",
+    "outcome_reject": "The children were left without help. The tragedy shook the city."
+  },
+  {
+    "npc_id": "npc_086",
+    "dialogue": "Tuba Öztaş returned. 'I found a medicine depot that was thought to be lost. But bringing it back takes a security team.'",
+    "outcome_accept": "The depot was recovered. Medical capacity rose significantly.",
+    "outcome_reject": "The depot couldn't be taken. The medicine shortage grew."
+  },
+  {
+    "npc_id": "npc_090",
+    "dialogue": "Nur Tekin is back. 'I built a reliable news network in the city. But keeping it going needs a little economic support.'",
+    "outcome_accept": "The news network became the city's eyes and ears. Defense grew stronger.",
+    "outcome_reject": "The network fell apart. Threats are noticed too late."
+  },
+  {
+    "npc_id": "npc_095",
+    "dialogue": "Selin Demirbaş returned. 'I reached a group in the south that's falling apart. Do you want to bring them into the city — it means sharing resources.'",
+    "outcome_accept": "The group joined the city. Both population and economy grew stronger.",
+    "outcome_reject": "The group made a deal with someone else. The chance is gone."
+  },
+  {
+    "npc_id": "npc_107",
+    "dialogue": "Mert Karaman is back. 'I want to reopen the eastern bazaar. If you give me security support, I can revive trade.'",
+    "outcome_accept": "The bazaar opened. The economy came back to life in a big way.",
+    "outcome_reject": "The bazaar stayed closed. Trade never took off."
+  }
+]

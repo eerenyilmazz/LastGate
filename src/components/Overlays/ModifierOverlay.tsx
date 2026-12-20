@@ -1,12 +1,13 @@
 import React from 'react'
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
 import { useGameStore } from '../../store/useGameStore'
-import themeData from '../../data/theme.json'
+import { theme as themeData, ui } from '../../i18n/data'
 
 const C  = themeData.colors
 const TY = themeData.typography as any
 const SP = themeData.spacing
 const UI = themeData.ui as any
+const STRINGS = (ui as any).strings as Record<string, string>
 
 interface Props {
   onContinue: () => void
@@ -19,13 +20,13 @@ export const ModifierOverlay: React.FC<Props> = ({ onContinue }) => {
   return (
     <View style={styles.backdrop}>
       <View style={styles.card}>
-        <Text style={styles.label}>BU SEFERİN KURALI</Text>
-        <Text style={styles.sub}>1. günü atlattın. Artık bu kural devrede.</Text>
+        <Text style={styles.label}>{STRINGS.modifier_label}</Text>
+        <Text style={styles.sub}>{STRINGS.modifier_sub}</Text>
         <Text style={styles.icon}>{mod.icon}</Text>
         <Text style={styles.name}>{mod.name}</Text>
         <Text style={styles.description}>{mod.description}</Text>
         <TouchableOpacity style={styles.btn} onPress={onContinue} activeOpacity={0.8}>
-          <Text style={styles.btnText}>ANLADIM</Text>
+          <Text style={styles.btnText}>{STRINGS.overlay_ok}</Text>
         </TouchableOpacity>
       </View>
     </View>

@@ -7,21 +7,24 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useRewardedAd } from '../../hooks/useRewardedAd'
 import { useSettingsStore } from '../../store/useSettingsStore'
 import { GameOverReason } from '../../types/game.types'
-import themeData from '../../data/theme.json'
+import { StatType } from '../../types/stat.types'
+import { theme as themeData, ui } from '../../i18n/data'
 import { ms } from '../../utils/scale'
 
 const C    = themeData.colors
 const TY   = themeData.typography as any
 const R    = themeData.radius
 const MONO = Platform.select(themeData.ui.font_mono) as string
+const STRINGS    = (ui as any).strings as Record<string, string>
+const STAT_NAMES = themeData.ui.stat_names_tr as Record<StatType, string>
 
-const REASON_LABELS: Record<GameOverReason, { icon: string; stat: string; rescue: string }> = {
-  starvation: { icon: '🌾', stat: 'Yiyecek',    rescue: '+25 Yiyecek' },
-  plague:     { icon: '💊', stat: 'Bağışıklık', rescue: '+20 Bağışıklık' },
-  breach:     { icon: '🛡', stat: 'Savunma',    rescue: '+20 Savunma' },
-  extinction: { icon: '👥', stat: 'Nüfus',      rescue: '+15 Nüfus' },
-  collapse:   { icon: '💰', stat: 'Ekonomi',    rescue: '+20 Ekonomi' },
-  victory:    { icon: '🏆', stat: '',           rescue: '' },
+const REASON_LABELS: Record<GameOverReason, { icon: string; stat: StatType | null; amount: number }> = {
+  starvation: { icon: '🌾', stat: 'food',       amount: 25 },
+  plague:     { icon: '💊', stat: 'immunity',   amount: 20 },
+  breach:     { icon: '🛡', stat: 'defense',    amount: 20 },
+  extinction: { icon: '👥', stat: 'population', amount: 15 },
+  collapse:   { icon: '💰', stat: 'economy',    amount: 20 },
+  victory:    { icon: '🏆', stat: null,         amount: 0 },
 }
 
 
@@ -51,6 +54,8 @@ export const StatRescue: React.FC<Props> = ({ reason, onRescue, onGiveUp }) => {
   }, [ad.isLoaded])
 
   const info       = REASON_LABELS[reason]
+  const statName   = info.stat ? STAT_NAMES[info.stat] : ''
+  const rescueText = info.stat ? `+${info.amount} ${statName}` : ''
   const canAd      = ad.isAvailable && ad.canShow(settings.difficulty)
   const adReady    = canAd && ad.isLoaded
   const adFetching = canAd && !ad.isLoaded && !adTimedOut
@@ -69,11 +74,11 @@ export const StatRescue: React.FC<Props> = ({ reason, onRescue, onGiveUp }) => {
       <View style={styles.card}>
 
         <Text style={styles.warningIcon}>⚠️</Text>
-        <Text style={[styles.title, { fontFamily: MONO }]}>KRİTİK TEHLİKE</Text>
+        <Text style={[styles.title, { fontFamily: MONO }]}>{STRINGS.rescue_title}</Text>
         <Text style={[styles.sub, { fontFamily: MONO }]}>
-          {info.icon} {info.stat} kritik seviyeye düştü
+          {STRINGS.rescue_stat_critical.replace('{icon}', info.icon).replace('{stat}', statName)}
         </Text>
-        <Text style={[styles.rescue, { fontFamily: MONO }]}>{info.rescue} kurtarma</Text>
+        <Text style={[styles.rescue, { fontFamily: MONO }]}>{STRINGS.rescue_amount.replace('{rescue}', rescueText)}</Text>
 
         <View style={styles.divider} />
 
@@ -90,9 +95,9 @@ export const StatRescue: React.FC<Props> = ({ reason, onRescue, onGiveUp }) => {
             }
             <View style={{ flex: 1 }}>
               <Text style={[styles.adBtnTitle, { fontFamily: MONO }]}>
-                {adFetching ? 'Reklam yükleniyor...' : 'Reklam İzle'}
+                {adFetching ? STRINGS.ad_loading : STRINGS.ad_watch}
               </Text>
-              <Text style={[styles.adBtnSub, { fontFamily: MONO }]}>Ücretsiz kurtarma</Text>
+              <Text style={[styles.adBtnSub, { fontFamily: MONO }]}>{STRINGS.ad_free_rescue}</Text>
             </View>
             {adReady && <Text style={[styles.adBtnArrow, { color: C.query }]}>›</Text>}
           </TouchableOpacity>
@@ -102,15 +107,15 @@ export const StatRescue: React.FC<Props> = ({ reason, onRescue, onGiveUp }) => {
             <Text style={styles.adBtnIcon}>📵</Text>
             <View style={{ flex: 1 }}>
               <Text style={[styles.adBtnTitle, { fontFamily: MONO, color: C.text_muted }]}>
-                Reklam şu an mevcut değil
+                {STRINGS.ad_unavailable}
               </Text>
-              <Text style={[styles.adBtnSub, { fontFamily: MONO }]}>Daha sonra tekrar dene</Text>
+              <Text style={[styles.adBtnSub, { fontFamily: MONO }]}>{STRINGS.ad_try_later}</Text>
             </View>
           </View>
         )}
 
         <TouchableOpacity style={styles.giveUpBtn} onPress={onGiveUp} activeOpacity={0.7}>
-          <Text style={[styles.giveUpText, { fontFamily: MONO }]}>Teslim Ol</Text>
+          <Text style={[styles.giveUpText, { fontFamily: MONO }]}>{STRINGS.rescue_give_up}</Text>
         </TouchableOpacity>
 
       </View>

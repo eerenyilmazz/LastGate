@@ -2,7 +2,7 @@ import { create } from 'zustand'
 import { StatState, StatDelta, StatType } from '../types/stat.types'
 import { GameOverReason } from '../types/game.types'
 import { StatEngine } from '../domain/StatEngine'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 interface StatStore {
   stats: StatState

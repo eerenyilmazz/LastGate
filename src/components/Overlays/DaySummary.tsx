@@ -6,9 +6,7 @@ import { useGameStore } from '../../store/useGameStore'
 import { useSettingsStore } from '../../store/useSettingsStore'
 import { useRewardedAd } from '../../hooks/useRewardedAd'
 import { StatType } from '../../types/stat.types'
-import themeData from '../../data/theme.json'
-import config from '../../data/config.json'
-import uiData from '../../data/ui.json'
+import { theme as themeData, config, ui as uiData } from '../../i18n/data'
 import { ms, s } from '../../utils/scale'
 
 const TY = themeData.typography as any
@@ -16,6 +14,7 @@ const SP = themeData.spacing
 const R  = themeData.radius
 const C           = themeData.colors
 const LABELS      = uiData.labels
+const STRINGS     = (uiData as any).strings as Record<string, string>
 const ROLE_LABELS = uiData.role_synergy_labels as Record<string, string>
 const ROLE_COLORS = themeData.ui.role_colors   as Record<string, string>
 
@@ -185,9 +184,9 @@ export const DaySummary: React.FC<Props> = ({ onContinue, onBuilding, onAdSP }) 
           >
             <Text style={styles.spAdIcon}>📺</Text>
             <View style={{ flex: 1 }}>
-              <Text style={[styles.spAdTitle, { fontFamily: MONO }]}>Reklam İzle → +{reward} SP</Text>
+              <Text style={[styles.spAdTitle, { fontFamily: MONO }]}>{STRINGS.ad_watch_sp.replace('{reward}', String(reward))}</Text>
               <Text style={[styles.spAdSub, { fontFamily: MONO }]}>
-                {adFetching ? 'Yükleniyor...' : 'Günde bir kez'}
+                {adFetching ? STRINGS.ad_loading_short : STRINGS.ad_once_per_day}
               </Text>
             </View>
             {adLoading || adFetching

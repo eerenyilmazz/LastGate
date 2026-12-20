@@ -34,6 +34,9 @@ jobs:
       - name: TypeScript type check
         run: npx tsc --noEmit
 
+      - name: Translation check
+        run: npm run i18n:check
+
   # ── Did a push to main touch anything that ends up in the app? ──────────
   # Docs, README, .github, privacy-policy etc. must not spend EAS build quota.
   app-changes:

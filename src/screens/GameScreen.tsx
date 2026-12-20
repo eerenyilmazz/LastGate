@@ -31,9 +31,7 @@ import { NotificationOverlay } from '../components/Overlays/NotificationOverlay'
 import { TutorialOverlay } from '../components/Overlays/TutorialOverlay'
 import { StatType, StatDelta } from '../types/stat.types'
 import { NPCRole } from '../types/npc.types'
-import config from '../data/config.json'
-import themeData from '../data/theme.json'
-import uiData from '../data/ui.json'
+import { config, theme as themeData, ui as uiData } from '../i18n/data'
 import { ms, fs, s } from '../utils/scale'
 
 const TY   = themeData.typography as any
@@ -53,13 +51,9 @@ const ROLE_TR       = themeData.ui.role_names_tr as Record<string, string>
 const STAT_NAMES    = (themeData.ui as any).stat_names_tr as Record<string, string>
 
 const QUERY_COSTS = config.query_costs as Record<string, number>[]
-const STAT_TR: Record<string, string> = {
-  immunity: 'Bağışıklık', food: 'Yiyecek',
-  population: 'Nüfus', defense: 'Savunma', economy: 'Ekonomi',
-}
 const formatCost = (idx: number): string =>
   Object.entries(QUERY_COSTS[idx] ?? {})
-    .map(([k, v]) => `${STAT_TR[k] ?? k} ${v}`)
+    .map(([k, v]) => `${STAT_NAMES[k] ?? k} ${v}`)
     .join('  ·  ')
 
 const StatIcon = React.memo<{
@@ -352,7 +346,7 @@ export const GameScreen: React.FC<Props> = ({ onMainMenu, onAbandonGame, playSFX
             <>
               <View style={styles.queryStripHeader}>
                 <Text style={[styles.queryStripLabel, { fontFamily: MONO, color: queryResult.isFree ? C.query : C.accept_glow }]}>
-                  {queryResult.isFree ? '[ GÖZLEM ]' : '[ DERİN TARAMA ]'}
+                  {queryResult.isFree ? STRINGS.query_observe_tag : STRINGS.query_deep_tag}
                 </Text>
                 {!queryResult.isFree && (
                   <Text style={[styles.queryStripCost, { fontFamily: MONO, color: C.text_muted }]}>

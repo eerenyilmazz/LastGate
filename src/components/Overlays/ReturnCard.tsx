@@ -1,7 +1,7 @@
 import React from 'react'
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native'
 import { NPCReturn } from '../../types/return.types'
-import themeData from '../../data/theme.json'
+import { theme as themeData, ui } from '../../i18n/data'
 
 const C        = themeData.colors
 const TY       = themeData.typography as any
@@ -10,6 +10,8 @@ const UI       = themeData.ui as any
 const ROLE_CLR = themeData.ui.role_colors as Record<string, string>
 const ROLE_TR  = themeData.ui.role_names_tr as Record<string, string>
 const MONO     = Platform.select(themeData.ui.font_mono) as string
+const STRINGS  = (ui as any).strings as Record<string, string>
+const LABELS   = ui.labels
 
 interface Props {
   ret: NPCReturn
@@ -23,7 +25,7 @@ export const ReturnCard: React.FC<Props> = ({ ret, onChoice }) => {
   return (
     <View style={styles.backdrop}>
       <View style={styles.card}>
-        <Text style={[styles.returnLabel, { fontFamily: MONO }]}>KARAR ANI</Text>
+        <Text style={[styles.returnLabel, { fontFamily: MONO }]}>{STRINGS.return_label}</Text>
 
         <View style={[styles.roleBadge, { borderColor: roleColor }]}>
           <Text style={[styles.roleText, { color: roleColor, fontFamily: MONO }]}>
@@ -41,7 +43,7 @@ export const ReturnCard: React.FC<Props> = ({ ret, onChoice }) => {
             onPress={() => onChoice('reject')}
             activeOpacity={0.8}
           >
-            <Text style={[styles.btnText, { fontFamily: MONO, color: C.reject_glow }]}>RET</Text>
+            <Text style={[styles.btnText, { fontFamily: MONO, color: C.reject_glow }]}>{LABELS.btn_reject}</Text>
           </TouchableOpacity>
 
           <TouchableOpacity
@@ -49,7 +51,7 @@ export const ReturnCard: React.FC<Props> = ({ ret, onChoice }) => {
             onPress={() => onChoice('accept')}
             activeOpacity={0.8}
           >
-            <Text style={[styles.btnText, { fontFamily: MONO, color: C.accept_glow }]}>KABUL</Text>
+            <Text style={[styles.btnText, { fontFamily: MONO, color: C.accept_glow }]}>{LABELS.btn_accept}</Text>
           </TouchableOpacity>
         </View>
       </View>

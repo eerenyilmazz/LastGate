@@ -4,9 +4,7 @@ import {
   StyleSheet, Platform,
 } from 'react-native'
 import { useSettingsStore } from '../store/useSettingsStore'
-import themeData from '../data/theme.json'
-import uiData from '../data/ui.json'
-import config from '../data/config.json'
+import { theme as themeData, ui as uiData, config } from '../i18n/data'
 import { ms, s } from '../utils/scale'
 
 const C  = themeData.colors
@@ -151,7 +149,7 @@ export const AppBar: React.FC<AppBarProps> = ({ onMainMenu, onAbandonGame }) => 
               style={styles.closeButton}
               activeOpacity={0.8}
             >
-              <Text style={[styles.closeButtonText, { fontFamily: MONO }]}>[ KAPAT ]</Text>
+              <Text style={[styles.closeButtonText, { fontFamily: MONO }]}>{STRINGS.appbar_close}</Text>
             </TouchableOpacity>
 
           </View>
@@ -183,7 +181,7 @@ export const AppBar: React.FC<AppBarProps> = ({ onMainMenu, onAbandonGame }) => 
               style={[confirm.btn, confirm.btnExit, { marginBottom: 8 }]}
               activeOpacity={0.8}
             >
-              <Text style={[confirm.btnText, confirm.btnExitText, { fontFamily: MONO }]}>KAYDET & ÇIK</Text>
+              <Text style={[confirm.btnText, confirm.btnExitText, { fontFamily: MONO }]}>{STRINGS.appbar_save_exit}</Text>
             </TouchableOpacity>
 
             {onAbandonGame && (
@@ -192,7 +190,7 @@ export const AppBar: React.FC<AppBarProps> = ({ onMainMenu, onAbandonGame }) => 
                 style={[confirm.btn, confirm.btnAbandon]}
                 activeOpacity={0.8}
               >
-                <Text style={[confirm.btnText, confirm.btnAbandonText, { fontFamily: MONO }]}>BIRAK & ÇIK</Text>
+                <Text style={[confirm.btnText, confirm.btnAbandonText, { fontFamily: MONO }]}>{STRINGS.appbar_abandon_exit}</Text>
               </TouchableOpacity>
             )}
 

@@ -5,7 +5,7 @@ import { GameEvent } from '../types/event.types'
 import { PendingTrait } from '../domain/HiddenSystem'
 import { RunModifier } from '../types/modifier.types'
 import { NPCReturn, PendingDelayed } from '../types/return.types'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 interface GameStore extends GameState {
   pendingTraits: PendingTrait[]

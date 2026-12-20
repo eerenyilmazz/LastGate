@@ -1,6 +1,6 @@
 import { HiddenTrait } from '../types/npc.types'
 import { StatDelta, StatState } from '../types/stat.types'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 const FX     = config.trait_effects
 const EXPIRY = config.trait_expiry_days

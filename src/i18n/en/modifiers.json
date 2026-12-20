@@ -1,0 +1,82 @@
+[
+  {
+    "id": "famine",
+    "name": "Time of Scarcity",
+    "description": "Food consumption is up 50%. Manage your resources carefully."
+  },
+  {
+    "id": "golden_age",
+    "name": "Golden Age",
+    "description": "Negative NPC effects reduced by 30%. A relatively peaceful time."
+  },
+  {
+    "id": "soldier_power",
+    "name": "Wartime",
+    "description": "Soldiers are twice as strong this run. Prioritize defense."
+  },
+  {
+    "id": "shadow_plague",
+    "name": "Shadow Plague",
+    "description": "An unknown disease is spreading. Starting immunity is low and food consumption is higher."
+  },
+  {
+    "id": "free_scout",
+    "name": "Free Recon",
+    "description": "All queries are free this run. But be careful."
+  },
+  {
+    "id": "supply_drop",
+    "name": "Supply Day",
+    "description": "Emergency supplies reached the zone. Food and economy start high."
+  },
+  {
+    "id": "harsh_start",
+    "name": "Rough Start",
+    "description": "The sector is in ruins. Immunity and food are at critical levels."
+  },
+  {
+    "id": "refugee_wave",
+    "name": "Refugee Wave",
+    "description": "Exactly 3 people at your gate every day. No breaks."
+  },
+  {
+    "id": "quiet_days",
+    "name": "Quiet Days",
+    "description": "The gate is calm. Only 1 person comes each day."
+  },
+  {
+    "id": "doctor_era",
+    "name": "Age of Medicine",
+    "description": "Doctors are twice as effective this run. Strengthen the health sector."
+  },
+  {
+    "id": "trader_market",
+    "name": "Trade Era",
+    "description": "Traders are twice as valuable this run. Put the economy first."
+  },
+  {
+    "id": "engineer_boom",
+    "name": "Age of Engineering",
+    "description": "Engineers are twice as effective this run. Focus on building."
+  },
+  {
+    "id": "paranoia",
+    "name": "Paranoia",
+    "description": "Rejecting people costs more. Are you sure who was right?"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortification",
+    "description": "Defense starts strong, but the economy paid the price."
+  },
+  {
+    "id": "population_boom",
+    "name": "Population Boom",
+    "description": "Farmers are twice as effective, but the growing population eats more food."
+  },
+  {
+    "id": "wasteland",
+    "name": "Barren Lands",
+    "description": "The land is barren and resources are scarce. Every decision has heavier consequences."
+  }
+]

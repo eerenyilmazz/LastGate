@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { ProgressState } from '../types/game.types'
 import { AchievementId, AchievementCheckInput, evaluateAchievements } from '../types/achievement.types'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 interface ProgressStore extends ProgressState {
   achievements:    AchievementId[]

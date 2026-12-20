@@ -1,0 +1,77 @@
+[
+  {
+    "id": "warehouse_fire",
+    "title": "Warehouse Fire",
+    "description": "The food stores were set on fire. The city is going hungry."
+  },
+  {
+    "id": "plague_outbreak",
+    "title": "Outbreak",
+    "description": "An unknown virus is spreading fast inside the city."
+  },
+  {
+    "id": "economic_crash",
+    "title": "Economic Collapse",
+    "description": "The markets crashed and trade stopped. The treasury is empty."
+  },
+  {
+    "id": "wall_breach",
+    "title": "Defense Line Destroyed",
+    "description": "The east wall was razed to the ground. The city is defenseless."
+  },
+  {
+    "id": "famine",
+    "title": "Famine",
+    "description": "The fields are burned and the herds are gone."
+  },
+  {
+    "id": "raid",
+    "title": "Outsider Raid",
+    "description": "An armed group got into the city under cover of night."
+  },
+  {
+    "id": "civil_unrest",
+    "title": "Civil Unrest",
+    "description": "The people rose up. Shops were looted and the streets became a battlefield."
+  },
+  {
+    "id": "poisoned_water",
+    "title": "Poisoned Water",
+    "description": "The water sources were contaminated. The hospitals are overflowing."
+  },
+  {
+    "id": "flood",
+    "title": "Flood",
+    "description": "The river burst its banks. The stores are underwater and the walls are damaged."
+  },
+  {
+    "id": "trade_cut",
+    "title": "Trade Route Cut",
+    "description": "The enemy blocked every trade route."
+  },
+  {
+    "id": "desertion",
+    "title": "Military Desertion",
+    "description": "Half the garrison used the night to slip away."
+  },
+  {
+    "id": "mass_exodus",
+    "title": "Mass Exodus",
+    "description": "Gripped by fear, people abandoned the city."
+  },
+  {
+    "id": "epidemic_wave",
+    "title": "Wave of Disease",
+    "description": "A deadly wave of disease swept through the city."
+  },
+  {
+    "id": "supply_theft",
+    "title": "Supplies Robbed",
+    "description": "An organized gang raided the supply caravan."
+  },
+  {
+    "id": "night_assault",
+    "title": "Night Raid",
+    "description": "The walls were breached before dawn. Many people lost their lives."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "ui": {
+    "stat_names_tr": {
+      "immunity": "Immunity",
+      "food": "Food",
+      "population": "Population",
+      "defense": "Defense",
+      "economy": "Economy"
+    },
+    "stat_names_upper": {
+      "immunity": "IMMUNITY",
+      "food": "FOOD",
+      "population": "POPULATION",
+      "defense": "DEFENSE",
+      "economy": "ECONOMY"
+    },
+    "stat_abbrevs": {
+      "immunity": "IMM",
+      "food": "FOD",
+      "population": "POP",
+      "defense": "DEF",
+      "economy": "ECO"
+    },
+    "role_names_tr": {
+      "Doctor": "DOCTOR",
+      "Farmer": "FARMER",
+      "Soldier": "SOLDIER",
+      "Trader": "TRADER",
+      "Engineer": "ENGINEER",
+      "Scavenger": "SCAVENGER"
+    }
+  }
+}

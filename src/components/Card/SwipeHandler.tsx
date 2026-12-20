@@ -12,11 +12,12 @@ import Animated, {
   SharedValue,
 } from 'react-native-reanimated'
 import { useTheme } from '../../hooks/useTheme'
-import themeData from '../../data/theme.json'
+import { theme as themeData, ui } from '../../i18n/data'
 const TC = themeData.colors
 const C  = TC
 const TY = themeData.typography as any
 const R  = themeData.radius
+const STRINGS = (ui as any).strings as Record<string, string>
 
 interface Props {
   children: React.ReactNode
@@ -116,11 +117,11 @@ const SwipeHandlerInner: React.FC<Props> = ({
         {children}
 
         <Animated.View style={[styles.dirLabel, styles.acceptLabel, acceptLabelStyle]}>
-          <Text style={[styles.dirText, { color: C.accept_glow }]}>KABUL ✓</Text>
+          <Text style={[styles.dirText, { color: C.accept_glow }]}>{STRINGS.swipe_accept}</Text>
         </Animated.View>
 
         <Animated.View style={[styles.dirLabel, styles.rejectLabel, rejectLabelStyle]}>
-          <Text style={[styles.dirText, { color: C.reject_glow }]}>✕ RET</Text>
+          <Text style={[styles.dirText, { color: C.reject_glow }]}>{STRINGS.swipe_reject}</Text>
         </Animated.View>
       </Animated.View>
     </GestureDetector>
