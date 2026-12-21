@@ -1,10 +1,8 @@
-import React, { useEffect, useState } from 'react'
-import { View, Text, TouchableOpacity, StyleSheet, Platform, ScrollView, ActivityIndicator } from 'react-native'
+import React from 'react'
+import { View, Text, TouchableOpacity, StyleSheet, Platform, ScrollView } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useStatStore } from '../../store/useStatStore'
 import { useGameStore } from '../../store/useGameStore'
-import { useSettingsStore } from '../../store/useSettingsStore'
-import { useRewardedAd } from '../../hooks/useRewardedAd'
 import { StatType } from '../../types/stat.types'
 import { theme as themeData, config, ui as uiData } from '../../i18n/data'
 import { ms, s } from '../../utils/scale'
@@ -29,37 +27,12 @@ const STAT_MAX   = config.stat_max as Record<StatType, number>
 interface Props {
   onContinue: () => void
   onBuilding: () => void
-  onAdSP: (amount: number) => void
 }
 
-export const DaySummary: React.FC<Props> = ({ onContinue, onBuilding, onAdSP }) => {
+export const DaySummary: React.FC<Props> = ({ onContinue, onBuilding }) => {
   const insets   = useSafeAreaInsets()
   const stats    = useStatStore()
   const game     = useGameStore()
-  const settings = useSettingsStore()
-  const ad       = useRewardedAd()
-  const [adLoading, setAdLoading] = useState(false)
-  const [adDone, setAdDone]       = useState(false)
-
-  useEffect(() => { ad.load() }, [])
-
-  const canWatchAd   = ad.isAvailable && ad.canShow(settings.difficulty) && !adDone
-  const adReady      = canWatchAd && ad.isLoaded
-  const adFetching   = canWatchAd && !ad.isLoaded
-  const reward       = ad.spReward(settings.difficulty)
-
-  const handleAdPress = () => {
-    if (adLoading || !ad.isLoaded) return
-    setAdLoading(true)
-    ad.show(result => {
-      setAdLoading(false)
-      if (result === 'earned') {
-        setAdDone(true)
-        onAdSP(reward)
-      }
-    })
-  }
-
   return (
     <TouchableOpacity
       activeOpacity={1}
@@ -175,26 +148,6 @@ export const DaySummary: React.FC<Props> = ({ onContinue, onBuilding, onAdSP }) 
           </View>
         )}
 
-        {canWatchAd && (
-          <TouchableOpacity
-            onPress={handleAdPress}
-            style={[styles.spAdBlock, !adReady && styles.spAdBlockDim]}
-            activeOpacity={0.8}
-            disabled={adLoading || !adReady}
-          >
-            <Text style={styles.spAdIcon}>📺</Text>
-            <View style={{ flex: 1 }}>
-              <Text style={[styles.spAdTitle, { fontFamily: MONO }]}>{STRINGS.ad_watch_sp.replace('{reward}', String(reward))}</Text>
-              <Text style={[styles.spAdSub, { fontFamily: MONO }]}>
-                {adFetching ? STRINGS.ad_loading_short : STRINGS.ad_once_per_day}
-              </Text>
-            </View>
-            {adLoading || adFetching
-              ? <ActivityIndicator size="small" color={C.query} />
-              : <Text style={[styles.spAdArrow, { color: C.query }]}>›</Text>
-            }
-          </TouchableOpacity>
-        )}
 
         <TouchableOpacity
           onPress={onBuilding}
@@ -376,53 +329,6 @@ const styles = StyleSheet.create({
     letterSpacing: 0.5,
   },
 
-  spAdBlock: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: ms(10),
-    marginHorizontal: ms(16),
-    marginBottom: ms(10),
-    borderRadius: R.md,
-    borderWidth: 1,
-    borderColor: C.query + '44',
-    backgroundColor: C.query + '11',
-    paddingVertical: ms(12),
-    paddingHorizontal: ms(14),
-    overflow: 'hidden',
-  },
-  spAdBlockDim: {
-    opacity: 0.45,
-  },
-  spAdBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: C.query + '11',
-    paddingVertical: 12,
-    paddingHorizontal: 14,
-    gap: 10,
-  },
-  spAdIcon: { fontSize: TY.size_h5 },
-  spAdCenter: { flex: 1 },
-  spAdTitle: {
-    color: C.query,
-    fontSize: TY.size_xs,
-    fontWeight: TY.weight_black,
-    letterSpacing: 1.5,
-    marginBottom: 2,
-  },
-  spAdSub: {
-    color: C.text_muted,
-    fontSize: TY.size_caption,
-  },
-  spAdArrow: {
-    fontSize: TY.size_h5,
-    fontWeight: TY.weight_black,
-  },
-  spAdAmount: {
-    color: C.query,
-    fontSize: TY.size_h6,
-    fontWeight: TY.weight_black,
-  },
   spConfirm: {
     backgroundColor: C.query + '0d',
     padding: 14,

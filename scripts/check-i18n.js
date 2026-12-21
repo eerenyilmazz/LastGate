@@ -14,8 +14,8 @@ const FILES = ['ui', 'config', 'theme', 'events', 'scenarios', 'followups', 'dis
 const SKIP_KEYS = new Set([
   'id', 'npc_id', 'event_id', 'category', 'requires_role', 'requires_event', 'stat',
   'role', 'hidden_trait', 'illustration_tier', 'illustration_key', 'event', 'icon',
-  'color', 'app_version', 'privacy_policy_url', 'admob_android_app_id',
-  'admob_android_rewarded', 'font_family', 'ios', 'android', 'stat_keys',
+  'color', 'app_version', 'privacy_policy_url', 'font_family', 'ios', 'android',
+  'stat_keys',
 ])
 // Character names stay as written in every language.
 const SKIP_FILE_KEYS = { scenarios: new Set(['name']) }

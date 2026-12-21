@@ -13,7 +13,6 @@ import Animated, {
 import { useTheme } from '../hooks/useTheme'
 import { useGameStore } from '../store/useGameStore'
 import { useStatStore } from '../store/useStatStore'
-import { useProgressStore } from '../store/useProgressStore'
 import { useSettingsStore } from '../store/useSettingsStore'
 import { useGameLoop } from '../hooks/useGameLoop'
 import { AppBar } from '../components/AppBar'
@@ -26,7 +25,6 @@ import { IntroScreen } from '../components/Overlays/IntroScreen'
 import { ModifierOverlay } from '../components/Overlays/ModifierOverlay'
 import { ReturnCard } from '../components/Overlays/ReturnCard'
 import { DisasterOverlay } from '../components/Overlays/DisasterOverlay'
-import { StatRescue } from '../components/Overlays/StatRescue'
 import { NotificationOverlay } from '../components/Overlays/NotificationOverlay'
 import { TutorialOverlay } from '../components/Overlays/TutorialOverlay'
 import { StatType, StatDelta } from '../types/stat.types'
@@ -179,9 +177,8 @@ export const GameScreen: React.FC<Props> = ({ onMainMenu, onAbandonGame, playSFX
   const theme    = useTheme()
   const game     = useGameStore()
   const stats    = useStatStore()
-  const progress = useProgressStore()
   const settings = useSettingsStore()
-  const { handleAccept, handleReject, handleQuery, handleEventChoice, handleReturn, handleDisasterContinue, continueAfterModifier, endDay, handleRescue, handleRescueGiveUp } = useGameLoop()
+  const { handleAccept, handleReject, handleQuery, handleEventChoice, handleReturn, handleDisasterContinue, continueAfterModifier, endDay } = useGameLoop()
 
   const dragX = useSharedValue(0)
   const dragY = useSharedValue(0)
@@ -449,14 +446,6 @@ export const GameScreen: React.FC<Props> = ({ onMainMenu, onAbandonGame, playSFX
         <DaySummary
           onContinue={endDay}
           onBuilding={() => game.setPhase('building')}
-          onAdSP={amount => { progress.addSP(amount); game.addDaySpEarned(amount) }}
-        />
-      )}
-      {game.phase === 'stat_rescue' && game.pendingRescueReason && game.pendingRescueReason !== 'victory' && (
-        <StatRescue
-          reason={game.pendingRescueReason}
-          onRescue={handleRescue}
-          onGiveUp={handleRescueGiveUp}
         />
       )}
       {npc && <CardDetails npc={npc} visible={detailsVisible} onClose={() => setDetailsVisible(false)} />}

@@ -36,6 +36,7 @@ const BUILDINGS = config.buildings as Array<{
 
 const CASCADE_NOTES = ui.cascade_notifications as Record<string, string>
 const MODIFIERS = modifiersData as RunModifier[]
+const LEGACY_RESCUE_PHASE = 'stat_rescue'
 
 function randomiseCost(base: Record<string, number>, variance: number): Record<string, number> {
   const out: Record<string, number> = {}
@@ -224,34 +225,6 @@ export const useGameLoop = () => {
     await saveAll()
   }, [game, stats, progress, settings, saveAll])
 
-  const triggerRescueOrGameOver = useCallback(async (reason: GameOverReason) => {
-    game.setPendingRescue(reason)
-  }, [game])
-
-  const handleRescue = useCallback(async () => {
-    const reason = game.pendingRescueReason
-    if (!reason) return
-
-    const RESCUE_STATS: Record<string, Partial<Record<string, number>>> = {
-      starvation: { food:       25 },
-      plague:     { immunity:   20 },
-      breach:     { defense:    20 },
-      extinction: { population: 15 },
-      collapse:   { economy:    20 },
-    }
-
-    stats.apply(RESCUE_STATS[reason] as any)
-    game.setPendingRescue(null)
-    game.setPhase('day_summary')
-    await saveAll()
-  }, [game, stats, saveAll])
-
-  const handleRescueGiveUp = useCallback(async () => {
-    const reason = game.pendingRescueReason
-    game.setPendingRescue(null)
-    if (reason) await finishWithGameOver(reason, false)
-  }, [game, finishWithGameOver])
-
   const tryTriggerEvent = useCallback((): boolean => {
     const pressureInterval = (config as any).pressure_event_interval as number | undefined
     if (pressureInterval && pressureInterval > 0 && game.day % pressureInterval === 0) {
@@ -295,7 +268,7 @@ export const useGameLoop = () => {
   const continueAfterModifier = useCallback(async () => {
     progress.markModifierIntroSeen()
     const overReason = stats.getGameOverReason()
-    if (overReason) { await triggerRescueOrGameOver(overReason); return }
+    if (overReason) { await finishWithGameOver(overReason, false); return }
     if (game.day >= config.win_condition_days[settings.difficulty]) { await finishWithGameOver('victory', true); return }
     if (tryTriggerEvent()) return
     awardDaySP(dayStartStatsRef.current)
@@ -313,7 +286,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -382,7 +355,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -393,7 +366,7 @@ export const useGameLoop = () => {
     } else {
       game.setPhase('day_summary')
     }
-  }, [game, stats, progress, settings, triggerRescueOrGameOver])
+  }, [game, stats, progress, settings, finishWithGameOver])
 
   const handleReject = useCallback(async (npc: NPC) => {
     const modNegMult = game.activeModifier?.effects.npc_neg_scale_mult ?? 1
@@ -402,7 +375,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -413,7 +386,7 @@ export const useGameLoop = () => {
     } else {
       game.setPhase('day_summary')
     }
-  }, [game, stats, settings, triggerRescueOrGameOver])
+  }, [game, stats, settings, finishWithGameOver])
 
   const handleQuery = useCallback((npc: NPC): string => {
     const result = game.consumeQueryCharge()
@@ -441,7 +414,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -455,7 +428,7 @@ export const useGameLoop = () => {
     awardDaySP(dayStartStatsRef.current)
     advanceToNextDay()
     await saveAll()
-  }, [game, stats, progress, finishWithGameOver, triggerRescueOrGameOver, tryTriggerEvent, awardDaySP, advanceToNextDay, saveAll])
+  }, [game, stats, progress, finishWithGameOver, tryTriggerEvent, awardDaySP, advanceToNextDay, saveAll])
 
   const handleEventChoice = useCallback(async (choiceId: 'A' | 'B' | 'C') => {
     const event = game.activeEvent
@@ -473,7 +446,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -481,7 +454,7 @@ export const useGameLoop = () => {
     game.addDaySpEarned(config.sp_rewards.day_survived)
     advanceToNextDay()
     await saveAll()
-  }, [game, stats, progress, settings, finishWithGameOver, triggerRescueOrGameOver, advanceToNextDay, saveAll])
+  }, [game, stats, progress, settings, finishWithGameOver, advanceToNextDay, saveAll])
 
   const startGame = useCallback(() => {
     generator.reset()
@@ -535,7 +508,10 @@ export const useGameLoop = () => {
       typeof savedGame === 'object' &&
       savedStats !== null &&
       typeof savedStats === 'object' &&
-      savedGame.isGameOver === false
+      savedGame.isGameOver === false &&
+      // Saves from versions with ads could stop on the rescue screen, which
+      // no longer exists; that run had already ended, so it is not resumed.
+      savedGame.phase !== LEGACY_RESCUE_PHASE
 
     if (isResumable && savedGame && savedStats) {
       stats._setStats(savedStats)
@@ -552,7 +528,7 @@ export const useGameLoop = () => {
 
     const overReason = stats.getGameOverReason()
     if (overReason) {
-      await triggerRescueOrGameOver(overReason)
+      await finishWithGameOver(overReason, false)
       return
     }
 
@@ -566,7 +542,7 @@ export const useGameLoop = () => {
     awardDaySP(dayStartStatsRef.current)
     advanceToNextDay()
     await saveAll()
-  }, [game, stats, settings, finishWithGameOver, triggerRescueOrGameOver, tryTriggerEvent, awardDaySP, advanceToNextDay, saveAll])
+  }, [game, stats, settings, finishWithGameOver, tryTriggerEvent, awardDaySP, advanceToNextDay, saveAll])
 
-  return { handleAccept, handleReject, handleQuery, endDay, handleReturn, handleDisasterContinue, continueAfterModifier, handleEventChoice, startGame, loadSave, handleRescue, handleRescueGiveUp }
+  return { handleAccept, handleReject, handleQuery, endDay, handleReturn, handleDisasterContinue, continueAfterModifier, handleEventChoice, startGame, loadSave }
 }

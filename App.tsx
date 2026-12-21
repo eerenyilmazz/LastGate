@@ -2,13 +2,6 @@ import React, { useState, useEffect } from 'react'
 import { StyleSheet, View, BackHandler } from 'react-native'
 import { initCrashReporting } from './src/utils/crashReporting'
 
-let MobileAds: any = null
-let MaxAdContentRating: any = null
-try {
-  const mod = require('react-native-google-mobile-ads')
-  MobileAds = mod.default
-  MaxAdContentRating = mod.MaxAdContentRating
-} catch {}
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { StatusBar } from 'expo-status-bar'
@@ -35,22 +28,6 @@ export default function App() {
 
   useEffect(() => {
     initCrashReporting()
-    if (MobileAds) {
-      const initAds = async () => {
-        try {
-          await MobileAds().setRequestConfiguration({
-            maxAdContentRating: MaxAdContentRating?.G ?? 'G',
-            tagForChildDirectedTreatment: false,
-            tagForUnderAgeOfConsent: false,
-          })
-          const statuses = await MobileAds().initialize()
-          console.log('[AdMob] initialize statuses:', JSON.stringify(statuses))
-        } catch (e) {
-          console.warn('[AdMob] initialize error:', e)
-        }
-      }
-      initAds()
-    }
     loadSave().then(({ hasResumableGame: resumable }) => setHasResumableGame(resumable))
     startAmbient()
   }, [])

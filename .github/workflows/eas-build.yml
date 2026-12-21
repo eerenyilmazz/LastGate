@@ -98,8 +98,6 @@ jobs:
       - name: EAS Build (preview)
         run: eas build --platform android --profile preview --non-interactive
         env:
-          ADMOB_ANDROID_ID:   ${{ secrets.ADMOB_ANDROID_ID }}
-          ADMOB_IOS_ID:       ${{ secrets.ADMOB_IOS_ID }}
           SENTRY_DSN:         ${{ secrets.SENTRY_DSN }}
           SENTRY_AUTH_TOKEN:  ${{ secrets.SENTRY_AUTH_TOKEN }}
 
@@ -120,8 +118,6 @@ jobs:
       - name: EAS Build (production)
         run: eas build --platform android --profile production --non-interactive
         env:
-          ADMOB_ANDROID_ID:  ${{ secrets.ADMOB_ANDROID_ID }}
-          ADMOB_IOS_ID:      ${{ secrets.ADMOB_IOS_ID }}
           SENTRY_DSN:        ${{ secrets.SENTRY_DSN }}
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
 
