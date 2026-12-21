@@ -24,7 +24,9 @@ npx tsc --noEmit
 npm run i18n:check
 ```
 
-Preview builds are made by CI on `main`; production builds and store submission run only from `vX.Y.Z` tags.
+Preview builds are made by CI on `main`. Production builds and store submission run from `vX.Y.Z` tags, or when a PR that changes `version` in `app.config.js` is merged to `main`; CI then builds, tags `vX.Y.Z` and submits to the Play Console internal testing track.
+
+Store submission needs a Google Play service account key stored in EAS (`eas credentials`, Android → Google Service Account). Without it the build still succeeds and the `.aab` can be downloaded from expo.dev and uploaded by hand.
 
 ## Reporting bugs and vulnerabilities
 
