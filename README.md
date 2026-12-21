@@ -25,9 +25,9 @@ The game ships in **Turkish** and **English**. Turkish devices get Turkish; ever
 ## Screenshots
 
 <p align="center">
+  <img src="docs/screenshots/splash.png" width="19%" alt="Splash screen" />
   <img src="docs/screenshots/menu.png" width="19%" alt="Main menu" />
   <img src="docs/screenshots/intro.png" width="19%" alt="Story intro" />
-  <img src="docs/screenshots/how-to-play.png" width="19%" alt="How to play" />
   <img src="docs/screenshots/gate-card.png" width="19%" alt="Arrival card" />
   <img src="docs/screenshots/interrogation.png" width="19%" alt="Interrogation result" />
 </p>

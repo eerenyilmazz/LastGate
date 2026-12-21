@@ -13,6 +13,7 @@ const SP = themeData.spacing
 const R  = themeData.radius
 const C      = themeData.colors
 const LABELS = uiData.labels
+const STRINGS = (uiData as any).strings as Record<string, string>
 
 const ROLE_COLORS = themeData.ui.role_colors as Record<string, string>
 const ROLE_TR     = themeData.ui.role_names_tr as Record<string, string>
@@ -82,7 +83,7 @@ export const CardDetails: React.FC<Props> = ({ npc, visible, onClose }) => {
               <View style={[ds.dot, { backgroundColor: DOTS[2] }]} />
             </View>
             <Text style={[ds.termTitle, { fontFamily: MONO }]}>
-              DOSYA · {npc.npc_id.toUpperCase().slice(0, 8)}
+              {STRINGS.card_file_label} · {npc.npc_id.toUpperCase().slice(0, 8)}
             </Text>
             <TouchableOpacity onPress={onClose} style={ds.closeBtn} activeOpacity={0.75}>
               <Text style={ds.closeText}>✕</Text>

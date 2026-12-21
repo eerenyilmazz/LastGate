@@ -152,6 +152,7 @@
     },
     {
       "npc_id": "npc_026",
+      "name": "Grandpa Bekir",
       "dialogue": "I have seeds and I know how to work the land. We'll grow food together.",
       "clue_text": "The old man has calloused hands and real seeds in his bag; an honest man.",
       "scan_result": "farm produce-sharing record confirmed; fifty-year farming record consistent"
@@ -302,12 +303,14 @@
     },
     {
       "npc_id": "npc_051",
+      "name": "Marcus and His Group",
       "dialogue": "My five-person group can strengthen your defenses. We're disciplined and experienced.",
       "clue_text": "This five-person group is well organized; their gear is real and in order.",
       "scan_result": "gear maintenance and group order professional; military training record confirmed"
     },
     {
       "npc_id": "npc_052",
+      "name": "The Fighting Mothers",
       "dialogue": "We learned everything to protect our children. We'll protect your community too.",
       "clue_text": "The three mothers' determination and unity are truly impressive and strong.",
       "scan_result": "several civil protection records in the area; record of defense contributions documented"
@@ -452,6 +455,7 @@
     },
     {
       "npc_id": "npc_076",
+      "name": "Pastor John and His Congregation",
       "dialogue": "Our faith holds us together; we feed the community through trade.",
       "clue_text": "His congregation is truly devoted and organized; their trade networks look solid.",
       "scan_result": "congregation trade records transparent; religious community's reliable trade history confirmed"
@@ -758,36 +762,42 @@
     },
     {
       "npc_id": "npc_127",
+      "name": "Little Mia",
       "dialogue": "I know every place in the city; I can show you where everything is.",
       "clue_text": "She's an eight-year-old, but she really does know every corner of the city.",
       "scan_result": "survival strategies practical; sharp, verifiable record of observing surroundings"
     },
     {
       "npc_id": "npc_128",
+      "name": "Abandoned Baby",
       "dialogue": "(A baby found alone; can't talk, but needs care.)",
       "clue_text": "The baby looks healthy but is alone; its care requires resources.",
       "scan_result": "no identity data; no biological signs detected; protected status assigned"
     },
     {
       "npc_id": "npc_129",
+      "name": "Group of Children",
       "dialogue": "We've all lost our families; together we'll be stronger.",
       "clue_text": "The solidarity of this group of ten children is truly impressive; they look after each other.",
       "scan_result": "group dynamics healthy; children in good condition and close-knit, confirmed"
     },
     {
       "npc_id": "npc_130",
+      "name": "Radioactive Group",
       "dialogue": "Let us in; we can still work and be useful.",
       "clue_text": "The whole group shows signs of radiation exposure; they could be dangerous.",
       "scan_result": "radiation exposure symptoms evident; record of coming from a high-risk zone"
     },
     {
       "npc_id": "npc_131",
+      "name": "Zombie-Looking Man",
       "dialogue": "I know I look frightening; but I'm telling you I'm human, not a threat.",
       "clue_text": "He looks terrible, but his eyes are aware and clear.",
       "scan_result": "signs of malnutrition present; biological contamination test negative"
     },
     {
       "npc_id": "npc_132",
+      "name": "Joe and His Dog",
       "dialogue": "Rex and I go everywhere; we're at your service as scouts and guards.",
       "clue_text": "The man and the dog are perfectly in sync; they look like a reliable team.",
       "scan_result": "records of early threat warnings confirmed; dual security contribution record clean"
