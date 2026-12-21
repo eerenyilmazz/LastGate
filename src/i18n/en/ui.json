@@ -351,7 +351,8 @@
     "new_game_confirm_msg": "You have a saved game.\nStarting a new game will delete your current save.",
     "new_game_confirm_start": "START NEW GAME",
     "modifier_picker_title": "CHOOSE MODIFIER",
-    "modifier_picker_confirm": "CONFIRM"
+    "modifier_picker_confirm": "CONFIRM",
+    "card_file_label": "FILE"
   },
   "howto_details": {
     "stat_endings": {

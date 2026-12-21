@@ -34,11 +34,19 @@ function isTranslatable(file, key, value) {
   return /\p{L}/u.test(value)
 }
 
-// Character names keep their Turkish spelling, so their words are ignored when
-// looking for untranslated Turkish text.
+// Personal names keep their Turkish spelling, so their words are ignored when
+// looking for untranslated Turkish text. Descriptive names (e.g. "Küçük Mia")
+// are translated in the overlay and are not ignored.
+const translatedNames = new Set(
+  (fs.existsSync(path.join(EN_DIR, 'scenarios.json'))
+    ? JSON.parse(fs.readFileSync(path.join(EN_DIR, 'scenarios.json'), 'utf8')).scenarios
+    : []
+  ).map((s, i) => (typeof s.name === 'string' ? i : -1)),
+)
 const NAME_WORDS = new Set(
   JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'scenarios.json'), 'utf8'))
-    .scenarios.flatMap(s => s.name.split(/\s+/)),
+    .scenarios.filter((_, i) => !translatedNames.has(i))
+    .flatMap(s => s.name.split(/\s+/)),
 )
 const stripNames = s => s.split(/(\s+|[.,;:!?'"()—-])/).filter(w => !NAME_WORDS.has(w)).join('')
 

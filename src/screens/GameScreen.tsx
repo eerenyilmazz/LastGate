@@ -413,7 +413,7 @@ export const GameScreen: React.FC<Props> = ({ onMainMenu, onAbandonGame, playSFX
           style={styles.chargeIndicator}
           activeOpacity={0.7}
         >
-          <Text style={[styles.chargeLabel, { fontFamily: MONO }]}>SORGU</Text>
+          <Text style={[styles.chargeLabel, { fontFamily: MONO }]}>{L.btn_query}</Text>
           <View style={styles.chargeDots}>
             {Array.from({ length: game.queryChargesTotal }).map((_, i) => (
               <View
