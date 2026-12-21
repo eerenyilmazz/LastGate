@@ -44,7 +44,9 @@ jobs:
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     outputs:
-      app: ${{ steps.diff.outputs.app }}
+      app:     ${{ steps.diff.outputs.app }}
+      release: ${{ steps.version.outputs.release }}
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -76,6 +78,25 @@ jobs:
             echo "app=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # A merged PR that changes `version` in app.config.js is a release:
+      # it gets a production build, a vX.Y.Z tag and a store submission.
+      - name: Detect version bump
+        id: version
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          read_version() { grep -oP "^\s*version:\s*'\K[0-9]+\.[0-9]+\.[0-9]+" ; }
+          NEW=$(read_version < app.config.js || true)
+          OLD=$(git show "$BEFORE:app.config.js" 2>/dev/null | read_version || true)
+          echo "version=$NEW" >> "$GITHUB_OUTPUT"
+          if [ -n "$NEW" ] && [ -n "$OLD" ] && [ "$NEW" != "$OLD" ] \
+             && ! git rev-parse -q --verify "refs/tags/v$NEW" >/dev/null; then
+            echo "Version bump $OLD -> $NEW; releasing v$NEW."
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "release=false" >> "$GITHUB_OUTPUT"
+          fi
+
   # ── Preview build: manual dispatch always, push to main only on app changes ─
   build-preview:
     name: EAS Preview Build
@@ -85,7 +106,8 @@ jobs:
       always() && needs.typecheck.result == 'success' && (
         github.event_name == 'workflow_dispatch' ||
         (github.ref == 'refs/heads/main' && github.event_name == 'push' &&
-         needs.app-changes.outputs.app == 'true')
+         needs.app-changes.outputs.app == 'true' &&
+         needs.app-changes.outputs.release != 'true')
       )
     steps:
       - uses: actions/checkout@v7
@@ -103,12 +125,18 @@ jobs:
           SENTRY_DSN:         ${{ secrets.SENTRY_DSN }}
           SENTRY_AUTH_TOKEN:  ${{ secrets.SENTRY_AUTH_TOKEN }}
 
-  # ── Production build on version tags ────────────────────────────────────
+  # ── Production build: version tags, or a version bump merged to main ────
   build-production:
     name: EAS Production Build
     runs-on: ubuntu-latest
-    needs: typecheck
-    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [typecheck, app-changes]
+    if: >-
+      always() && needs.typecheck.result == 'success' && (
+        startsWith(github.ref, 'refs/tags/v') ||
+        needs.app-changes.outputs.release == 'true'
+      )
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
 
@@ -124,6 +152,16 @@ jobs:
           ADMOB_IOS_ID:      ${{ secrets.ADMOB_IOS_ID }}
           SENTRY_DSN:        ${{ secrets.SENTRY_DSN }}
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+
+      # Tags pushed with GITHUB_TOKEN do not start workflows, so this cannot
+      # trigger a second production build.
+      - name: Tag release
+        if: needs.app-changes.outputs.release == 'true'
+        env:
+          VERSION: ${{ needs.app-changes.outputs.version }}
+        run: |
+          git tag "v$VERSION"
+          git push origin "v$VERSION"
 
       - name: EAS Submit (auto-submit to stores)
         run: eas submit --platform android --latest --non-interactive
