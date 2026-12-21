@@ -1,5 +1,3 @@
-const appConfig      = require('./src/data/config.json')
-const admobAndroidId = process.env.ADMOB_ANDROID_ID || appConfig.admob_android_app_id
 const sentryDsn      = process.env.SENTRY_DSN
 
 const plugins = [
@@ -10,10 +8,6 @@ const plugins = [
       project:      'lastgate',
       ...(sentryDsn ? { dsn: sentryDsn } : {}),
     },
-  ],
-  [
-    'react-native-google-mobile-ads',
-    { androidAppId: admobAndroidId },
   ],
 ]
 

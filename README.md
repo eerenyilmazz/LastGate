@@ -228,7 +228,6 @@ Categories: Zombie Combat (12) · Disease (10) · Exploration (10) · Politics (
 | Animation & gestures | Reanimated 4 · Gesture Handler |
 | Persistence | AsyncStorage |
 | Audio & haptics | Expo AV · Expo Haptics |
-| Monetization | Google Mobile Ads (rewarded) |
 | Crash reporting | Sentry |
 | Builds | EAS |
 
@@ -240,7 +239,7 @@ src/
 ├── components/   Card/, HUD/, Overlays/
 ├── store/        useGameStore, useStatStore, useProgressStore, useSettingsStore
 ├── domain/       StatEngine, HiddenSystem, ReturnSystem, EventManager, NPCGenerator, SaveSystem
-├── hooks/        useGameLoop, useAudio, useRewardedAd
+├── hooks/        useGameLoop, useAudio
 ├── i18n/         data.ts (single import point for game data), en/ (English text overlays)
 └── data/         config, ui, theme, events, scenarios, followups, modifiers, disasters (JSON)
 ```
@@ -264,13 +263,12 @@ npm install
 npx expo start
 ```
 
-Ads and Sentry are native modules; use a development build (`npx expo run:android` / `npx expo run:ios`) to exercise them.
+Sentry is a native module; use a development build (`npx expo run:android` / `npx expo run:ios`) to exercise them.
 
 Optional environment variables:
 
 | Variable | Purpose |
 |---|---|
-| `ADMOB_ANDROID_ID` | Overrides the AdMob Android app ID from `src/data/config.json` |
 | `SENTRY_DSN` | Enables Sentry crash reporting |
 
 ## Privacy

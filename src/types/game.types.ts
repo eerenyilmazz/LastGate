@@ -12,7 +12,6 @@ export type GamePhase =
   | 'disaster'
   | 'day_summary'
   | 'building'
-  | 'stat_rescue'
   | 'game_over'
 
 export interface Disaster {

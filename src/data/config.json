@@ -6,19 +6,6 @@
   "card_width_ratio": 0.93,
   "card_min_height": 200,
   "stat_display_max": 999,
-  "ad_reward_amount": 5,
-  "ad_limits": {
-    "easy": 8,
-    "normal": 4,
-    "hard": 1
-  },
-  "ad_sp_multipliers": {
-    "easy": 0.5,
-    "normal": 1.0,
-    "hard": 1.5
-  },
-  "admob_android_app_id": "ca-app-pub-6570871250407994~6962320826",
-  "admob_android_rewarded": "ca-app-pub-6570871250407994/5964551429",
   "initial_stats": {
     "immunity": 65,
     "food": 100,

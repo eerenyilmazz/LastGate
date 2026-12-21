@@ -6,14 +6,12 @@ import { config } from '../i18n/data'
 interface ProgressStore extends ProgressState {
   achievements:    AchievementId[]
   newAchievements: AchievementId[]
-  adsWatchedThisRun: number
   hasSeenModifierIntro: boolean
 
   addSP:              (amount: number) => void
   markModifierIntroSeen: () => void
 
   spendSP:            (amount: number) => boolean
-  incrementAdsWatched: () => void
   buyBuilding:        (id: string) => boolean
   markUsed:           (id: string) => void
   hasBuilding:        (id: string) => boolean
@@ -39,12 +37,7 @@ export const useProgressStore = create<ProgressStore>((set, get) => ({
   ...INITIAL,
   achievements:    [],
   newAchievements: [],
-  adsWatchedThisRun: 0,
   hasSeenModifierIntro: false,
-
-  incrementAdsWatched() {
-    set(s => ({ adsWatchedThisRun: s.adsWatchedThisRun + 1 }))
-  },
 
   markModifierIntroSeen() {
     set({ hasSeenModifierIntro: true })
@@ -119,7 +112,6 @@ export const useProgressStore = create<ProgressStore>((set, get) => ({
       totalWins:         s.totalWins,
       achievements:      s.achievements,
       newAchievements:   s.newAchievements,
-      adsWatchedThisRun: 0,
     }))
   },
 
