@@ -7,8 +7,7 @@ import Animated, {
   withTiming, withDelay, withRepeat, withSequence, Easing, runOnJS,
 } from 'react-native-reanimated'
 
-import ui from '../data/ui.json'
-import themeData from '../data/theme.json'
+import { ui, theme as themeData } from '../i18n/data'
 
 const uiStrings = (ui as any).strings as Record<string, string>
 

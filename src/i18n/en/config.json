@@ -1,0 +1,162 @@
+{
+  "app_build_tag": "BETA v0.1",
+  "app_build_label": "EARLY ACCESS",
+  "buildings": [
+    {
+      "id": "farm",
+      "label": "Farm",
+      "description": "Food +3 every day, food crisis chance -15%",
+      "chips": [
+        "🌾 +3 / day",
+        "Food crisis −15%"
+      ]
+    },
+    {
+      "id": "market",
+      "label": "Market",
+      "description": "Economy +3 every day, +0.5 food per 10 economy, trade events +20%",
+      "chips": [
+        "💰 +3 / day",
+        "Eco→Food conversion",
+        "Trade +20%"
+      ]
+    },
+    {
+      "id": "hospital",
+      "label": "Hospital",
+      "description": "Immunity +2 every day, infection chance -20%",
+      "chips": [
+        "💊 +2 / day",
+        "Infection −20%"
+      ]
+    },
+    {
+      "id": "shelter",
+      "label": "Shelter",
+      "description": "Population +3 every day, gives refuge to migrants",
+      "chips": [
+        "👥 +3 / day",
+        "Migration bonus"
+      ]
+    },
+    {
+      "id": "watchtower",
+      "label": "Watchtower",
+      "description": "Defense +3 every day, +1 daily query",
+      "chips": [
+        "🛡 +3 / day",
+        "+1 query / day"
+      ]
+    },
+    {
+      "id": "water_treatment",
+      "label": "Water Purification Plant",
+      "description": "Immunity +1 and Population +2 every day, lowers outbreak risk",
+      "chips": [
+        "💊 +1 / day",
+        "👥 +2 / day",
+        "Outbreak −10%"
+      ]
+    },
+    {
+      "id": "laboratory",
+      "label": "Laboratory",
+      "description": "Infected detection +30%, outbreak duration -40%, better query accuracy",
+      "chips": [
+        "Infected detection +30%",
+        "Outbreak −40%"
+      ]
+    },
+    {
+      "id": "armory",
+      "label": "Armory",
+      "description": "Defense +5 every day, halves damage from outside attacks",
+      "chips": [
+        "🛡 +5 / day",
+        "Attack damage −50%"
+      ]
+    },
+    {
+      "id": "nuclear_generator",
+      "label": "Nuclear Generator",
+      "description": "Immunity and Food +2 every day, all other passive bonuses work at +5%",
+      "chips": [
+        "💊 +2 / day",
+        "🌾 +2 / day",
+        "All passives +5%"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill_supply",
+      "label": "Emergency Supplies",
+      "desc": "Emergency +40 boost to the food stores. Stops a famine instantly.",
+      "chips": [
+        "🌾 +40 Food"
+      ]
+    },
+    {
+      "id": "skill_evacuation",
+      "label": "Evacuation Operation",
+      "desc": "Emergency evacuation from nearby zones. Population jumps sharply.",
+      "chips": [
+        "👥 +50 Population"
+      ]
+    },
+    {
+      "id": "skill_trade",
+      "label": "Trade Agreement",
+      "desc": "A foreign trade route opens. The economy grows stronger.",
+      "chips": [
+        "💰 +20 Economy"
+      ]
+    },
+    {
+      "id": "skill_biohazard",
+      "label": "Biohazard Response",
+      "desc": "Emergency anti-outbreak medicine is handed out. Immunity rises sharply.",
+      "chips": [
+        "💊 +40 Immunity"
+      ]
+    },
+    {
+      "id": "skill_recruit",
+      "label": "Public Appeal",
+      "desc": "Volunteer migrants are drawn in from nearby zones.",
+      "chips": [
+        "👥 +25 Population"
+      ]
+    },
+    {
+      "id": "skill_defense_line",
+      "label": "Defense Line",
+      "desc": "Barricades and armed defensive positions are set up.",
+      "chips": [
+        "🛡 +35 Defense"
+      ]
+    },
+    {
+      "id": "skill_medkit",
+      "label": "Medical Intervention",
+      "desc": "Mass vaccination and emergency medical response.",
+      "chips": [
+        "💊 +20 Immunity"
+      ]
+    },
+    {
+      "id": "skill_economic_rescue",
+      "label": "Economic Bailout",
+      "desc": "A foreign aid deal and emergency resource transfer.",
+      "chips": [
+        "💰 +35 Economy",
+        "🌾 +20 Food"
+      ]
+    },
+    {
+      "id": "skill_mobilization",
+      "label": "General Mobilization",
+      "desc": "The city is mobilized at full capacity. Every stat gets stronger."
+    }
+  ]
+}

@@ -15,11 +15,7 @@ import { StatDelta, StatState } from '../types/stat.types'
 import { GameOverReason, ProgressState, Difficulty, Disaster } from '../types/game.types'
 import { RunModifier } from '../types/modifier.types'
 import { FollowupData } from '../types/return.types'
-import config from '../data/config.json'
-import ui from '../data/ui.json'
-import modifiersData from '../data/modifiers.json'
-import followupsData from '../data/followups.json'
-import disastersData from '../data/disasters.json'
+import { config, ui, modifiers as modifiersData, followups as followupsData, disasters as disastersData } from '../i18n/data'
 
 const FOLLOWUPS = followupsData as FollowupData[]
 

@@ -1,5 +1,5 @@
 import { NPC } from '../types/npc.types'
-import rawScenarios from '../data/scenarios.json'
+import { scenarios as rawScenarios } from '../i18n/data'
 
 const ALL_NPCS: NPC[] = (rawScenarios as any).scenarios as NPC[]
 

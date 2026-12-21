@@ -1,3 +1,5 @@
+import { ui } from '../i18n/data'
+
 export type AchievementId =
   | 'survivor_10'
   | 'survivor_50'
@@ -28,20 +30,29 @@ export interface AchievementCheckInput {
   isVictory:  boolean
 }
 
-export const ACHIEVEMENT_DEFS: Achievement[] = [
-  { id: 'survivor_10',    title: 'İlk Adım',         desc: '10. güne ulaş.',                             icon: '🗓' },
-  { id: 'survivor_50',    title: 'Direnişçi',         desc: '50. güne ulaş.',                             icon: '🔥' },
-  { id: 'first_win',      title: 'Son Savunma',       desc: '100 günü hayatta geçir.',                    icon: '🏆' },
-  { id: 'iron_gate',      title: 'Demir Kapı',        desc: 'Zor modda kazan.',                           icon: '⚔️' },
-  { id: 'builder',        title: 'Mimar',             desc: 'Aynı runda 5 bina inşa et.',                 icon: '🏗' },
-  { id: 'ten_runs',       title: 'Deneyimli',         desc: '10 run tamamla.',                            icon: '🔁' },
-  { id: 'veteran',        title: 'Efsane Kapıcı',     desc: '25 run tamamla.',                            icon: '🎖' },
-  { id: 'interrogator',   title: 'Dedektif',          desc: 'Tek runda 15 veya daha fazla sorgulama yap.',icon: '🔍' },
-  { id: 'healer_synergy', title: 'Sağlık Ağı',        desc: 'Doktor sinerjisini aktif et.',               icon: '💊' },
-  { id: 'fortress',       title: 'Kale',              desc: 'Asker sinerjisini aktif et.',                icon: '🛡' },
-  { id: 'clean_gate',     title: 'Temiz Sicil',       desc: 'Bir runda 20+ NPC kabul et.',                icon: '✅' },
-  { id: 'three_wins',     title: 'Üç Kez Zafer',      desc: '3 kez galibiyete ulaş.',                     icon: '🥇' },
-]
+const ACHIEVEMENT_ICONS: Record<AchievementId, string> = {
+  survivor_10:    '🗓',
+  survivor_50:    '🔥',
+  first_win:      '🏆',
+  iron_gate:      '⚔️',
+  builder:        '🏗',
+  ten_runs:       '🔁',
+  veteran:        '🎖',
+  interrogator:   '🔍',
+  healer_synergy: '💊',
+  fortress:       '🛡',
+  clean_gate:     '✅',
+  three_wins:     '🥇',
+}
+
+const ACHIEVEMENT_TEXT = ui.achievements as Record<AchievementId, { title: string; desc: string }>
+
+export const ACHIEVEMENT_DEFS: Achievement[] = (Object.keys(ACHIEVEMENT_ICONS) as AchievementId[]).map(id => ({
+  id,
+  title: ACHIEVEMENT_TEXT[id].title,
+  desc:  ACHIEVEMENT_TEXT[id].desc,
+  icon:  ACHIEVEMENT_ICONS[id],
+}))
 
 export function evaluateAchievements(
   input: AchievementCheckInput,

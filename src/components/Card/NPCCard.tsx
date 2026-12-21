@@ -3,8 +3,7 @@ import { View, Text, Image, StyleSheet, Platform, useWindowDimensions } from 're
 import { LinearGradient } from 'expo-linear-gradient'
 import { NPC } from '../../types/npc.types'
 import ILLUSTRATIONS from '../../assets/images'
-import themeData from '../../data/theme.json'
-import configData from '../../data/config.json'
+import { theme as themeData, config as configData } from '../../i18n/data'
 
 const C    = themeData.colors
 const TY   = themeData.typography as any

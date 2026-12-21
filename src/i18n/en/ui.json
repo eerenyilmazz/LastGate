@@ -1,0 +1,514 @@
+{
+  "intro": {
+    "header": "[ CONNECTION LOST — DAY 0 ]",
+    "lines": [
+      "The world has fallen.",
+      "The zombie plague wiped continents off the map.",
+      "Governments collapsed. Communication networks went dark.",
+      "Your city is still standing —",
+      "but something is stirring beyond the walls.",
+      "The fleeing are coming. The hopeful, the desperate.",
+      "And those who carry danger.",
+      "They all wear the same look:",
+      "\"Let me in.\"",
+      "You are this city's last line.",
+      "Make the right call for {win_day} days.",
+      "The city is in your hands."
+    ],
+    "cta": "[ OPEN THE GATE ]"
+  },
+  "query_messages": {
+    "no_charges": "NO QUERIES LEFT",
+    "default_scan": "identity scan complete — no extra records found"
+  },
+  "role_surface_scan": {
+    "Doctor": "identity confirmed | medical license active | last zone: quarantine point",
+    "Farmer": "identity confirmed | farm registry found | last delivery: irregular",
+    "Soldier": "identity confirmed | military record active | last post: northern sector",
+    "Trader": "identity confirmed | trade license valid | multiple zone crossings logged",
+    "Engineer": "identity confirmed | technical certificate valid | access level: B-2",
+    "Scavenger": "identity confirmed | record partial | location history unclear"
+  },
+  "trait_final": {
+    "infected": "signs of biological contamination detected",
+    "spy": "communication log with a foreign power found",
+    "thief": "match found with stolen inventory",
+    "liar": "identity data contradicts system records",
+    "protector": "records clean — history of community service verified",
+    "none": "deep scan complete — no anomalies found"
+  },
+  "splash_status_items": [
+    {
+      "label": "INFECTION",
+      "value": "CRITICAL LEVEL"
+    },
+    {
+      "tag": "[X]",
+      "label": "OUTSIDE LINK",
+      "value": "CUT"
+    },
+    {
+      "label": "POWER",
+      "value": "LOW"
+    },
+    {
+      "label": "LAST GATE",
+      "value": "ACTIVE"
+    }
+  ],
+  "game_over_endings": {
+    "starvation": {
+      "tag": "[STARVATION]",
+      "title": "THE CITY STARVED",
+      "desc": "The stores ran dry. The last people perished.\nSilence reigns."
+    },
+    "plague": {
+      "tag": "[PLAGUE]",
+      "title": "THE VIRUS ERASED EVERYTHING",
+      "desc": "Immunity collapsed. Someone you let in brought it —\nbut which call was it?"
+    },
+    "breach": {
+      "tag": "[BREACH]",
+      "title": "THE WALLS FELL",
+      "desc": "The defenses broke. The zombies came through the last gate.\nIt's over."
+    },
+    "extinction": {
+      "tag": "[EXTINCTION]",
+      "title": "THE LAST HUMAN IS GONE",
+      "desc": "The city is only a memory now.\nNo one is left."
+    },
+    "collapse": {
+      "tag": "[ECONOMIC COLLAPSE]",
+      "title": "THE ECONOMY STOPPED",
+      "desc": "Trade ended, the stores were locked.\nHunger and chaos wiped out those who remained."
+    },
+    "victory": {
+      "tag": "[VICTORY]",
+      "title": "YOU SURVIVED {win_day} DAYS",
+      "desc": "The gates still stand. The city lives.\nYou survived."
+    }
+  },
+  "night_report": {
+    "header_prefix": "[ NIGHT REPORT — DAY ",
+    "no_events": "The night passed quietly.",
+    "continue_btn": "[ START THE DAY ]"
+  },
+  "tutorial": {
+    "header": "[ HOW TO PLAY ]",
+    "tips": [
+      {
+        "title": "ACCEPT",
+        "desc": "Swipe right — let the person into the city; your stats change."
+      },
+      {
+        "title": "REJECT",
+        "desc": "Swipe left — turn the person away."
+      },
+      {
+        "title": "QUERY",
+        "desc": "Tap the card or press the QUERY button below — check their identity. You get a limited number per day."
+      },
+      {
+        "title": "DETAILS",
+        "desc": "Below the card — see the effects and clues."
+      },
+      {
+        "title": "DANGER",
+        "desc": "Some people lie. Use your queries wisely."
+      }
+    ],
+    "continue_btn": "[ GOT IT ]"
+  },
+  "run_stats_labels": {
+    "header": "RUN STATS",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "queries": "Queried",
+    "days": "Days Survived"
+  },
+  "role_synergy_labels": {
+    "Doctor": "Medical Team",
+    "Farmer": "Farming Unit",
+    "Soldier": "Security Force",
+    "Trader": "Trade Network",
+    "Engineer": "Engineering Crew"
+  },
+  "labels": {
+    "btn_reject": "REJECT",
+    "btn_query": "QUERY",
+    "btn_query_confirm": "CONFIRM",
+    "btn_detail": "DETAILS",
+    "btn_accept": "ACCEPT",
+    "day_num_suffix": " DAYS",
+    "day_status_survived": " days survived · ",
+    "day_status_remaining": " days left",
+    "day_summary_header_prefix": "END OF DAY ",
+    "day_summary_header_suffix": " ",
+    "building_management": "SETTLEMENT MANAGEMENT",
+    "building_management_sub": "Build · Use skills",
+    "continue_hint": "· TAP TO CONTINUE ·",
+    "card_observe": "OBSERVE",
+    "card_accept": "ACCEPT",
+    "card_reject": "REJECT",
+    "card_close": "[ CLOSE FILE ]",
+    "building_build": "BUILD",
+    "building_use": "USE",
+    "building_active": "✓ ACTIVE",
+    "building_used": "✓ USED",
+    "building_once": "ONE-TIME",
+    "building_day_prefix": "DAY",
+    "tab_buildings": "BUILDINGS",
+    "tab_skills": "SKILLS",
+    "screen_back": "BACK",
+    "screen_building_title": "SETTLEMENT",
+    "building_sp_needed_suffix": " more SP needed",
+    "earned_sp": "SP EARNED",
+    "btn_restart": "[ RESTART ]",
+    "btn_main_menu": "MAIN MENU",
+    "confirm_cancel": "CANCEL",
+    "confirm_buy": "BUY",
+    "confirm_use": "USE"
+  },
+  "critical_stat_labels": {
+    "immunity": "IMMUNITY CRITICAL!",
+    "food": "STARVATION RISK!",
+    "population": "POPULATION CRITICAL!",
+    "defense": "DEFENSES FAILING!",
+    "economy": "ECONOMY HALTED!"
+  },
+  "cascade_notifications": {
+    "immunity": "danger|Disease is spreading — the population is dwindling.",
+    "food": "danger|Hunger is stalling the economy and weakening defenses.",
+    "defense": "danger|Defenses collapsed — raids are draining food and money.",
+    "economy": "danger|The economy stopped — food supply and defenses are collapsing.",
+    "population": "danger|Population critical — the economy and defenses are falling apart."
+  },
+  "hidden_notifications": {
+    "infected_early": "Someone is carrying something... immunity is weakening.",
+    "infected_warning": "Sick cases are rising in the city...",
+    "infected_crisis": "THE OUTBREAK HAS BEGUN!",
+    "infected_spread": "The outbreak keeps spreading.",
+    "spy_sabotage": "Defense systems are failing!",
+    "thief_steal": "Someone stole from the stores."
+  },
+  "characters": [
+    {
+      "name": "Doctor",
+      "desc": "Boosts immunity, prevents outbreaks."
+    },
+    {
+      "name": "Farmer",
+      "desc": "Produces food, eases food crises."
+    },
+    {
+      "name": "Soldier",
+      "desc": "Strengthens defenses."
+    },
+    {
+      "name": "Trader",
+      "desc": "Revives the economy."
+    },
+    {
+      "name": "Engineer",
+      "desc": "Improves infrastructure and resources."
+    },
+    {
+      "name": "Scavenger",
+      "desc": "Gathers a bit of everything; unpredictable."
+    }
+  ],
+  "traits": [
+    {
+      "name": "Liar",
+      "desc": "The opposite of what they say is true. Catch them with a query!"
+    },
+    {
+      "name": "Infected",
+      "desc": "Damages immunity after entering the city."
+    },
+    {
+      "name": "Spy",
+      "desc": "Slowly wears down defenses."
+    },
+    {
+      "name": "Thief",
+      "desc": "Secretly drains the economy."
+    },
+    {
+      "name": "Protector",
+      "desc": "Grants a hidden extra bonus."
+    }
+  ],
+  "strings": {
+    "splash_alert": "⚠ EMERGENCY · VIRUS SPREADING · CITY UNDER QUARANTINE · GUARD THE GATE · LAST LINE OF DEFENSE ⚠",
+    "splash_subtitle": "— THE LAST GATE —",
+    "splash_terminal": "STATUS REPORT / ZONE-7",
+    "splash_tagline": ">> SURVIVE <<",
+    "splash_hint": "  TAP THE GATE  ",
+    "splash_loading": "SYSTEM LOADING",
+    "splash_version": "BETA v0.1 · SECTOR 7",
+    "menu_footer": "LAST GATE · BETA v0.1",
+    "day_label": "DAY",
+    "query_warning_label": "[ WARNING ]",
+    "query_confirm": "A deep scan costs resources. Tap again to confirm.",
+    "person_file_btn": "▸ PERSONAL FILE",
+    "notification_hint": "· TAP TO CONTINUE ·",
+    "summary_victory_tag": "[ VICTORIOUS ENDING ]",
+    "summary_victory_title": "THE CITY IS SAVED",
+    "summary_status_label": "— FINAL STATUS —",
+    "summary_sp_label": "TOTAL SP",
+    "intro_journal_title": "EXPEDITION LOG",
+    "win_banner": "SURVIVE → THE CITY IS SAVED",
+    "appbar_title": "LAST GATE",
+    "appbar_settings": "SETTINGS",
+    "appbar_music_label": "AMBIENT MUSIC",
+    "appbar_music_desc": "Background atmosphere sound",
+    "appbar_sfx_label": "SOUND EFFECTS",
+    "appbar_sfx_desc": "Gate, query and alert sounds",
+    "appbar_toggle_on": "● ON",
+    "appbar_toggle_off": "○ OFF",
+    "appbar_back": "QUIT GAME",
+    "appbar_back_desc": "The game is saved; you can continue later",
+    "appbar_version": "LAST GATE  ·  {version}  ·  EARLY ACCESS",
+    "appbar_confirm_back": "QUIT GAME",
+    "appbar_confirm_msg": "What do you want to do?",
+    "appbar_cancel": "CANCEL",
+    "appbar_exit": "EXIT",
+    "menu_title": "LAST GATE",
+    "menu_subtitle": "— THE LAST GATE —",
+    "menu_best_day": "BEST DAY",
+    "menu_total": "TOTAL",
+    "menu_victories": "WINS",
+    "menu_new_game": "NEW GAME",
+    "menu_howto": "HOW TO PLAY",
+    "menu_guide": "GUIDE",
+    "menu_settings": "SETTINGS",
+    "menu_footer_sub": "SECTOR 7 · QUARANTINE",
+    "diff_easy": "EASY",
+    "diff_normal": "NORMAL",
+    "diff_hard": "HARD",
+    "howto_controls": "[ CONTROLS ]",
+    "howto_gest_right": "RIGHT",
+    "howto_act_accept": "ACCEPT",
+    "howto_gest_left": "LEFT",
+    "howto_act_reject": "REJECT",
+    "howto_gest_tap": "TAP",
+    "howto_act_query": "QUERY (or press the QUERY button)",
+    "howto_goal": "[ GOAL ]",
+    "howto_goal_1": "›  Accept or reject the people who come to the gate.",
+    "howto_goal_2": "›  Immunity, Food, Population, Defense, Economy — keep all 5 stats above zero.",
+    "howto_goal_3": "›  Reach the day count for your chosen difficulty and the city is saved.",
+    "howto_stats": "[ WHAT THE STATS MEAN ]",
+    "howto_chain": "[ CHAIN EFFECTS ]",
+    "howto_chain_warn": "When a stat drops to a critical level, it drags the others down every day!",
+    "howto_query": "[ QUERY SYSTEM ]",
+    "howto_query_warn": "Dangerous people can pass a query! Liars look clean 30% of the time, Spies 15%, the Infected 10%.",
+    "howto_hidden": "[ HIDDEN TRAITS ]",
+    "howto_hidden_warn": "Letting in the wrong person can bring the city down!",
+    "howto_difficulty": "[ DIFFICULTY LEVELS ]",
+    "howto_diff_easy": "Survive 100 days. +2 Food bonus every day. NPC effects softened by 25%. Higher starting stats.",
+    "howto_diff_normal": "Survive 70 days. Standard balance. No bonuses or penalties.",
+    "howto_diff_hard": "Survive 50 days. −5 Food every day. NPC effects twice as harsh. Extra −4 population/day during starvation.",
+    "summary_victory": "Victory on day {day}",
+    "summary_victory_body": "You made it through {win_day} days.\nThe Last Gate still stands. The city lives.",
+    "summary_replay": "[ PLAY AGAIN ]",
+    "summary_menu": "[ MAIN MENU ]",
+    "gameover_day_suffix": " DAYS",
+    "gameover_restart": "[ RESTART ]",
+    "gameover_menu": "[ MAIN MENU ]",
+    "event_choose": "MAKE A CHOICE",
+    "appbar_close": "[ CLOSE ]",
+    "appbar_save_exit": "SAVE & EXIT",
+    "appbar_abandon_exit": "ABANDON & EXIT",
+    "swipe_accept": "ACCEPT ✓",
+    "swipe_reject": "✕ REJECT",
+    "error_title": "Something went wrong",
+    "error_retry": "Try Again",
+    "overlay_ok": "GOT IT",
+    "disaster_label": "DISASTER",
+    "modifier_label": "THIS RUN'S RULE",
+    "modifier_sub": "You made it through day 1. This rule is now in effect.",
+    "return_label": "MOMENT OF DECISION",
+    "rescue_title": "CRITICAL DANGER",
+    "rescue_give_up": "Give Up",
+    "rescue_stat_critical": "{icon} {stat} has dropped to a critical level",
+    "rescue_amount": "{rescue} rescue",
+    "ad_watch": "Watch Ad",
+    "ad_watch_sp": "Watch Ad → +{reward} SP",
+    "ad_loading": "Loading ad...",
+    "ad_loading_short": "Loading...",
+    "ad_once_per_day": "Once per day",
+    "ad_free_rescue": "Free rescue",
+    "ad_unavailable": "No ad available right now",
+    "ad_try_later": "Try again later",
+    "query_observe_tag": "[ OBSERVATION ]",
+    "query_deep_tag": "[ DEEP SCAN ]",
+    "menu_modifier": "Run Modifier",
+    "menu_toggle_on": "ON",
+    "menu_toggle_off": "OFF",
+    "menu_resume": "CONTINUE",
+    "menu_privacy": "PRIVACY POLICY",
+    "new_game_confirm_msg": "You have a saved game.\nStarting a new game will delete your current save.",
+    "new_game_confirm_start": "START NEW GAME",
+    "modifier_picker_title": "CHOOSE MODIFIER",
+    "modifier_picker_confirm": "CONFIRM"
+  },
+  "howto_details": {
+    "stat_endings": {
+      "immunity": "Plague — the outbreak wipes out the city",
+      "food": "Starvation — the population collapses",
+      "population": "Extinction — no one is left",
+      "defense": "Breach — the zombies got in",
+      "economy": "Collapse — trade and order are over"
+    },
+    "chain_effects": {
+      "immunity": "critical → Population −2/day",
+      "food": "critical → Economy −3, Defense −2/day",
+      "defense": "critical → Food −8, Economy −5, Population −3/day",
+      "economy": "critical → Food −5, Defense −3/day",
+      "population": "critical → Economy −5, Defense −3/day"
+    },
+    "query_lines": [
+      {
+        "pre": "You get ",
+        "bold": "3 queries",
+        "post": " per day."
+      },
+      {
+        "bold": "1st query",
+        "post": " — free, gives a clue"
+      },
+      {
+        "bold": "2nd query",
+        "post": " — Economy ~−8, Food ~−5 (varies randomly)"
+      },
+      {
+        "bold": "3rd query",
+        "post": " — Economy ~−10, Defense ~−6, Immunity ~−3 (varies randomly)"
+      }
+    ],
+    "query_multi": "You can query the same person more than once.",
+    "hidden_lines": [
+      "Any person may have a hidden trait.",
+      "Its effect starts days after you accept them.",
+      "Read the dialogue carefully and use your queries."
+    ],
+    "sp_title": "[ SURVIVAL POINTS ]",
+    "sp_earn": "You earn SP for every day you survive.",
+    "sp_spend": {
+      "pre": "Use SP to build ",
+      "mid": " and buy ",
+      "post": "."
+    },
+    "sp_passive": "Buildings give a passive bonus every day."
+  },
+  "guide_text": {
+    "tabs": {
+      "chars": "Characters",
+      "traits": "Hidden Traits",
+      "stats": "Stats",
+      "buildings": "Buildings",
+      "skills": "Skills",
+      "modifiers": "Run Modifiers"
+    },
+    "chars_note": "There are 6 character types. Each decision affects different stats.",
+    "traits_note": "Any person may carry a hidden trait. Use queries to get clues!",
+    "traits_warn": "Letting in the wrong person can bring the city down.",
+    "stats_note": "If any of them drops to a critical level, the alarm goes off.",
+    "buildings_note": "There are 9 buildings. New ones unlock as the days go by. Every building gives a passive bonus each day.",
+    "skills_note": "There are 9 skills. Powerful one-time interventions — use them at the right moment!",
+    "modifiers_note": "Each run gets 1 random rule. It is revealed after day 1 ends.",
+    "modifiers_warn": "If \"Run Modifier\" is turned off in the menu, this system is disabled.",
+    "unlock_meta": "Day {day} · {cost} SP"
+  },
+  "trait_reveal": {
+    "role_names": {
+      "Doctor": "doctor",
+      "Farmer": "farmer",
+      "Soldier": "soldier",
+      "Trader": "trader",
+      "Engineer": "engineer",
+      "Scavenger": "scavenger"
+    },
+    "infected_day1": "warning|The {role} you accepted is sick. Immunity is dropping.",
+    "infected_day2": "warning|The illness from the {role} has started to spread.",
+    "infected_day3": "danger|The illness from the {role} has spread through the city.",
+    "infected_day5": "danger|OUTBREAK! The {role} you accepted could not be quarantined.",
+    "infected_late": "danger|The outbreak is out of control. Source: the {role}.",
+    "spy": "danger|The {role} you accepted was a spy. Defense systems were damaged.",
+    "thief_day2": "warning|The {role} is stealing from the stores at night.",
+    "thief": "danger|The {role} stole a large amount of resources and vanished."
+  },
+  "achievements": {
+    "survivor_10": {
+      "title": "First Step",
+      "desc": "Reach day 10."
+    },
+    "survivor_50": {
+      "title": "Resistance",
+      "desc": "Reach day 50."
+    },
+    "first_win": {
+      "title": "Last Stand",
+      "desc": "Survive 100 days."
+    },
+    "iron_gate": {
+      "title": "Iron Gate",
+      "desc": "Win on Hard."
+    },
+    "builder": {
+      "title": "Architect",
+      "desc": "Build 5 buildings in one run."
+    },
+    "ten_runs": {
+      "title": "Experienced",
+      "desc": "Complete 10 runs."
+    },
+    "veteran": {
+      "title": "Legendary Gatekeeper",
+      "desc": "Complete 25 runs."
+    },
+    "interrogator": {
+      "title": "Detective",
+      "desc": "Make 15 or more queries in a single run."
+    },
+    "healer_synergy": {
+      "title": "Health Network",
+      "desc": "Activate the Doctor synergy."
+    },
+    "fortress": {
+      "title": "Fortress",
+      "desc": "Activate the Soldier synergy."
+    },
+    "clean_gate": {
+      "title": "Clean Record",
+      "desc": "Accept 20+ NPCs in one run."
+    },
+    "three_wins": {
+      "title": "Triple Victory",
+      "desc": "Win 3 times."
+    }
+  },
+  "stats_info": [
+    {
+      "name": "Immunity",
+      "desc": "Resistance to disease and outbreaks. If it hits zero, plague ends the game!"
+    },
+    {
+      "name": "Food",
+      "desc": "The population eats every day. If it runs out, starvation begins."
+    },
+    {
+      "name": "Population",
+      "desc": "Total number of people. If it hits zero, extinction."
+    },
+    {
+      "name": "Defense",
+      "desc": "Your wall against outside threats. If it drops, the walls fall."
+    },
+    {
+      "name": "Economy",
+      "desc": "Trade and resource capacity."
+    }
+  ]
+}

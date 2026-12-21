@@ -1,6 +1,6 @@
 import { StatDelta, StatState, StatType } from '../types/stat.types'
 import { GameOverReason } from '../types/game.types'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 const MAX        = config.stat_max            as StatState
 const MIN        = config.stat_min            as StatState

@@ -4,9 +4,7 @@ import {
   Platform,
 } from 'react-native'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
-import uiData from '../../data/ui.json'
-import themeData from '../../data/theme.json'
-import config from '../../data/config.json'
+import { ui as uiData, theme as themeData, config } from '../../i18n/data'
 import { useSettingsStore } from '../../store/useSettingsStore'
 
 const C  = themeData.colors

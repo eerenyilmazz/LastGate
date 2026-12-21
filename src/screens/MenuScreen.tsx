@@ -12,10 +12,7 @@ import { useSettingsStore } from '../store/useSettingsStore'
 import { useProgressStore } from '../store/useProgressStore'
 import { Difficulty } from '../types/game.types'
 import { AppBar } from '../components/AppBar'
-import ui from '../data/ui.json'
-import config from '../data/config.json'
-import themeData from '../data/theme.json'
-import modifiersData from '../data/modifiers.json'
+import { ui, config, theme as themeData, modifiers as modifiersData } from '../i18n/data'
 import { ms } from '../utils/scale'
 
 const C  = themeData.colors
@@ -27,6 +24,15 @@ const CHARACTERS = ui.characters
 const TRAITS     = ui.traits
 const STATS_INFO = ui.stats_info
 const STRINGS    = (ui as any).strings as Record<string, string>
+const HOWTO      = ui.howto_details
+const GUIDE      = ui.guide_text
+const STAT_ENDINGS  = HOWTO.stat_endings as Record<string, string>
+const CHAIN_EFFECTS = HOWTO.chain_effects as Record<string, string>
+const CHAIN_ORDER   = ['immunity', 'food', 'defense', 'economy', 'population'] as const
+const QUERY_LINE_COLORS = [C.query, C.accept_glow, C.query, C.danger]
+
+const formatUnlockMeta = (day: number, cost: number): string =>
+  GUIDE.unlock_meta.replace('{day}', String(day)).replace('{cost}', String(cost))
 
 type OverlayType = 'howto' | 'guide' | 'settings' | null
 type GuideTab = 'chars' | 'traits' | 'stats' | 'buildings' | 'skills' | 'modifiers'
@@ -95,13 +101,8 @@ const HowToPlay: React.FC = () => (
 
     <View style={content.block}>
       <Text style={[content.blockTitle, { fontFamily: MONO }]}>{STRINGS.howto_stats}</Text>
-      {[
-        { k: 'immunity',   end: 'Veba — salgın şehri siler' },
-        { k: 'food',       end: 'Açlık — nüfus çöker' },
-        { k: 'population', end: 'Yok Oluş — kimse kalmadı' },
-        { k: 'defense',    end: 'İhlal — zombiler içeri girdi' },
-        { k: 'economy',    end: 'Çöküş — ticaret ve düzen bitti' },
-      ].map(({ k, end }) => {
+      {['immunity', 'food', 'population', 'defense', 'economy'].map((k) => {
+        const end = STAT_ENDINGS[k]
         const color = (themeData.colors as any)[`stat_${k}`] as string
         return (
           <View key={k} style={content.statEndRow}>
@@ -123,22 +124,19 @@ const HowToPlay: React.FC = () => (
         </Text>
       </View>
       <View style={content.infoCard}>
-        <Text style={content.line}>›  <Text style={{ color: C.stat_immunity, fontWeight: TY.weight_bold }}>Bağışıklık</Text> kritik → Nüfus −2/gün</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.stat_food, fontWeight: TY.weight_bold }}>Yiyecek</Text> kritik → Ekonomi −3, Savunma −2/gün</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.stat_defense, fontWeight: TY.weight_bold }}>Savunma</Text> kritik → Yiyecek −8, Ekonomi −5, Nüfus −3/gün</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.stat_economy, fontWeight: TY.weight_bold }}>Ekonomi</Text> kritik → Yiyecek −5, Savunma −3/gün</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.stat_population, fontWeight: TY.weight_bold }}>Nüfus</Text> kritik → Ekonomi −5, Savunma −3/gün</Text>
+        {CHAIN_ORDER.map(k => (
+          <Text key={k} style={content.line}>›  <Text style={{ color: (themeData.colors as any)[`stat_${k}`], fontWeight: TY.weight_bold }}>{(themeData.ui.stat_names_tr as any)[k]}</Text> {CHAIN_EFFECTS[k]}</Text>
+        ))}
       </View>
     </View>
 
     <View style={content.block}>
       <Text style={[content.blockTitle, { color: C.query, fontFamily: MONO }]}>{STRINGS.howto_query}</Text>
       <View style={content.infoCard}>
-        <Text style={content.line}>›  Günde <Text style={{ color: C.query, fontWeight: TY.weight_bold }}>3 sorgu</Text> hakkın var.</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.accept_glow, fontWeight: TY.weight_bold }}>1. sorgu</Text> — ücretsiz, ipucu verir</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.query, fontWeight: TY.weight_bold }}>2. sorgu</Text> — Ekonomi ~−8, Yiyecek ~−5 (rastgele değişir)</Text>
-        <Text style={content.line}>›  <Text style={{ color: C.danger, fontWeight: TY.weight_bold }}>3. sorgu</Text> — Ekonomi ~−10, Savunma ~−6, Bağışıklık ~−3 (rastgele değişir)</Text>
-        <Text style={content.line}>›  Aynı karaktere birden fazla sorgu yapabilirsin.</Text>
+        {HOWTO.query_lines.map((l, i) => (
+          <Text key={i} style={content.line}>›  {l.pre}<Text style={{ color: QUERY_LINE_COLORS[i], fontWeight: TY.weight_bold }}>{l.bold}</Text>{l.post}</Text>
+        ))}
+        <Text style={content.line}>›  {HOWTO.query_multi}</Text>
       </View>
       <View style={content.warnBox}>
         <Text style={[content.warnText, { fontFamily: MONO }]}>
@@ -155,18 +153,18 @@ const HowToPlay: React.FC = () => (
         </Text>
       </View>
       <View style={content.infoCard}>
-        <Text style={content.line}>›  Her karakterin gizli bir özelliği olabilir.</Text>
-        <Text style={content.line}>›  Kabul ettikten günler sonra etkisi başlar.</Text>
-        <Text style={content.line}>›  Diyaloğu dikkatli oku, sorgu kullan.</Text>
+        {HOWTO.hidden_lines.map((l, i) => (
+          <Text key={i} style={content.line}>›  {l}</Text>
+        ))}
       </View>
     </View>
 
     <View style={content.block}>
-      <Text style={[content.blockTitle, { color: C.query, fontFamily: MONO }]}>[ HAYATTA KALMA PUANI ]</Text>
+      <Text style={[content.blockTitle, { color: C.query, fontFamily: MONO }]}>{HOWTO.sp_title}</Text>
       <View style={content.infoCard}>
-        <Text style={content.line}>›  Her hayatta kalınan gün SP kazanırsın.</Text>
-        <Text style={content.line}>›  SP ile <Text style={{ color: C.accept, fontWeight: TY.weight_bold }}>bina</Text> inşa et ve <Text style={{ color: C.info, fontWeight: TY.weight_bold }}>yetenek</Text> satın al.</Text>
-        <Text style={content.line}>›  Binalar her gün pasif bonus sağlar.</Text>
+        <Text style={content.line}>›  {HOWTO.sp_earn}</Text>
+        <Text style={content.line}>›  {HOWTO.sp_spend.pre}<Text style={{ color: C.accept, fontWeight: TY.weight_bold }}>{HOWTO.sp_spend.building}</Text>{HOWTO.sp_spend.mid}<Text style={{ color: C.info, fontWeight: TY.weight_bold }}>{HOWTO.sp_spend.skill}</Text>{HOWTO.sp_spend.post}</Text>
+        <Text style={content.line}>›  {HOWTO.sp_passive}</Text>
       </View>
     </View>
 
@@ -196,12 +194,12 @@ const GuideContent: React.FC = () => {
   const [tab, setTab] = useState<GuideTab>('chars')
 
   const GUIDE_TABS: { id: GuideTab; label: string }[] = [
-    { id: 'chars',     label: 'Karakterler' },
-    { id: 'traits',    label: 'Gizli Özellikler' },
-    { id: 'stats',     label: 'Değerler' },
-    { id: 'buildings', label: 'Binalar' },
-    { id: 'skills',    label: 'Yetenekler' },
-    { id: 'modifiers', label: 'Run Modifikatörleri' },
+    { id: 'chars',     label: GUIDE.tabs.chars },
+    { id: 'traits',    label: GUIDE.tabs.traits },
+    { id: 'stats',     label: GUIDE.tabs.stats },
+    { id: 'buildings', label: GUIDE.tabs.buildings },
+    { id: 'skills',    label: GUIDE.tabs.skills },
+    { id: 'modifiers', label: GUIDE.tabs.modifiers },
   ]
 
   return (
@@ -228,35 +226,35 @@ const GuideContent: React.FC = () => {
       <ScrollView showsVerticalScrollIndicator={false} style={guide.body}>
         {tab === 'chars' && (
           <View>
-            <Text style={content.note}>6 farklı karakter tipi var. Her kararın farklı değerleri etkiler.</Text>
+            <Text style={content.note}>{GUIDE.chars_note}</Text>
             {CHARACTERS.map(c => <InfoRow key={c.name} {...c} />)}
           </View>
         )}
         {tab === 'traits' && (
           <View>
-            <Text style={content.note}>Her karakter gizli bir özellik taşıyor olabilir. Sorgu ile ipucu al!</Text>
+            <Text style={content.note}>{GUIDE.traits_note}</Text>
             <View style={content.warnBox}>
-              <Text style={content.warnText}>Yanlış kişiyi kabul etmek şehri çökertebilir.</Text>
+              <Text style={content.warnText}>{GUIDE.traits_warn}</Text>
             </View>
             {TRAITS.map(t => <InfoRow key={t.name} {...t} />)}
           </View>
         )}
         {tab === 'stats' && (
           <View>
-            <Text style={content.note}>Herhangi biri kritik seviyeye düşerse alarm devreye girer.</Text>
+            <Text style={content.note}>{GUIDE.stats_note}</Text>
             {STATS_INFO.map(s => <InfoRow key={s.name} {...s} />)}
           </View>
         )}
         {tab === 'buildings' && (
           <View>
-            <Text style={content.note}>9 bina var. Gün ilerledikçe yenileri açılır. Her bina her gün pasif bonus sağlar.</Text>
+            <Text style={content.note}>{GUIDE.buildings_note}</Text>
             {(config.buildings as Array<{ icon: string; label: string; unlock_day: number; cost: number; description: string }>).map(b => (
               <View key={b.label} style={row.container}>
                 <Text style={row.icon}>{b.icon}</Text>
                 <View style={row.text}>
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                     <Text style={row.name}>{b.label}</Text>
-                    <Text style={guide.sub}>Gün {b.unlock_day} · {b.cost} SP</Text>
+                    <Text style={guide.sub}>{formatUnlockMeta(b.unlock_day, b.cost)}</Text>
                   </View>
                   <Text style={row.desc}>{b.description}</Text>
                 </View>
@@ -266,14 +264,14 @@ const GuideContent: React.FC = () => {
         )}
         {tab === 'skills' && (
           <View>
-            <Text style={content.note}>9 yetenek var. Tek seferlik güçlü müdahaleler — doğru zamanda kullan!</Text>
+            <Text style={content.note}>{GUIDE.skills_note}</Text>
             {(config.skills as Array<{ icon: string; label: string; unlock_day: number; cost: number; desc: string }>).map(s => (
               <View key={s.label} style={row.container}>
                 <Text style={row.icon}>{s.icon}</Text>
                 <View style={row.text}>
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                     <Text style={row.name}>{s.label}</Text>
-                    <Text style={guide.sub}>Gün {s.unlock_day} · {s.cost} SP</Text>
+                    <Text style={guide.sub}>{formatUnlockMeta(s.unlock_day, s.cost)}</Text>
                   </View>
                   <Text style={row.desc}>{s.desc}</Text>
                 </View>
@@ -283,9 +281,9 @@ const GuideContent: React.FC = () => {
         )}
         {tab === 'modifiers' && (
           <View>
-            <Text style={content.note}>Her seferde rastgele 1 kural belirlenir. 1. gün bittikten sonra açıklanır.</Text>
+            <Text style={content.note}>{GUIDE.modifiers_note}</Text>
             <View style={content.warnBox}>
-              <Text style={content.warnText}>Menüden "Run Modifikatörü" kapalıysa bu sistem devre dışı kalır.</Text>
+              <Text style={content.warnText}>{GUIDE.modifiers_warn}</Text>
             </View>
             {(modifiersData as Array<{ id: string; icon: string; name: string; description: string }>).map(m => (
               <View key={m.id} style={row.container}>
@@ -472,7 +470,7 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
           activeOpacity={0.8}
         >
           <Text style={[diff.modLabel, { color: settings.modifiersEnabled ? C.query : C.text_muted }]}>
-            Run Modifikatörü
+            {STRINGS.menu_modifier}
           </Text>
           {settings.modifiersEnabled && settings.selectedModifierId ? (() => {
             const m = MODIFIERS_LIST.find(x => x.id === settings.selectedModifierId)
@@ -483,14 +481,14 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
             ) : null
           })() : (
             <Text style={[diff.modValue, { fontFamily: MONO, color: settings.modifiersEnabled ? C.query : C.text_muted }]}>
-              {settings.modifiersEnabled ? 'AÇIK' : 'KAPALI'}
+              {settings.modifiersEnabled ? STRINGS.menu_toggle_on : STRINGS.menu_toggle_off}
             </Text>
           )}
         </TouchableOpacity>
 
         {hasResumableGame && onResume && (
           <TouchableOpacity onPress={onResume} style={styles.resumeBtn} activeOpacity={0.85}>
-            <Text style={styles.resumeText}>DEVAM ET</Text>
+            <Text style={styles.resumeText}>{STRINGS.menu_resume}</Text>
             <Text style={[styles.startArrow, { color: C.accept_glow }]}>▶</Text>
           </TouchableOpacity>
         )}
@@ -522,7 +520,7 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
       <View style={styles.footerRow}>
         <Text style={styles.footer}>{STRINGS.menu_footer}</Text>
         <TouchableOpacity onPress={() => Linking.openURL((config as any).privacy_policy_url)} activeOpacity={0.6}>
-          <Text style={styles.footerLink}>GİZLİLİK POLİTİKASI</Text>
+          <Text style={styles.footerLink}>{STRINGS.menu_privacy}</Text>
         </TouchableOpacity>
       </View>
 
@@ -577,13 +575,13 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
       <Modal visible={confirmNewGame} transparent animationType="fade" onRequestClose={() => setConfirmNewGame(false)}>
         <View style={newGameConfirm.backdrop}>
           <View style={newGameConfirm.box}>
-            <Text style={[newGameConfirm.title, { fontFamily: MONO }]}>YENİ OYUN</Text>
-            <Text style={newGameConfirm.msg}>Kaydedilmiş bir oyun var.{'\n'}Yeni oyun başlatırsan mevcut kayıt silinir.</Text>
+            <Text style={[newGameConfirm.title, { fontFamily: MONO }]}>{STRINGS.menu_new_game}</Text>
+            <Text style={newGameConfirm.msg}>{STRINGS.new_game_confirm_msg}</Text>
             <TouchableOpacity onPress={() => { setConfirmNewGame(false); onStart() }} style={newGameConfirm.btnConfirm} activeOpacity={0.8}>
-              <Text style={[newGameConfirm.btnText, { fontFamily: MONO, color: C.danger }]}>YENİ OYUN BAŞLAT</Text>
+              <Text style={[newGameConfirm.btnText, { fontFamily: MONO, color: C.danger }]}>{STRINGS.new_game_confirm_start}</Text>
             </TouchableOpacity>
             <TouchableOpacity onPress={() => setConfirmNewGame(false)} style={newGameConfirm.btnCancel} activeOpacity={0.8}>
-              <Text style={[newGameConfirm.btnText, { fontFamily: MONO, color: C.text_muted }]}>İPTAL</Text>
+              <Text style={[newGameConfirm.btnText, { fontFamily: MONO, color: C.text_muted }]}>{STRINGS.appbar_cancel}</Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -593,7 +591,7 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
         <View style={modPrev.backdrop}>
           <View style={[modPrev.box, { paddingBottom: insets.bottom + 8 }]}>
             <View style={modPrev.header}>
-              <Text style={[modPrev.tag, { fontFamily: MONO }]}>MODİFİKATÖR SEC</Text>
+              <Text style={[modPrev.tag, { fontFamily: MONO }]}>{STRINGS.modifier_picker_title}</Text>
               <TouchableOpacity onPress={() => setModPickerOpen(false)}>
                 <Text style={modPrev.closeBtn}>✕</Text>
               </TouchableOpacity>
@@ -624,7 +622,7 @@ export const MenuScreen: React.FC<Props> = ({ onStart, onResume, hasResumableGam
               activeOpacity={0.8}
               disabled={!modSelected}
             >
-              <Text style={[modPrev.btnText, { fontFamily: MONO, color: C.query }]}>ONAYLA</Text>
+              <Text style={[modPrev.btnText, { fontFamily: MONO, color: C.query }]}>{STRINGS.modifier_picker_confirm}</Text>
             </TouchableOpacity>
           </View>
         </View>

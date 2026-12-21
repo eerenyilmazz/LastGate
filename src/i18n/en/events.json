@@ -1,0 +1,1456 @@
+{
+  "events": [
+    {
+      "event_id": "ev_001",
+      "title": "Night Raid",
+      "description": "Alarms ring out from the outpost at midnight. Hundreds of zombies are attacking the outer walls; the defense lines are straining.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Call every soldier to the defense",
+          "outcome": "The soldiers hold the wall; the attack was repelled, though at a heavy cost."
+        },
+        {
+          "id": "B",
+          "label": "Set fire traps and fall back",
+          "outcome": "The traps destroyed many zombies; losses were kept to a minimum."
+        },
+        {
+          "id": "C",
+          "label": "Lock the gates and wait",
+          "outcome": "The zombies get over the wall; a few people were lost while fleeing."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_002",
+      "title": "A Familiar Face Among the Dead",
+      "description": "The zombie wandering in front of the outpost looks like a former community member. People don't know what to do.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Put it down at once",
+          "outcome": "A soldier calmly did the job; morale dropped, but the danger passed."
+        },
+        {
+          "id": "B",
+          "label": "Capture it and take it to the doctor",
+          "outcome": "The doctor studies the zombie; new information about the infection was gained."
+        },
+        {
+          "id": "C",
+          "label": "Mourn and let it go",
+          "outcome": "Within hours, the released zombie began drawing others in."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_003",
+      "title": "Running Horde",
+      "description": "A horde of running zombies is coming from the city center. Without precautions, it could wreck a lot as it passes your base.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Open an escape path and steer the horde",
+          "outcome": "The horde passed the main base; it was weathered with little damage."
+        },
+        {
+          "id": "B",
+          "label": "Meet it from a defensive position",
+          "outcome": "The horde was stopped, but heavy losses were taken."
+        },
+        {
+          "id": "C",
+          "label": "Make noise to distract them",
+          "outcome": "The noise partly worked; part of the horde was scattered."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_004",
+      "title": "The Wall Is Breached",
+      "description": "A large breach has opened in the outer wall. Zombies could get in at any moment; urgent action is needed.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Assign the engineers to the breach",
+          "outcome": "The engineers repair the wall; the community can breathe again."
+        },
+        {
+          "id": "B",
+          "label": "Build a temporary barricade and hold with soldiers",
+          "outcome": "The barricade held for a while; a permanent fix is still needed."
+        },
+        {
+          "id": "C",
+          "label": "Set traps for anything coming through",
+          "outcome": "The traps slowed many zombies, but some slipped through."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_005",
+      "title": "Mysterious Cough",
+      "description": "Several people in the community are bedridden with a severe cough and fever. The source of the illness is still unknown.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quarantine the sick",
+          "outcome": "The quarantine brought the illness under control; losses stayed minimal."
+        },
+        {
+          "id": "B",
+          "label": "Give medicine to everyone",
+          "outcome": "The medicine slowed the illness, but the medicine stock fell to a critical level."
+        },
+        {
+          "id": "C",
+          "label": "Pray for their recovery and wait",
+          "outcome": "The illness spread through the community; many people died."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_006",
+      "title": "Contaminated Water Source",
+      "description": "The main water source has been found to be contaminated. Everyone who drinks from it risks getting sick.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Purify the water and clean the source",
+          "outcome": "A water purification system was set up; health began to improve."
+        },
+        {
+          "id": "B",
+          "label": "Look for another water source",
+          "outcome": "A new water source was found, but it left a gap in the defenses."
+        },
+        {
+          "id": "C",
+          "label": "Boil the water and keep drinking",
+          "outcome": "Boiling wasn't enough; the illness spread slowly."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_007",
+      "title": "Plague-Like Disease",
+      "description": "Every symptom points to plague. Panic has broken out in the community.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Give the doctor full authority",
+          "outcome": "The doctor's intervention slowed the disease; the community breathed again."
+        },
+        {
+          "id": "B",
+          "label": "Seal off the sick area completely",
+          "outcome": "The quarantine partly stopped the disease from spreading."
+        },
+        {
+          "id": "C",
+          "label": "Remove the sick from the settlement",
+          "outcome": "People were sent into exile; community morale took a heavy hit."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_008",
+      "title": "Rotten Food Stock",
+      "description": "A large part of the food store turned out to be rotten. There's both a food crisis and a risk of disease.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Destroy the rotten part, protect the rest",
+          "outcome": "Destroying it stopped any disease, but the food stock shrank badly."
+        },
+        {
+          "id": "B",
+          "label": "Hand out the good part right away",
+          "outcome": "During the handout, a few people ate spoiled food and got mildly sick."
+        },
+        {
+          "id": "C",
+          "label": "Start an urgent search for new food",
+          "outcome": "The search team partly succeeded; the urgent food need was met."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_009",
+      "title": "Contagious Wound Infection",
+      "description": "A soldier back from the last fight has an infected wound, and it's starting to spread to others.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Have the doctor step in immediately",
+          "outcome": "Early treatment stopped the infection from spreading."
+        },
+        {
+          "id": "B",
+          "label": "Isolate the wounded",
+          "outcome": "Isolation partly worked; a few more people got sick."
+        },
+        {
+          "id": "C",
+          "label": "Try herbal treatment",
+          "outcome": "The herbal treatment eased the symptoms but couldn't bring a full recovery."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_010",
+      "title": "Malaria Outbreak",
+      "description": "Mosquitoes from the nearby swamp caused a malaria outbreak. Without action, the community will suffer heavy losses.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Produce insecticide",
+          "outcome": "The spraying worked; the outbreak was brought under control."
+        },
+        {
+          "id": "B",
+          "label": "Start draining the swamp",
+          "outcome": "After long work the swamp was drained; a permanent solution."
+        },
+        {
+          "id": "C",
+          "label": "Hand out temporary protective clothing",
+          "outcome": "The protective clothing offered some protection; not enough, but helpful."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_011",
+      "title": "Suspected Poisoning",
+      "description": "After the last meal, people across the community are vomiting and dizzy. It's unclear whether it's poisoning or sabotage.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Have the doctor step in immediately",
+          "outcome": "The poisoning was treated; deaths were prevented."
+        },
+        {
+          "id": "B",
+          "label": "Check the entire food stock",
+          "outcome": "The poisoned sources were found and destroyed."
+        },
+        {
+          "id": "C",
+          "label": "Investigate the sabotage",
+          "outcome": "The illness kept spreading while the investigation went on."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_012",
+      "title": "Sleeping Sickness",
+      "description": "Community members complain of a growing need for sleep. Production and defense capacity are dropping.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Find the source and treat it",
+          "outcome": "The doctor found the cause — a particular water contamination — and treated it."
+        },
+        {
+          "id": "B",
+          "label": "Cut back the work schedule",
+          "outcome": "Rest eased the symptoms, but productivity dropped sharply."
+        },
+        {
+          "id": "C",
+          "label": "Give out sleeping pills",
+          "outcome": "The pills treated the symptoms, not the disease; things got worse."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_013",
+      "title": "Internal Revolt",
+      "description": "A group in the community is questioning the leader's decisions and wants to take over. Tension is rising.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Open a dialogue and reach a compromise",
+          "outcome": "A compromise was reached; the community stayed united."
+        },
+        {
+          "id": "B",
+          "label": "Expel the rebels from the community",
+          "outcome": "The rebels were driven out; the community shrank but stayed united."
+        },
+        {
+          "id": "C",
+          "label": "Hold a democratic vote",
+          "outcome": "A vote was held; uncertainty over the new leadership briefly weakened the defenses."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_014",
+      "title": "Fight Over Resources",
+      "description": "A sense of unfairness in handing out food and medicine turned into a fight. Tension between two groups is rising.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Draw up a fair sharing plan",
+          "outcome": "The fair plan was put in place; tension eased and the community grew closer."
+        },
+        {
+          "id": "B",
+          "label": "Restore order with soldiers",
+          "outcome": "Order was restored, but the forced solution left resentment."
+        },
+        {
+          "id": "C",
+          "label": "Throw out the troublemakers",
+          "outcome": "The troublemakers were thrown out; food stock went up a bit, but the community shrank."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_015",
+      "title": "Alliance Offer From a Neighbor",
+      "description": "A nearby community is offering an alliance. But its terms are debatable.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Accept the alliance and share resources",
+          "outcome": "The alliance was formed; trade grew and defense capacity increased."
+        },
+        {
+          "id": "B",
+          "label": "Negotiate the terms",
+          "outcome": "A deal was struck on better terms; both sides came out ahead."
+        },
+        {
+          "id": "C",
+          "label": "Turn down the offer",
+          "outcome": "The refusal made them enemies; a trade opportunity was missed."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_016",
+      "title": "The Cleric's Influence",
+      "description": "An influential cleric in the community has started swaying the people by calling some of the leader's decisions sinful.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Reach an agreement with the cleric and decide together",
+          "outcome": "The agreement calmed the people; the shared decision strengthened unity."
+        },
+        {
+          "id": "B",
+          "label": "Expel the cleric from the community",
+          "outcome": "The cleric was expelled; the loyal followers' morale collapsed."
+        },
+        {
+          "id": "C",
+          "label": "Run an awareness campaign",
+          "outcome": "The campaign worked; people began to think for themselves."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_017",
+      "title": "Supermarket Storeroom Nearby",
+      "description": "Scavengers found a large amount of processed food in the back storeroom of a nearby supermarket. But zombie activity is also high.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send an armed group and get it out safely",
+          "outcome": "All of the food was brought back, though at a heavy cost."
+        },
+        {
+          "id": "B",
+          "label": "Send the scavengers in quietly",
+          "outcome": "The scavengers slipped in and brought back most of it; no losses."
+        },
+        {
+          "id": "C",
+          "label": "Set traps to scatter the zombies, then go in",
+          "outcome": "The traps worked; most of the food was taken safely."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_018",
+      "title": "Abandoned Hospital",
+      "description": "An abandoned hospital was found nearby. It may be rich in medicine and equipment, but the danger is high.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send a small team led by the doctor",
+          "outcome": "The doctor found the most critical medicines; the community's health improved."
+        },
+        {
+          "id": "B",
+          "label": "Send a large armed group",
+          "outcome": "The area was secured but lives were lost; some of the medicine was taken."
+        },
+        {
+          "id": "C",
+          "label": "Raid it at night",
+          "outcome": "The night raid partly succeeded; some medicine was taken, but the danger remains."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_019",
+      "title": "Farmland Discovered",
+      "description": "A large, defensible farm with working irrigation was discovered. Ideal for settling.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Move to the farm and fortify it",
+          "outcome": "The move was risky, but the farm brought a big boost in food."
+        },
+        {
+          "id": "B",
+          "label": "Keep the base and set up an outpost",
+          "outcome": "The two-site setup grew slowly, but it created a lasting food source."
+        },
+        {
+          "id": "C",
+          "label": "Survey the farm and decide later",
+          "outcome": "The survey was done; data was gathered for better decisions."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_020",
+      "title": "Military Depot Coordinates",
+      "description": "An old military map was captured. It marks the location of an ammunition and supply depot.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send a fast team",
+          "outcome": "The depot was found; weapons and food were brought back to base."
+        },
+        {
+          "id": "B",
+          "label": "Send a scout to check safety first",
+          "outcome": "The scout found a safe route; the depot was emptied efficiently."
+        },
+        {
+          "id": "C",
+          "label": "Share the map with another group",
+          "outcome": "A trade deal was made; the economy grew, but the depot was shared."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_021",
+      "title": "Radio Signal",
+      "description": "A steady radio signal is coming from far away. Whether the source is asking for help, setting a trap or sharing information is unknown.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Go to the source and investigate",
+          "outcome": "The source was a survivor; the team came back with valuable information and supplies."
+        },
+        {
+          "id": "B",
+          "label": "Establish two-way contact",
+          "outcome": "Contact was made; information started flowing both ways."
+        },
+        {
+          "id": "C",
+          "label": "It could be a trap; ignore the signal",
+          "outcome": "The signal was ignored; a potential ally may have been missed."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_022",
+      "title": "Old Factory Complex",
+      "description": "A disused factory complex was found nearby. Its machines could cover some of your needs.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send the engineers to assess it",
+          "outcome": "The engineers got the factory partly working; production began."
+        },
+        {
+          "id": "B",
+          "label": "Strip it for usable parts",
+          "outcome": "Valuable parts were collected; the equipment stock grew."
+        },
+        {
+          "id": "C",
+          "label": "Use the factory as a base",
+          "outcome": "The factory was turned into a defensible base."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_023",
+      "title": "Hidden Underground Passage",
+      "description": "A hidden tunnel network was found beneath the city. It could be used for escape or attack.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Map the tunnel and secure it",
+          "outcome": "The tunnel network provided a safe escape and supply route."
+        },
+        {
+          "id": "B",
+          "label": "Send a scouting team",
+          "outcome": "The scouting succeeded; passages leading to old storerooms were found."
+        },
+        {
+          "id": "C",
+          "label": "Seal the tunnel; it could be dangerous",
+          "outcome": "The tunnel was sealed; a possible opportunity was missed, but so was the danger."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_024",
+      "title": "Solar Panel Warehouse",
+      "description": "A large number of solar panels and batteries were found in the warehouse of an abandoned construction company.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Take them all and install them",
+          "outcome": "A solar power system was set up; the community gained energy independence."
+        },
+        {
+          "id": "B",
+          "label": "Take some, store the rest",
+          "outcome": "Partial power generation began; the reserve stayed safe."
+        },
+        {
+          "id": "C",
+          "label": "Trade them with another community",
+          "outcome": "The panels were traded for food and medicine; the economy grew."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_025",
+      "title": "A Surviving Expert",
+      "description": "An expert who lives alone and is rarely seen was discovered. Their knowledge of technology and survival is very valuable.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Invite them into the community",
+          "outcome": "The expert joined the community and contributed a great deal."
+        },
+        {
+          "id": "B",
+          "label": "Invite them to visit regularly",
+          "outcome": "A semi-formal partnership was formed; knowledge and resources began to be shared."
+        },
+        {
+          "id": "C",
+          "label": "If they want to be alone, don't force them",
+          "outcome": "The expert was left alone; a chance to work together was missed."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_026",
+      "title": "Mourning a Hero",
+      "description": "People want to hold a memorial for a brave fighter who died last week. The community wants to honor them.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Hold a large memorial ceremony",
+          "outcome": "The ceremony strengthened community spirit; morale rose."
+        },
+        {
+          "id": "B",
+          "label": "Hold a quiet memorial",
+          "outcome": "The quiet memorial was respectful; the community found emotional relief."
+        },
+        {
+          "id": "C",
+          "label": "Postpone it; there's work to do",
+          "outcome": "Unable to grieve, community members became unhappy and unproductive."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_027",
+      "title": "The Children's Education",
+      "description": "The children are growing up without schooling. Some parents want the leader to do something about it.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Set up something like a school",
+          "outcome": "A small learning space was created; the children are learning and happy."
+        },
+        {
+          "id": "B",
+          "label": "Assign experts as teachers",
+          "outcome": "The expert teachers are investing in the community's future."
+        },
+        {
+          "id": "C",
+          "label": "Put it off for now; survival comes first",
+          "outcome": "Schooling was postponed; the children are unhappy and community morale dropped."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_028",
+      "title": "Collective Despair",
+      "description": "After long hardship, community members are showing serious signs of depression and hopelessness.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Set up a psychological support system",
+          "outcome": "The support system lifted morale; the community began to recover."
+        },
+        {
+          "id": "B",
+          "label": "Give a speech full of hope",
+          "outcome": "The motivational speech had a short-term effect; morale improved, if only for a while."
+        },
+        {
+          "id": "C",
+          "label": "Throw a festive event",
+          "outcome": "The fun event revived community spirit; food was spent, but it was worth it."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_029",
+      "title": "A Cruel Decision",
+      "description": "Scarce supplies were spent trying to save a group, but the attempt failed. The people blame the leader.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Admit the mistake and apologize",
+          "outcome": "The apology calmed some of the people; the leadership's legitimacy was partly preserved."
+        },
+        {
+          "id": "B",
+          "label": "Defend the decision as right",
+          "outcome": "The defense convinced one group, but others turned against the leader."
+        },
+        {
+          "id": "C",
+          "label": "Put the blame on someone else",
+          "outcome": "The blame angered those who knew the truth; conflict in the community grew."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_030",
+      "title": "The First Birth",
+      "description": "A baby is being born in the community. Hopeful news in hard times.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Throw a big celebration",
+          "outcome": "The celebration revived community spirit; the baby is a symbol of hope."
+        },
+        {
+          "id": "B",
+          "label": "Give special support to the mother and baby",
+          "outcome": "Mother and baby are healthy; the community welcomed the news."
+        },
+        {
+          "id": "C",
+          "label": "Carry on quietly",
+          "outcome": "The chance was missed; no boost in morale."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_031",
+      "title": "Longing for the Old World",
+      "description": "People miss the past; some are avoiding work as they dwell on their old lives.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Hold an event to share old memories",
+          "outcome": "Sharing memories made people both sad and closer to each other."
+        },
+        {
+          "id": "B",
+          "label": "Talk about why building the future matters",
+          "outcome": "The talk about the future got people moving."
+        },
+        {
+          "id": "C",
+          "label": "Make them face reality, harshly",
+          "outcome": "The harshness snapped some out of it, but many felt hurt."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_032",
+      "title": "Rivalry Between Two Groups",
+      "description": "Serious rivalry and tension have formed between two subgroups in the community, and productivity is suffering.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Give both groups a shared task",
+          "outcome": "The shared task brought the two groups together; tension dropped a lot."
+        },
+        {
+          "id": "B",
+          "label": "Separate the groups and assign them different areas",
+          "outcome": "The separation worked in the short term but raised the risk of a split later."
+        },
+        {
+          "id": "C",
+          "label": "Talk to their leaders one-on-one",
+          "outcome": "Talking with the leaders solved the root cause; the community came together."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_033",
+      "title": "Toxic Zombie",
+      "description": "Green fluid is leaking from the body of an attacking zombie. Anyone who touches it gets sick fast.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Approach with chemical protective gear",
+          "outcome": "The protective gear worked; the zombie was neutralized and contamination was prevented."
+        },
+        {
+          "id": "B",
+          "label": "Open fire from a distance",
+          "outcome": "The long-range attack worked; chemical contact was avoided."
+        },
+        {
+          "id": "C",
+          "label": "Abandon the area",
+          "outcome": "The area was abandoned; valuable ground was lost."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_034",
+      "title": "On the Trail of a Zombie Leader",
+      "description": "A zombie that acts in a coordinated way and seems to be directing the others was discovered. This is an unusual danger.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Target the leader zombie first",
+          "outcome": "The leader zombie was neutralized; the horde scattered."
+        },
+        {
+          "id": "B",
+          "label": "Capture it for the doctor to study",
+          "outcome": "The leader zombie was captured; the research produced important findings."
+        },
+        {
+          "id": "C",
+          "label": "Destroy the whole group at once",
+          "outcome": "The all-out attack scattered the horde, but heavy losses were taken."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_035",
+      "title": "A Child Is Missing",
+      "description": "A beloved little child in the community has been missing since morning. Everyone is worried and a search is needed.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send a large search party",
+          "outcome": "The child was found; community morale rose, but defenses were briefly weakened."
+        },
+        {
+          "id": "B",
+          "label": "Send a small but experienced team",
+          "outcome": "The experienced scavengers found the child safely."
+        },
+        {
+          "id": "C",
+          "label": "Keep the defenses up and wait",
+          "outcome": "The decision to wait deeply shook the family and the community; morale collapsed."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_036",
+      "title": "Smuggling Tip-Off",
+      "description": "A tip came in that someone in the community is selling resources to outsiders. There's no proof yet.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Open an investigation",
+          "outcome": "The culprit was found; the resources were recovered, but trust was shaken."
+        },
+        {
+          "id": "B",
+          "label": "Gather everyone and talk openly",
+          "outcome": "The open talk shamed the culprit, who confessed before being named."
+        },
+        {
+          "id": "C",
+          "label": "Ignore the tip",
+          "outcome": "The smuggling continued; resources are draining and trust hit zero."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_037",
+      "title": "Election Time",
+      "description": "Community members think the leadership needs renewing; they're demanding a democratic election.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Accept the election and take part",
+          "outcome": "The democratic election increased the community's trust."
+        },
+        {
+          "id": "B",
+          "label": "Postpone the election; security first",
+          "outcome": "Postponing created an opposition; the leadership's legitimacy weakened."
+        },
+        {
+          "id": "C",
+          "label": "Form a council instead of an election",
+          "outcome": "The council set up a balanced government; every group was represented."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_038",
+      "title": "Rival Group Threat",
+      "description": "A rival neighboring group wants to expand into your territory; a diplomatic or military solution is needed.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Sit down at the negotiating table",
+          "outcome": "The negotiations settled the dispute peacefully; a trade relationship was formed."
+        },
+        {
+          "id": "B",
+          "label": "Make a show of force",
+          "outcome": "The show of force pushed the rival group back; but tension continues."
+        },
+        {
+          "id": "C",
+          "label": "Withdraw from the territory",
+          "outcome": "Withdrawing strengthened the rival group; a bigger problem may come later."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_039",
+      "title": "Zombie Horde on the Bridge",
+      "description": "A zombie horde trapped on an old bridge could pour into the city if the bridge collapses.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Bring the bridge down in a controlled way",
+          "outcome": "The bridge came down; the horde fell into the river and the danger is gone for good."
+        },
+        {
+          "id": "B",
+          "label": "Destroy the horde with soldiers",
+          "outcome": "The horde was destroyed at great cost; the bridge still stands."
+        },
+        {
+          "id": "C",
+          "label": "Block the bridge with a barrier",
+          "outcome": "The barrier is a temporary fix; the bridge problem remains."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_040",
+      "title": "It Got Inside",
+      "description": "Somehow a zombie got inside the base. Panic has started and casualties are rising.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Lock down and hunt it",
+          "outcome": "The zombie was found and destroyed; security protocols were reviewed."
+        },
+        {
+          "id": "B",
+          "label": "Seal the sections and evacuate people",
+          "outcome": "Lives were lost during the evacuation; the zombie was eventually found."
+        },
+        {
+          "id": "C",
+          "label": "Have the engineers activate the traps",
+          "outcome": "The trap system stopped the zombie; the problem was solved with minimal losses."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_041",
+      "title": "A Sound at Midnight",
+      "description": "Strange sounds are coming from outside. Nobody knows if it's zombies, survivors or a trap.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send a small scouting party",
+          "outcome": "Survivors were found and rescued; valuable resources were brought back."
+        },
+        {
+          "id": "B",
+          "label": "Strengthen the defenses and wait",
+          "outcome": "Waiting was safe, but a possible ally outside was missed."
+        },
+        {
+          "id": "C",
+          "label": "Light a fire to signal",
+          "outcome": "The light drew both allies and zombies; risky, and the outcome is unclear."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_042",
+      "title": "New Mutation",
+      "description": "Researchers report a new zombie mutation: these ones move much faster and in a more organized way.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Strengthen the defenses urgently",
+          "outcome": "The reinforced defenses held against the new threat."
+        },
+        {
+          "id": "B",
+          "label": "Have the doctor study the mutation",
+          "outcome": "The research found new weak points; critical knowledge for future fights."
+        },
+        {
+          "id": "C",
+          "label": "Abandon the area",
+          "outcome": "Heavy losses during the move; the new place is less safe."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_043",
+      "title": "The Child Labor Debate",
+      "description": "With resources running out, some parents argue the children should work. Others say it isn't ethical.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "A mix of schooling and light work",
+          "outcome": "The balanced approach helped both the children and the community."
+        },
+        {
+          "id": "B",
+          "label": "Don't make the children work; find another way",
+          "outcome": "The children were protected, but the resource shortage deepened."
+        },
+        {
+          "id": "C",
+          "label": "Have the children work full-time",
+          "outcome": "The short-term gain came at a great ethical cost; the community's conscience was shaken."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_044",
+      "title": "A New Group of Survivors",
+      "description": "A large group of survivors was spotted approaching from afar. Taking them in would grow the community, but strain resources.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Take everyone in",
+          "outcome": "The larger community grew stronger, but the food shortage became serious."
+        },
+        {
+          "id": "B",
+          "label": "Quarantine them, then decide",
+          "outcome": "The quarantine filtered out disease; the community grew safely."
+        },
+        {
+          "id": "C",
+          "label": "Only take the specialists",
+          "outcome": "Selective admission strengthened the economy and defense, but sparked an ethical debate."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_045",
+      "title": "News of an Antidote",
+      "description": "Word comes that a distant settlement has produced an antidote to the disease. Getting it means taking big risks.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send a team to get the antidote",
+          "outcome": "The antidote was brought back; the community's health improved greatly."
+        },
+        {
+          "id": "B",
+          "label": "Verify the information first",
+          "outcome": "Verifying took extra time but avoided getting a fake antidote."
+        },
+        {
+          "id": "C",
+          "label": "Make your own antidote",
+          "outcome": "Local production partly succeeded; independence was gained."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_046",
+      "title": "Treasure of the Old Library",
+      "description": "A large library was found under nearby ruins. Technical books and sources of knowledge could be salvaged.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Collect books for engineers and doctors",
+          "outcome": "The technical knowledge brought progress in every area of the community."
+        },
+        {
+          "id": "B",
+          "label": "Take only the survival guides",
+          "outcome": "The practical guides increased the community's capacity."
+        },
+        {
+          "id": "C",
+          "label": "Sell the books to another group",
+          "outcome": "The books sold at a profit; the economy grew, but the knowledge was lost."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_047",
+      "title": "Armed Rival Survivors",
+      "description": "An armed group nearby is trying to enter your territory; their intentions are unclear.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Meet them armed and hold the border",
+          "outcome": "The armed response pushed them back; the territory was protected."
+        },
+        {
+          "id": "B",
+          "label": "Send an envoy to negotiate",
+          "outcome": "The negotiations found a peaceful solution; an alliance was formed."
+        },
+        {
+          "id": "C",
+          "label": "Fall back and set an ambush",
+          "outcome": "The ambush worked; the rival group took heavy losses and retreated."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_048",
+      "title": "Trade Route Crossroads",
+      "description": "Holding a key trade crossroads brings both opportunity and responsibility; many groups claim it.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Control the crossroads and collect tolls",
+          "outcome": "The toll point brought in a lot of income; the trade network grew stronger."
+        },
+        {
+          "id": "B",
+          "label": "Let everyone pass freely",
+          "outcome": "Free passage built goodwill; alliances grew stronger, but income stayed low."
+        },
+        {
+          "id": "C",
+          "label": "Close the crossroads and tighten security",
+          "outcome": "Closing it improved security, but trade relations suffered."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_049",
+      "title": "A Voluntary Sacrifice",
+      "description": "A community member gave their life to save the group. People wonder how they should be remembered and how to honor the sacrifice.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Build a permanent memorial",
+          "outcome": "The memorial strengthened community spirit and loyalty."
+        },
+        {
+          "id": "B",
+          "label": "Give their family an extra share",
+          "outcome": "The material support partly lifted the family's spirits; the community appreciated it."
+        },
+        {
+          "id": "C",
+          "label": "Move on; sacrifice was expected",
+          "outcome": "The cold attitude weakened community loyalty; people are questioning their devotion."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_050",
+      "title": "Shelter Crisis",
+      "description": "There isn't enough shelter space; people are fighting over places. A fair solution is needed.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Start emergency construction",
+          "outcome": "New spaces were built; everyone found shelter."
+        },
+        {
+          "id": "B",
+          "label": "Use a fair lottery",
+          "outcome": "The lottery was seen as fair; conflicts dropped a lot."
+        },
+        {
+          "id": "C",
+          "label": "Give priority to families",
+          "outcome": "Family priority pleased most people, but single members felt hurt."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_spy_1",
+      "title": "Suspected Spy Tip-Off",
+      "description": "A citizen sent in a secret tip: someone in the city is leaking information to outsiders. The trail is unclear and there's no proof — but the informant insists.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Start a secret investigation",
+          "outcome": "The investigation began. Some leads were found; it's still being followed."
+        },
+        {
+          "id": "B",
+          "label": "Question everyone, lock the city down",
+          "outcome": "The sweeping questioning put people on edge, but the leads got stronger."
+        },
+        {
+          "id": "C",
+          "label": "No proof, so ignore it",
+          "outcome": "The tip was filed but nothing was done. The spy is still free."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_spy_2",
+      "title": "Spy Network Exposed",
+      "description": "The leads from the earlier investigation led to a name. Someone inside the city is part of a coordinated spy network. It's time to act.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Arrest and interrogate",
+          "outcome": "The spy turned informant. All of the network's connections were taken down."
+        },
+        {
+          "id": "B",
+          "label": "Use them as a double agent",
+          "outcome": "The spy keeps leaking information — but now you know what's going out."
+        },
+        {
+          "id": "C",
+          "label": "Exile them from the city",
+          "outcome": "The spy was sent away. The threat is gone, but the rest of the network is unknown."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_plague_1",
+      "title": "Mysterious Illness Cases",
+      "description": "Several people in the east of the city got sick at the same time. The symptoms are unknown and the doctors can't tell what it is. Early action is essential.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quarantine the area",
+          "outcome": "The quarantine slowed the spread. The doctors began studying the symptoms."
+        },
+        {
+          "id": "B",
+          "label": "Treat the sick, no quarantine",
+          "outcome": "Treatment began, but the spread continues. More people got sick."
+        },
+        {
+          "id": "C",
+          "label": "Wait and watch",
+          "outcome": "The late response let the disease spread."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_plague_2",
+      "title": "The Disease Is Getting Out of Control",
+      "description": "The earlier cases were just the tip of the iceberg. The disease has now jumped to every neighborhood. The city's medical capacity can't keep up.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Launch an emergency medical operation",
+          "outcome": "At great cost, the outbreak was brought under control."
+        },
+        {
+          "id": "B",
+          "label": "Ask for outside medical help",
+          "outcome": "Outside help arrived. The outbreak slowed; full control will take time."
+        },
+        {
+          "id": "C",
+          "label": "Isolate the sick, keep the city running",
+          "outcome": "The number of sick grew. With no isolation, losses snowballed."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_trade_1",
+      "title": "Dispute With a Trader",
+      "description": "The city's main supplier suddenly doubled his prices. Should we negotiate or look for another supplier?",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Haggle for a discount",
+          "outcome": "You got a small discount, but the trader isn't happy."
+        },
+        {
+          "id": "B",
+          "label": "Find another supplier",
+          "outcome": "A new supplier was found, but shipping costs are high."
+        },
+        {
+          "id": "C",
+          "label": "Accept the price",
+          "outcome": "The goods arrived, but the economy took a big hit."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_trade_2",
+      "title": "Trade Blockade",
+      "description": "The dispute escalated: the trader formed an alliance and declared an embargo on the city. Food and supplies stopped coming in. This is a trade war.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Boost your own production to break the embargo",
+          "outcome": "Your own resources grew stronger. The embargo's impact shrank."
+        },
+        {
+          "id": "B",
+          "label": "Use a military threat",
+          "outcome": "The pressure worked — the trader came back to the table."
+        },
+        {
+          "id": "C",
+          "label": "Pay compensation to buy peace",
+          "outcome": "The embargo was lifted, but the economy took a heavy blow."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_wall_1",
+      "title": "A Crack in the Defensive Wall",
+      "description": "Deep cracks were found in the northwest wall. The engineers say urgent repairs are needed. Nobody knows if the zombies have sensed it.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Repair it urgently",
+          "outcome": "The cracks were sealed. The wall was temporarily reinforced."
+        },
+        {
+          "id": "B",
+          "label": "Post guards there, delay the repair",
+          "outcome": "The guards are holding the area, but the wall is still weak."
+        },
+        {
+          "id": "C",
+          "label": "Ignore it for now",
+          "outcome": "The cracks grew. The zombies are getting closer..."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_wall_2",
+      "title": "The Wall Is Collapsing",
+      "description": "The earlier cracks deepened. At midnight part of the wall came down — zombies are pouring in through the gap right now. Mobilize every force.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Send every soldier to the gap",
+          "outcome": "The gap was closed, but losses were heavy."
+        },
+        {
+          "id": "B",
+          "label": "Contain the collapsed area and fall back",
+          "outcome": "An inner defense line was set up. Part of the city was lost."
+        },
+        {
+          "id": "C",
+          "label": "Emergency evacuation and surrender",
+          "outcome": "Many people were lost in the panicked evacuation."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_refugee_1",
+      "title": "Refugee Convoy",
+      "description": "Hundreds of refugees are waiting at the gate. Letting them in could strain the city; turning them away feels inhuman.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Accept them all",
+          "outcome": "The refugees were taken in. Pressure on the city's resources began."
+        },
+        {
+          "id": "B",
+          "label": "Screen them and take those selected",
+          "outcome": "A controlled intake was done. Some were let in, the rest were sent away."
+        },
+        {
+          "id": "C",
+          "label": "Accept no one",
+          "outcome": "The gates were shut. Great anger built up outside."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_chain_refugee_2",
+      "title": "Riot in the Refugee Camp",
+      "description": "The refugees left outside set up a camp and are now pushing on the walls. People inside sympathize with them — tension is rising.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Let them all in and share resources",
+          "outcome": "The crisis was resolved, but the city's resources were stretched thin."
+        },
+        {
+          "id": "B",
+          "label": "Invite their leaders to negotiate",
+          "outcome": "The representatives were let in and the camp calmed down."
+        },
+        {
+          "id": "C",
+          "label": "Break it up by military force",
+          "outcome": "The riot was crushed, but refugee blood was spilled. Long-term problems are unavoidable."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_water",
+      "title": "Poisoned Water Source",
+      "description": "The city's main water source is contaminated. There's no alternative — keep handing out dirty water, or cut the water and face thirst. Either choice could kill people.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Cut the water and fight the thirst",
+          "outcome": "The water was cut. People are struggling with thirst, but the infection isn't spreading."
+        },
+        {
+          "id": "B",
+          "label": "Keep handing out the dirty water",
+          "outcome": "Life went on as normal, but the infection spread through the city."
+        },
+        {
+          "id": "C",
+          "label": "Ration the water and try to clean it",
+          "outcome": "The half-measure cost lives on both fronts."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_power",
+      "title": "Power Struggle",
+      "description": "The city's two powerful groups — the soldiers and the traders — are in open conflict over who rules. You have to take a side. Lose both, or pick one.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Side with the soldiers",
+          "outcome": "The soldiers grew stronger, but the traders left the city."
+        },
+        {
+          "id": "B",
+          "label": "Side with the traders",
+          "outcome": "The economy came back to life, but defenses weakened."
+        },
+        {
+          "id": "C",
+          "label": "Disband both sides",
+          "outcome": "Both groups were disbanded. The city was left both defenseless and poor."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_food",
+      "title": "The Last Food Stock",
+      "description": "Only the last food stock is left in the stores. It isn't enough — feed the sick, the soldiers or the children. Choose.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Put children and the elderly first",
+          "outcome": "The weak survived, but military capacity collapsed."
+        },
+        {
+          "id": "B",
+          "label": "Put soldiers and defense first",
+          "outcome": "The city was protected, but the loss of civilians broke morale."
+        },
+        {
+          "id": "C",
+          "label": "Share equally — a little for everyone",
+          "outcome": "Everyone got a little. No one got strong enough."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_leader",
+      "title": "The Fleeing Leader",
+      "description": "The city's trusted leader is getting ready to flee with his family. Worse, he wants to take some of the city's resources with him. Can he be stopped?",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Let him go, but keep the resources",
+          "outcome": "The leader left. Morale in the city collapsed and resources dwindled."
+        },
+        {
+          "id": "B",
+          "label": "Stop him by force and put him on trial",
+          "outcome": "The leader was arrested, but the people were split in two."
+        },
+        {
+          "id": "C",
+          "label": "Let him go and take the resources",
+          "outcome": "The leader walked out freely. The city lost both morale and resources."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_twofront",
+      "title": "Attack on Two Fronts",
+      "description": "A zombie horde from the north and an armed human group from the south attacked at the same time. Your forces can't cover both. Which will you choose?",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Hold the northern zombie front",
+          "outcome": "The zombies were stopped, but the southern group's attack cost lives."
+        },
+        {
+          "id": "B",
+          "label": "Stop the southern human group",
+          "outcome": "The armed group was pushed back, but the zombies got into the city."
+        },
+        {
+          "id": "C",
+          "label": "Send a few troops to each front",
+          "outcome": "Neither front held. The city was badly damaged."
+        }
+      ]
+    },
+    {
+      "event_id": "ev_dilemma_uprising",
+      "title": "Uprising in the City",
+      "description": "Long famine and restrictions pushed the people to the breaking point. The streets are in chaos and work has stopped. Crack down or make a deal — both mean losses.",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Crush it with soldiers",
+          "outcome": "The uprising was put down in blood. A deep rift formed in the city."
+        },
+        {
+          "id": "B",
+          "label": "Accept the people's demands",
+          "outcome": "The demands were met. Short-term peace was won, but resources melted away."
+        },
+        {
+          "id": "C",
+          "label": "Negotiate to buy time",
+          "outcome": "The talks brought no solution. Everything got worse at once."
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import { useCallback, useRef, useState } from 'react'
 import { useSettingsStore } from '../store/useSettingsStore'
 import { useProgressStore } from '../store/useProgressStore'
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 const AD_UNIT_ID = (config as any).admob_android_rewarded as string
 

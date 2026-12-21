@@ -10,9 +10,7 @@ import { useProgressStore } from '../store/useProgressStore'
 import { useSettingsStore } from '../store/useSettingsStore'
 import { GameOverReason } from '../types/game.types'
 import { ACHIEVEMENT_DEFS } from '../types/achievement.types'
-import ui from '../data/ui.json'
-import config from '../data/config.json'
-import themeData from '../data/theme.json'
+import { ui, config, theme as themeData } from '../i18n/data'
 const STRINGS = (ui as any).strings as Record<string, string>
 const { height } = Dimensions.get('window')
 

@@ -1,8 +1,7 @@
 import React from 'react'
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import themeData from '../../data/theme.json'
-import uiData from '../../data/ui.json'
+import { theme as themeData, ui as uiData } from '../../i18n/data'
 import { ms } from '../../utils/scale'
 
 const C  = themeData.colors

@@ -1,8 +1,7 @@
 import { GameEvent, EventChoice } from '../types/event.types'
 import { StatState, StatDelta } from '../types/stat.types'
 import { NPCRole } from '../types/npc.types'
-import rawEvents from '../data/events.json'
-import config from '../data/config.json'
+import { events as rawEvents, config } from '../i18n/data'
 
 const ALL_EVENTS: GameEvent[] = (rawEvents as any).events as GameEvent[]
 

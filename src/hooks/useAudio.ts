@@ -14,7 +14,7 @@ const AUDIO_PATHS: Record<string, any> = {
   sfx_door_close:  require('../assets/audio/sfx/sfx_door_close.mp3'),
 }
 
-import config from '../data/config.json'
+import { config } from '../i18n/data'
 
 const AMBIENT_VOLUME = config.audio_volumes.ambient
 const SFX_VOLUME     = config.audio_volumes.sfx

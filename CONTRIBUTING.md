@@ -21,6 +21,7 @@ LastGate is proprietary software; see [`LICENSE`](LICENSE). Contributions are ac
 ```bash
 npm ci
 npx tsc --noEmit
+npm run i18n:check
 ```
 
 Preview builds are made by CI on `main`; production builds and store submission run only from `vX.Y.Z` tags.
